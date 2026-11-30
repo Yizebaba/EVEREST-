@@ -154357,7 +154357,7 @@
      "file": "events/archive/news-flood-nuwakot-2026-11-22_3514a0b1401a.json",
      "ots": "events/archive/news-flood-nuwakot-2026-11-22_3514a0b1401a.json.ots",
      "stamped": "2026-11-30T12:13:23Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -154395,7 +154395,9 @@
       "failed": [],
       "why": {},
       "at": "2026-11-30T12:23:35Z"
-     }
+     },
+     "bitcoin_block": 978197,
+     "confirmed_checked": "2026-11-30T14:47:19Z"
     },
     {
      "sha256": "231f67e367d21d4c69e61908653f4c766af831e880d3a3d31264c68f2d07f405",
@@ -161612,7 +161614,7 @@
      "file": "events/archive/usgs-us6000ud3i_ebc1f38d761a.json",
      "ots": "events/archive/usgs-us6000ud3i_ebc1f38d761a.json.ots",
      "stamped": "2026-11-30T12:13:23Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -161650,7 +161652,9 @@
       "failed": [],
       "why": {},
       "at": "2026-11-30T12:23:36Z"
-     }
+     },
+     "bitcoin_block": 978197,
+     "confirmed_checked": "2026-11-30T14:47:19Z"
     },
     {
      "sha256": "774b08407f7effed5c8093ee8d1cd62a0b776d233b9a7b6aa3fb6f8e01d3aa72",
@@ -169042,7 +169046,7 @@
      "file": "events/archive/news-flood-rasuwa-2026-11-30_dbaa14a4fbf5.json",
      "ots": "events/archive/news-flood-rasuwa-2026-11-30_dbaa14a4fbf5.json.ots",
      "stamped": "2026-11-30T12:32:22Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -169080,7 +169084,9 @@
       "failed": [],
       "why": {},
       "at": "2026-11-30T12:34:24Z"
-     }
+     },
+     "bitcoin_block": 978197,
+     "confirmed_checked": "2026-11-30T14:47:19Z"
     },
     {
      "sha256": "4e8fb3169eff69e2db15c3fef97559d816ad464e9670e10481997567d5118981",
@@ -169126,6 +169132,51 @@
       "why": {},
       "at": "2026-11-30T13:39:25Z"
      }
+    },
+    {
+     "sha256": "a7448cdb8774d3946f2a75daeab2dbe75d631985347dc24283139deb89bd811f",
+     "file": "events/archive/news-flood-rasuwa-2026-11-30_a7448cdb8774.json",
+     "ots": "events/archive/news-flood-rasuwa-2026-11-30_a7448cdb8774.json.ots",
+     "stamped": "2026-11-30T14:47:19Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/news-flood-rasuwa-2026-11-30_a7448cdb8774.json.FreeTSA.tsr",
+       "time": "Nov 30 14:49:02 2026 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/news-flood-rasuwa-2026-11-30_a7448cdb8774.json.DigiCert.tsr",
+       "time": "Nov 30 14:49:02 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/news-flood-rasuwa-2026-11-30_a7448cdb8774.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4189738808",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4189738808"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2026-11-30T14:49:45Z"
+     }
     }
    ],
    "title": "Rasuwa 洪水（新闻线索）",
@@ -169139,11 +169190,11 @@
    "lon": 85.3,
    "v": 25,
    "man": "4f53cda18c2baa0c",
-   "n": 39,
+   "n": 40,
    "src_n": 2,
-   "built": "2026-11-30T13:37:02Z",
-   "missing": 13
+   "built": "2026-11-30T14:47:19Z",
+   "missing": 12
   }
  },
- "updated": "2026-11-30T14:22:22Z"
+ "updated": "2026-11-30T14:47:19Z"
 }
