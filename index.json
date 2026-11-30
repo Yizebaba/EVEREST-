@@ -170351,7 +170351,7 @@
      "file": "events/archive/news-flood-myagdi-2026-11-29_e3792e092926.json",
      "ots": "events/archive/news-flood-myagdi-2026-11-29_e3792e092926.json.ots",
      "stamped": "2026-11-30T21:32:52Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -170389,7 +170389,9 @@
       "failed": [],
       "why": {},
       "at": "2026-11-30T21:41:19Z"
-     }
+     },
+     "bitcoin_block": 978244,
+     "confirmed_checked": "2026-11-30T22:47:55Z"
     },
     {
      "sha256": "f7acfc28ae3e4ee0af29e643c58663b14c15b40356fe711d7b9d6ef501ccd534",
@@ -171016,6 +171018,51 @@
       "why": {},
       "at": "2026-11-30T21:59:16Z"
      }
+    },
+    {
+     "sha256": "d0b3cb33bd5cebc51905ab87538da4d828692e372e9e1896c509d8fa85c7bafc",
+     "file": "events/archive/news-flood-rasuwa-2026-11-30_d0b3cb33bd5c.json",
+     "ots": "events/archive/news-flood-rasuwa-2026-11-30_d0b3cb33bd5c.json.ots",
+     "stamped": "2026-11-30T22:47:55Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/news-flood-rasuwa-2026-11-30_d0b3cb33bd5c.json.FreeTSA.tsr",
+       "time": "Nov 30 22:49:37 2026 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/news-flood-rasuwa-2026-11-30_d0b3cb33bd5c.json.DigiCert.tsr",
+       "time": "Nov 30 22:49:37 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/news-flood-rasuwa-2026-11-30_d0b3cb33bd5c.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4191839379",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4191839379"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2026-11-30T22:50:01Z"
+     }
     }
    ],
    "title": "Rasuwa 洪水（新闻线索）",
@@ -171031,9 +171078,9 @@
    "man": "4f53cda18c2baa0c",
    "n": 41,
    "src_n": 4,
-   "built": "2026-11-30T21:57:20Z",
+   "built": "2026-11-30T22:47:55Z",
    "missing": 12
   }
  },
- "updated": "2026-11-30T22:23:40Z"
+ "updated": "2026-11-30T22:47:55Z"
 }
