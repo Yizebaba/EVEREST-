@@ -154874,7 +154874,7 @@
      "file": "events/archive/news-flood-nuwakot-2026-11-22_30660bb158f5.json",
      "ots": "events/archive/news-flood-nuwakot-2026-11-22_30660bb158f5.json.ots",
      "stamped": "2026-11-30T23:32:33Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -154912,7 +154912,9 @@
       "failed": [],
       "why": {},
       "at": "2026-11-30T23:38:52Z"
-     }
+     },
+     "bitcoin_block": 978259,
+     "confirmed_checked": "2026-12-01T01:03:19Z"
     },
     {
      "sha256": "30e652ddaee58f31c3a3f465fa79fe90b1105a689ba4ee301f30a7712bc6c76b",
@@ -162601,7 +162603,7 @@
      "file": "events/archive/usgs-us6000ud3i_9f4d233e19e3.json",
      "ots": "events/archive/usgs-us6000ud3i_9f4d233e19e3.json.ots",
      "stamped": "2026-11-30T23:32:33Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -162639,7 +162641,9 @@
       "failed": [],
       "why": {},
       "at": "2026-11-30T23:38:53Z"
-     }
+     },
+     "bitcoin_block": 978259,
+     "confirmed_checked": "2026-12-01T01:03:19Z"
     },
     {
      "sha256": "9821cb0c7189fef588cf82a8c898d09aa9da4fc4e9d2877c7e2165181b259809",
@@ -168734,7 +168738,7 @@
      "file": "events/archive/news-flood-nuwakot-2026-11-25_a2c542d7bade.json",
      "ots": "events/archive/news-flood-nuwakot-2026-11-25_a2c542d7bade.json.ots",
      "stamped": "2026-11-30T23:32:33Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -168772,7 +168776,9 @@
       "failed": [],
       "why": {},
       "at": "2026-11-30T23:38:54Z"
-     }
+     },
+     "bitcoin_block": 978259,
+     "confirmed_checked": "2026-12-01T01:03:19Z"
     },
     {
      "sha256": "a136aa4738666701214f33c7f660cf6e4240478bdcc76360b2a637c33c0fd2bc",
@@ -170727,7 +170733,7 @@
      "file": "events/archive/news-flood-myagdi-2026-11-29_cf7af653aaa6.json",
      "ots": "events/archive/news-flood-myagdi-2026-11-29_cf7af653aaa6.json.ots",
      "stamped": "2026-11-30T23:32:33Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -170765,7 +170771,9 @@
       "failed": [],
       "why": {},
       "at": "2026-11-30T23:38:54Z"
-     }
+     },
+     "bitcoin_block": 978259,
+     "confirmed_checked": "2026-12-01T01:03:19Z"
     },
     {
      "sha256": "a17ce8822f177bdda8cecc06c6429b5743e165cfe6e21e8f6c9754e6c2992ef0",
@@ -171447,7 +171455,7 @@
      "file": "events/archive/news-flood-rasuwa-2026-11-30_53625fb20265.json",
      "ots": "events/archive/news-flood-rasuwa-2026-11-30_53625fb20265.json.ots",
      "stamped": "2026-11-30T23:57:07Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -171485,6 +171493,53 @@
       "failed": [],
       "why": {},
       "at": "2026-11-30T23:59:05Z"
+     },
+     "bitcoin_block": 978259,
+     "confirmed_checked": "2026-12-01T01:03:19Z"
+    },
+    {
+     "sha256": "2cc097714e28a2401910d8eeac02d0333cf9263eba040996391e11dc2e1a773d",
+     "file": "events/archive/news-flood-rasuwa-2026-11-30_2cc097714e28.json",
+     "ots": "events/archive/news-flood-rasuwa-2026-11-30_2cc097714e28.json.ots",
+     "stamped": "2026-12-01T01:03:19Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/news-flood-rasuwa-2026-11-30_2cc097714e28.json.FreeTSA.tsr",
+       "time": "Dec  1 01:05:00 2026 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/news-flood-rasuwa-2026-11-30_2cc097714e28.json.DigiCert.tsr",
+       "time": "Dec  1 01:05:00 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/news-flood-rasuwa-2026-11-30_2cc097714e28.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4192419221",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4192419221"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-01T01:05:30Z"
      }
     }
    ],
@@ -171499,11 +171554,11 @@
    "lon": 85.3,
    "v": 25,
    "man": "4f53cda18c2baa0c",
-   "n": 42,
+   "n": 39,
    "src_n": 4,
-   "built": "2026-11-30T23:57:07Z",
-   "missing": 11
+   "built": "2026-12-01T01:03:19Z",
+   "missing": 12
   }
  },
- "updated": "2026-12-01T00:37:15Z"
+ "updated": "2026-12-01T01:03:19Z"
 }
