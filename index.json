@@ -161309,7 +161309,7 @@
      "file": "events/archive/news-flood-nuwakot-2026-11-22_61fdb9a6d759.json",
      "ots": "events/archive/news-flood-nuwakot-2026-11-22_61fdb9a6d759.json.ots",
      "stamped": "2026-12-06T23:57:20Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -161347,6 +161347,57 @@
       "failed": [],
       "why": {},
       "at": "2026-12-07T00:04:17Z"
+     },
+     "bitcoin_block": 979087,
+     "confirmed_checked": "2026-12-07T01:02:36Z"
+    },
+    {
+     "sha256": "45251a670a90a32124d7c6f72047c15dc082c0e6db89c1854fa84872ffb04bef",
+     "file": "events/archive/news-flood-nuwakot-2026-11-22_45251a670a90.json",
+     "ots": "events/archive/news-flood-nuwakot-2026-11-22_45251a670a90.json.ots",
+     "stamped": "2026-12-07T01:02:36Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/news-flood-nuwakot-2026-11-22_45251a670a90.json.FreeTSA.tsr",
+       "time": null
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/news-flood-nuwakot-2026-11-22_45251a670a90.json.DigiCert.tsr",
+       "time": "Dec  7 01:09:30 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/news-flood-nuwakot-2026-11-22_45251a670a90.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4285259788",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4285259788"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": false,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 8,
+      "total": 9,
+      "failed": [
+       "rfc3161_FreeTSA"
+      ],
+      "why": {
+       "rfc3161_FreeTSA": "stamp routines:ts_check_status_info:no time stamp token:../crypto/ts/ts_rsp_verify.c:389:status code: rejection, status text: Error during serial number generation., failure codes: addInfoNotAvailable"
+      },
+      "at": "2026-12-07T01:09:58Z"
      }
     }
    ],
@@ -161363,8 +161414,8 @@
    "man": "4f53cda18c2baa0c",
    "n": 69,
    "src_n": 2,
-   "built": "2026-12-06T23:57:20Z",
-   "missing": 9
+   "built": "2026-12-07T01:02:36Z",
+   "missing": 10
   },
   "usgs-us6000ud3i": {
    "ots": [
@@ -175428,7 +175479,7 @@
      "file": "events/archive/usgs-us6000ud3i_658614b592f9.json",
      "ots": "events/archive/usgs-us6000ud3i_658614b592f9.json.ots",
      "stamped": "2026-12-06T23:57:20Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -175466,6 +175517,57 @@
       "failed": [],
       "why": {},
       "at": "2026-12-07T00:04:18Z"
+     },
+     "bitcoin_block": 979087,
+     "confirmed_checked": "2026-12-07T01:02:36Z"
+    },
+    {
+     "sha256": "aa1d603f3c7e75e332d1fd3a4fce41ec6bb3f2e9b742fde0b1d1f4c48b166193",
+     "file": "events/archive/usgs-us6000ud3i_aa1d603f3c7e.json",
+     "ots": "events/archive/usgs-us6000ud3i_aa1d603f3c7e.json.ots",
+     "stamped": "2026-12-07T01:02:36Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/usgs-us6000ud3i_aa1d603f3c7e.json.FreeTSA.tsr",
+       "time": null
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/usgs-us6000ud3i_aa1d603f3c7e.json.DigiCert.tsr",
+       "time": "Dec  7 01:08:06 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/usgs-us6000ud3i_aa1d603f3c7e.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4285258393",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4285258393"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": false,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 8,
+      "total": 9,
+      "failed": [
+       "rfc3161_FreeTSA"
+      ],
+      "why": {
+       "rfc3161_FreeTSA": "stamp routines:ts_check_status_info:no time stamp token:../crypto/ts/ts_rsp_verify.c:389:status code: rejection, status text: Error during serial number generation., failure codes: addInfoNotAvailable"
+      },
+      "at": "2026-12-07T01:09:59Z"
      }
     }
    ],
@@ -175480,10 +175582,10 @@
    "lon": 87.9467,
    "v": 25,
    "man": "4f53cda18c2baa0c",
-   "n": 83,
+   "n": 89,
    "src_n": 6,
-   "built": "2026-12-06T23:57:20Z",
-   "missing": 13
+   "built": "2026-12-07T01:02:36Z",
+   "missing": 11
   },
   "news-flood-nuwakot-2026-11-25": {
    "ots": [
@@ -187951,7 +188053,7 @@
      "file": "events/archive/news-flood-nuwakot-2026-11-25_76bd70f3ec18.json",
      "ots": "events/archive/news-flood-nuwakot-2026-11-25_76bd70f3ec18.json.ots",
      "stamped": "2026-12-06T23:57:20Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -187989,6 +188091,57 @@
       "failed": [],
       "why": {},
       "at": "2026-12-07T00:04:20Z"
+     },
+     "bitcoin_block": 979087,
+     "confirmed_checked": "2026-12-07T01:02:36Z"
+    },
+    {
+     "sha256": "d41206caf15a96675cc0c1211909c660e9317b4d81055f402f39cbaa68bf401a",
+     "file": "events/archive/news-flood-nuwakot-2026-11-25_d41206caf15a.json",
+     "ots": "events/archive/news-flood-nuwakot-2026-11-25_d41206caf15a.json.ots",
+     "stamped": "2026-12-07T01:02:36Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/news-flood-nuwakot-2026-11-25_d41206caf15a.json.FreeTSA.tsr",
+       "time": null
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/news-flood-nuwakot-2026-11-25_d41206caf15a.json.DigiCert.tsr",
+       "time": "Dec  7 01:07:17 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/news-flood-nuwakot-2026-11-25_d41206caf15a.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4285257148",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4285257148"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": false,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 8,
+      "total": 9,
+      "failed": [
+       "rfc3161_FreeTSA"
+      ],
+      "why": {
+       "rfc3161_FreeTSA": "stamp routines:ts_check_status_info:no time stamp token:../crypto/ts/ts_rsp_verify.c:389:status code: rejection, status text: Error during serial number generation., failure codes: addInfoNotAvailable"
+      },
+      "at": "2026-12-07T01:10:00Z"
      }
     }
    ],
@@ -188005,7 +188158,7 @@
    "man": "4f53cda18c2baa0c",
    "n": 65,
    "src_n": 4,
-   "built": "2026-12-06T23:57:20Z",
+   "built": "2026-12-07T01:02:36Z",
    "missing": 9
   },
   "news-flood-myagdi-2026-11-29": {
@@ -196334,7 +196487,7 @@
      "file": "events/archive/news-flood-myagdi-2026-11-29_f7547faf398e.json",
      "ots": "events/archive/news-flood-myagdi-2026-11-29_f7547faf398e.json.ots",
      "stamped": "2026-12-06T23:57:20Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -196372,6 +196525,57 @@
       "failed": [],
       "why": {},
       "at": "2026-12-07T00:04:21Z"
+     },
+     "bitcoin_block": 979087,
+     "confirmed_checked": "2026-12-07T01:02:36Z"
+    },
+    {
+     "sha256": "d312db1eb44f2430ad7c2cb83065fa683e44eb8831c02b98fc75438ece9498f6",
+     "file": "events/archive/news-flood-myagdi-2026-11-29_d312db1eb44f.json",
+     "ots": "events/archive/news-flood-myagdi-2026-11-29_d312db1eb44f.json.ots",
+     "stamped": "2026-12-07T01:02:36Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/news-flood-myagdi-2026-11-29_d312db1eb44f.json.FreeTSA.tsr",
+       "time": null
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/news-flood-myagdi-2026-11-29_d312db1eb44f.json.DigiCert.tsr",
+       "time": "Dec  7 01:05:44 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/news-flood-myagdi-2026-11-29_d312db1eb44f.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4285255213",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4285255213"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": false,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 8,
+      "total": 9,
+      "failed": [
+       "rfc3161_FreeTSA"
+      ],
+      "why": {
+       "rfc3161_FreeTSA": "stamp routines:ts_check_status_info:no time stamp token:../crypto/ts/ts_rsp_verify.c:389:status code: rejection, status text: Error during serial number generation., failure codes: addInfoNotAvailable"
+      },
+      "at": "2026-12-07T01:10:01Z"
      }
     }
    ],
@@ -196386,10 +196590,10 @@
    "lon": 83.5,
    "v": 25,
    "man": "4f53cda18c2baa0c",
-   "n": 76,
+   "n": 72,
    "src_n": 3,
-   "built": "2026-12-06T23:57:20Z",
-   "missing": 6
+   "built": "2026-12-07T01:02:36Z",
+   "missing": 8
   },
   "news-flood-rasuwa-2026-11-30": {
    "ots": [
@@ -203493,7 +203697,7 @@
      "file": "events/archive/news-flood-rasuwa-2026-11-30_4a11ac25e512.json",
      "ots": "events/archive/news-flood-rasuwa-2026-11-30_4a11ac25e512.json.ots",
      "stamped": "2026-12-06T23:57:20Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -203531,6 +203735,53 @@
       "failed": [],
       "why": {},
       "at": "2026-12-07T00:04:22Z"
+     },
+     "bitcoin_block": 979087,
+     "confirmed_checked": "2026-12-07T01:02:36Z"
+    },
+    {
+     "sha256": "9f255f669a8e3c229cd3f5941fe1937dab1056da5aac2871c3bfdb3560bc1a7b",
+     "file": "events/archive/news-flood-rasuwa-2026-11-30_9f255f669a8e.json",
+     "ots": "events/archive/news-flood-rasuwa-2026-11-30_9f255f669a8e.json.ots",
+     "stamped": "2026-12-07T01:02:36Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/news-flood-rasuwa-2026-11-30_9f255f669a8e.json.FreeTSA.tsr",
+       "time": "Dec  7 01:04:15 2026 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/news-flood-rasuwa-2026-11-30_9f255f669a8e.json.DigiCert.tsr",
+       "time": "Dec  7 01:04:16 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/news-flood-rasuwa-2026-11-30_9f255f669a8e.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4285253476",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4285253476"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-07T01:10:02Z"
      }
     }
    ],
@@ -203545,10 +203796,10 @@
    "lon": 85.3,
    "v": 25,
    "man": "4f53cda18c2baa0c",
-   "n": 70,
+   "n": 69,
    "src_n": 6,
-   "built": "2026-12-06T23:57:20Z",
-   "missing": 8
+   "built": "2026-12-07T01:02:36Z",
+   "missing": 9
   },
   "news-flood-rasuwa-2026-12-06": {
    "ots": [
@@ -204320,5 +204571,5 @@
    "missing": 10
   }
  },
- "updated": "2026-12-07T00:44:07Z"
+ "updated": "2026-12-07T01:02:36Z"
 }
