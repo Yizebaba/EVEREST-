@@ -151,18 +151,6 @@
   "accepted": 0,
   "pending": 0
  },
- "rshake": {
-  "stations": [
-   {
-    "sta": "R9445",
-    "km": 24
-   },
-   {
-    "sta": "R14FA",
-    "km": 32
-   }
-  ]
- },
  "news": [
   {
    "t": "2026-11-29T18:30:00Z",
@@ -215,7 +203,7 @@
    "release_doi": "https://doi.org/10.5281/zenodo.7271187",
    "paper": "https://doi.org/10.5194/essd-15-3941-2023",
    "n": 775,
-   "fetched": "2026-12-10T09:29:49Z"
+   "fetched": "2026-12-10T10:23:20Z"
   },
   "radius_km": 30,
   "n": 2,
@@ -444,16 +432,8 @@
    "t": "2026-11-30T04:17:43Z",
    "src": "Raspberry Shake 地震仪",
    "kind": "MISSING",
-   "text": "AM.R9445 取不到波形（没有返回数据）",
-   "text_en": "AM.R9445 waveform not available (没有返回数据)",
-   "bound": "Raspberry Shake"
-  },
-  {
-   "t": "2026-11-30T04:17:43Z",
-   "src": "Raspberry Shake 地震仪",
-   "kind": "MISSING",
-   "text": "AM.R14FA 取不到波形（没有返回数据）",
-   "text_en": "AM.R14FA waveform not available (没有返回数据)",
+   "text": "台站查询失败（The read operation timed out）",
+   "text_en": "Station query failed (The read operation timed out)",
    "bound": "Raspberry Shake"
   },
   {
@@ -980,7 +960,7 @@
    "archive_t": "2026-12-05T03:50:00Z"
   },
   {
-   "t": "2026-12-10T09:29:49Z",
+   "t": "2026-12-10T10:23:20Z",
    "src": "Copernicus EMS",
    "kind": "NEUTRAL",
    "text_en": "No rapid mapping activated for this event",
@@ -988,7 +968,7 @@
    "bound": "Copernicus EMS"
   },
   {
-   "t": "2026-12-10T09:29:49Z",
+   "t": "2026-12-10T10:23:20Z",
    "src": "IFRC Montandon",
    "kind": "NEUTRAL",
    "text": "国际灾害事件库里还没有这次事件",
@@ -996,7 +976,7 @@
    "bound": "IFRC Montandon"
   },
   {
-   "t": "2026-12-10T09:29:49Z",
+   "t": "2026-12-10T10:23:20Z",
    "src": "ReliefWeb",
    "kind": "MISSING",
    "text": "需要申请 ReliefWeb appname（未配置）",
@@ -1004,7 +984,7 @@
    "bound": "ReliefWeb"
   },
   {
-   "t": "2026-12-10T09:29:49Z",
+   "t": "2026-12-10T10:23:20Z",
    "src": "Cloudflare Radar",
    "kind": "MISSING",
    "text": "需要 Cloudflare API 令牌（未配置）",
@@ -1012,7 +992,7 @@
    "bound": "Cloudflare Radar"
   },
   {
-   "t": "2026-12-10T09:29:49Z",
+   "t": "2026-12-10T10:23:20Z",
    "src": "NASA FIRMS 火点",
    "kind": "MISSING",
    "text": "需要 FIRMS MAP_KEY（未配置）",
@@ -1020,7 +1000,7 @@
    "bound": "NASA FIRMS"
   },
   {
-   "t": "2026-12-10T09:29:49Z",
+   "t": "2026-12-10T10:23:20Z",
    "src": "NASA 夜间灯光",
    "kind": "MISSING",
    "text": "需要 NASA Earthdata 账号令牌（未配置）",
@@ -1028,7 +1008,7 @@
    "bound": "NASA 夜间灯光"
   },
   {
-   "t": "2026-12-10T09:29:49Z",
+   "t": "2026-12-10T10:23:20Z",
    "src": "Vantor 开放影像",
    "kind": "NEUTRAL",
    "text": "这次事件没有启动开放影像",
@@ -1036,7 +1016,7 @@
    "bound": "Vantor 开放影像"
   }
  ],
- "built": "2026-12-10T09:29:49Z",
+ "built": "2026-12-10T10:23:20Z",
  "bounds": {
   "Sentinel-2 光学": {
    "can": "这一时间有没有光学影像覆盖、云量多少，可用于前后对比。",
@@ -1129,7 +1109,7 @@
  "note": "只陈述公开来源记录了什么、什么时候；不判断成因，不预测。地震台强信号只说明那一刻台站记录到较强震动，来源需要结合其他证据。",
  "receipts": [
   {
-   "t": "2026-12-10T09:32:36Z",
+   "t": "2026-12-10T10:25:19Z",
    "method": "GET",
    "url": "https://geofon.gfz.de/fdsnws/dataselect/1/query?net=IO&sta=EVN&cha=BHZ&starttime=2026-11-29T04:17:43&endtime=2026-11-30T07:17:43",
    "status": 200,
@@ -1138,7 +1118,7 @@
    "type": "application/vnd.fdsn.mseed"
   },
   {
-   "t": "2026-12-10T09:32:38Z",
+   "t": "2026-12-10T10:25:20Z",
    "method": "GET",
    "url": "https://service.iris.edu/fdsnws/dataselect/1/query?net=NK&sta=KKN&cha=BHZ&loc=*&starttime=2026-11-29T04:17:43&endtime=2026-11-30T07:17:43",
    "status": 200,
@@ -1147,17 +1127,17 @@
    "type": "application/vnd.fdsn.mseed"
   },
   {
-   "t": "2026-12-10T09:32:38Z",
+   "t": "2026-12-10T10:25:21Z",
    "method": "GET",
    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&latitude=28.11&longitude=85.3&maxradiuskm=300&starttime=2026-11-29T04:17:43Z&endtime=2026-12-01T04:17:43Z",
    "status": 200,
    "bytes": 323,
-   "sha256": "0d30496daa8a834fe239e053cedbab6a4da9f05ce4841bc3715946008ed6cd96",
+   "sha256": "2e4a9cd4bdfd231856b528a0092d383f2bf0683a739aa328a65d04227b5fb1db",
    "type": "application/json; charset=utf-8",
-   "body": "events/raw/0d30496daa8a834fe239e053cedbab6a4da9f05ce4841bc3715946008ed6cd96.gz"
+   "body": "events/raw/2e4a9cd4bdfd231856b528a0092d383f2bf0683a739aa328a65d04227b5fb1db.gz"
   },
   {
-   "t": "2026-12-10T09:32:39Z",
+   "t": "2026-12-10T10:25:22Z",
    "method": "GET",
    "url": "https://www.seismicportal.eu/fdsnws/event/1/query?format=json&lat=28.11&lon=85.3&maxradius=2.7&start=2026-11-29T04:17:43&end=2026-12-01T04:17:43",
    "status": 200,
@@ -1167,26 +1147,26 @@
    "body": "events/raw/9739901f285ac0c4e8986472775e8a301de0f1e36b697744ca89a41d92aea831.gz"
   },
   {
-   "t": "2026-12-10T09:32:40Z",
+   "t": "2026-12-10T10:25:22Z",
    "method": "GET",
    "url": "https://api.ioda.inetintel.cc.gatech.edu/v2/entities/query?entityType=region&search=Bagmati",
    "status": 200,
    "bytes": 560,
-   "sha256": "abb5b1967f2cac2633b6ba16e66ed62c4dbaa0b66f9d31a9728517c4d6694d52",
+   "sha256": "9c3083a4daed621502ef311104c6c91bece64dcdfe6911c80983aceed5dfa8a2",
    "type": "application/json",
-   "body": "events/raw/abb5b1967f2cac2633b6ba16e66ed62c4dbaa0b66f9d31a9728517c4d6694d52.gz"
+   "body": "events/raw/9c3083a4daed621502ef311104c6c91bece64dcdfe6911c80983aceed5dfa8a2.gz"
   },
   {
-   "t": "2026-12-10T09:32:42Z",
+   "t": "2026-12-10T10:25:23Z",
    "method": "GET",
    "url": "https://api.ioda.inetintel.cc.gatech.edu/v2/signals/raw/region/3024?from=1795925863&until=1796098663",
    "status": 200,
-   "bytes": 110797,
-   "sha256": "f4c091b92a32dfa13ce339b45be1abd6f2308ed77feda18daadd358f0c24df54",
+   "bytes": 110803,
+   "sha256": "b6c0a974cda07c54d31f79f13c4a764125da38d586317460aa2445bd3baa08fd",
    "type": "application/json"
   },
   {
-   "t": "2026-12-10T09:32:43Z",
+   "t": "2026-12-10T10:25:24Z",
    "method": "GET",
    "url": "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations-info/?limit=400",
    "status": 200,
@@ -1195,7 +1175,7 @@
    "type": "application/json"
   },
   {
-   "t": "2026-12-10T09:32:43Z",
+   "t": "2026-12-10T10:25:25Z",
    "method": "POST",
    "url": "https://planetarycomputer.microsoft.com/api/stac/v1/search",
    "status": 200,
@@ -1205,17 +1185,17 @@
    "body": "events/raw/ce73960655f169d8aef2aec56c99796dd7d7040776f6cbb2a9f30b413a77929f.gz"
   },
   {
-   "t": "2026-12-10T09:32:44Z",
+   "t": "2026-12-10T10:25:25Z",
    "method": "POST",
    "url": "https://planetarycomputer.microsoft.com/api/stac/v1/search",
    "status": 200,
    "bytes": 5650,
-   "sha256": "3a2175112a503a00ad81034f2a6d5e753a6e815eb6b052b156e4b9ef432eae20",
+   "sha256": "9dad8f70c40abf21e6437322e7a80cc9d8f953fbbd9f10c9219755983434ee4d",
    "type": "application/geo+json; charset=utf-8",
-   "body": "events/raw/3a2175112a503a00ad81034f2a6d5e753a6e815eb6b052b156e4b9ef432eae20.gz"
+   "body": "events/raw/9dad8f70c40abf21e6437322e7a80cc9d8f953fbbd9f10c9219755983434ee4d.gz"
   },
   {
-   "t": "2026-12-10T09:32:45Z",
+   "t": "2026-12-10T10:25:25Z",
    "method": "POST",
    "url": "https://planetarycomputer.microsoft.com/api/stac/v1/search",
    "status": 200,
@@ -1225,17 +1205,17 @@
    "body": "events/raw/6159b2ff4b7068358129f739e7910c764a4b741fa74de61cf691ff840b923a1b.gz"
   },
   {
-   "t": "2026-12-10T09:32:46Z",
+   "t": "2026-12-10T10:25:26Z",
    "method": "POST",
    "url": "https://planetarycomputer.microsoft.com/api/stac/v1/search",
    "status": 200,
    "bytes": 18666,
-   "sha256": "a41e22c43fde966fed0c1f4a9bf140dbb5e716957732c4ed7f0513f104c84a95",
+   "sha256": "1df5acc7ea4c3929c8ada92d4209dc5f5676c102d0d456a74d3756b4bb880488",
    "type": "application/geo+json; charset=utf-8",
-   "body": "events/raw/a41e22c43fde966fed0c1f4a9bf140dbb5e716957732c4ed7f0513f104c84a95.gz"
+   "body": "events/raw/1df5acc7ea4c3929c8ada92d4209dc5f5676c102d0d456a74d3756b4bb880488.gz"
   },
   {
-   "t": "2026-12-10T09:32:47Z",
+   "t": "2026-12-10T10:25:26Z",
    "method": "POST",
    "url": "https://stac.eodc.eu/api/v1/search",
    "status": 200,
@@ -1244,7 +1224,7 @@
    "type": "application/geo+json"
   },
   {
-   "t": "2026-12-10T09:32:48Z",
+   "t": "2026-12-10T10:25:27Z",
    "method": "POST",
    "url": "https://montandon-eoapi-stage.ifrc.org/stac/search",
    "status": 200,
@@ -1254,45 +1234,17 @@
    "body": "events/raw/4a6be9abf786e3ebcbd6f0508679d5f3dbeb98f50a45044810c73115d5613b41.gz"
   },
   {
-   "t": "2026-12-10T09:32:48Z",
-   "method": "GET",
-   "url": "https://data.raspberryshake.org/fdsnws/station/1/query?network=AM&latitude=28.11&longitude=85.3&maxradius=1.35&level=channel&format=text&starttime=2026-11-29T22:17:43&endtime=2026-11-30T07:17:43",
-   "status": 200,
-   "bytes": 12524,
-   "sha256": "0807a294bbe61fa5ceffe5849fe34f4070f5ee0f7cffeeced2bf38cd93d696ba",
-   "type": "text/plain; charset=utf-8",
-   "body": "events/raw/0807a294bbe61fa5ceffe5849fe34f4070f5ee0f7cffeeced2bf38cd93d696ba.gz"
-  },
-  {
-   "t": "2026-12-10T09:32:49Z",
-   "method": "GET",
-   "url": "https://data.raspberryshake.org/fdsnws/dataselect/1/query?network=AM&station=R9445&location=00&channel=EHZ&starttime=2026-11-29T22:17:43&endtime=2026-11-30T07:17:43",
-   "status": 204,
-   "bytes": 0,
-   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "type": ""
-  },
-  {
-   "t": "2026-12-10T09:32:50Z",
-   "method": "GET",
-   "url": "https://data.raspberryshake.org/fdsnws/dataselect/1/query?network=AM&station=R14FA&location=00&channel=EHZ&starttime=2026-11-29T22:17:43&endtime=2026-11-30T07:17:43",
-   "status": 204,
-   "bytes": 0,
-   "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
-   "type": ""
-  },
-  {
-   "t": "2026-12-10T09:32:50Z",
+   "t": "2026-12-10T10:26:28Z",
    "method": "GET",
    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&latitude=28.11&longitude=85.3&maxradiuskm=300&starttime=2026-11-29T04:17:43Z&endtime=2026-12-01T04:17:43Z&minmagnitude=4",
    "status": 200,
    "bytes": 338,
-   "sha256": "c4548dcc1148fc2d0118d910676a0f01401fb3206a08a118a9c576c6902b5c42",
+   "sha256": "949e6b3e612a0618574094752602869e1f28917b0da245c8e9c4e05f20ddc646",
    "type": "application/json; charset=utf-8",
-   "body": "events/raw/c4548dcc1148fc2d0118d910676a0f01401fb3206a08a118a9c576c6902b5c42.gz"
+   "body": "events/raw/949e6b3e612a0618574094752602869e1f28917b0da245c8e9c4e05f20ddc646.gz"
   },
   {
-   "t": "2026-12-10T09:33:14Z",
+   "t": "2026-12-10T10:26:49Z",
    "method": "GET",
    "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Rasuwa%22+%28flood+OR+landslide+OR+avalanche+OR+earthquake+OR+%22glacial+lake%22+OR+%22debris+flow%22+OR+snowstorm+OR+rockfall%29+Nepal+sourcelang%3Aenglish&mode=artlist&maxrecords=75&format=json&sort=dateasc&startdatetime=20261129041743&enddatetime=20261205041743",
    "status": 200,
@@ -1302,7 +1254,7 @@
    "body": "events/raw/1afdb4ebd28ef0a22ed176024de0a7e6d397ea35f1d0809def0e45519fef1fe9.gz"
   },
   {
-   "t": "2026-12-10T09:33:14Z",
+   "t": "2026-12-10T10:26:49Z",
    "method": "GET",
    "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Rasuwa+2026+flood&format=json&srlimit=5",
    "status": 200,
@@ -1312,7 +1264,7 @@
    "body": "events/raw/1eb9d55c3b2405a7aedc66cc581ec06bc22db9abba6d4ae3b0dab934567ce6dd.gz"
   },
   {
-   "t": "2026-12-10T09:33:14Z",
+   "t": "2026-12-10T10:26:49Z",
    "method": "GET",
    "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=2026+Nepal%E2%80%93Tibet+floods&rvlimit=1&rvdir=newer&rvprop=timestamp&format=json",
    "status": 200,
@@ -1322,7 +1274,7 @@
    "body": "events/raw/d6855fbb07daa708ddbb4b865d4650775c6f90a600f2014f420d5e3a64305208.gz"
   },
   {
-   "t": "2026-12-10T09:33:14Z",
+   "t": "2026-12-10T10:26:49Z",
    "method": "GET",
    "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Rasuwa+District&rvlimit=1&rvdir=newer&rvprop=timestamp&format=json",
    "status": 200,
@@ -1332,7 +1284,7 @@
    "body": "events/raw/fa93a88f444f6888f83dbf8191d337f5c7cdd8449e277ff1555908560ff91c30.gz"
   },
   {
-   "t": "2026-12-10T09:33:14Z",
+   "t": "2026-12-10T10:26:49Z",
    "method": "GET",
    "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Rasuwa+Fort&rvlimit=1&rvdir=newer&rvprop=timestamp&format=json",
    "status": 200,
@@ -1342,7 +1294,7 @@
    "body": "events/raw/366ea58fe990e0d1cedc69b7a8400f4fe5e1f1e96f9ec863864c8902c58cce53.gz"
   },
   {
-   "t": "2026-12-10T09:33:14Z",
+   "t": "2026-12-10T10:26:49Z",
    "method": "GET",
    "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Timeline+of+the+2026+Nepal%E2%80%93Tibet+floods&rvlimit=1&rvdir=newer&rvprop=timestamp&format=json",
    "status": 200,
@@ -1352,7 +1304,7 @@
    "body": "events/raw/553ed39da47aa49d3b12712733c1cb01aa52422221158c6ab9be28c61cb11af5.gz"
   },
   {
-   "t": "2026-12-10T09:33:15Z",
+   "t": "2026-12-10T10:26:49Z",
    "method": "GET",
    "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Trishuli+Hydropower+Station&rvlimit=1&rvdir=newer&rvprop=timestamp&format=json",
    "status": 200,
@@ -1362,7 +1314,7 @@
    "body": "events/raw/68eaf64264d57c9247c9e50a492611c06297663d91bebe142988d9d1bb9f36d9.gz"
   },
   {
-   "t": "2026-12-10T09:33:15Z",
+   "t": "2026-12-10T10:26:49Z",
    "method": "GET",
    "url": "https://data.humdata.org/api/3/action/package_search?q=flood+OR+landslide+OR+avalanche+OR+earthquake+OR+disaster&fq=groups%3Anpl+AND+metadata_created%3A%5B2026-11-29T04%3A17%3A43Z+TO+NOW%5D&sort=metadata_created+asc&rows=10",
    "status": 200,
@@ -1372,7 +1324,7 @@
    "body": "events/raw/57c17659bf3ca406184ebd539b7ba731e17b3c7230d1d9606689e123d07ec1e3.gz"
   },
   {
-   "t": "2026-12-10T09:33:16Z",
+   "t": "2026-12-10T10:26:51Z",
    "method": "GET",
    "url": "https://kp.gfz-potsdam.de/app/json/?start=2026-11-29T04%3A17%3A43Z&end=2026-12-01T04%3A17%3A43Z&index=Kp",
    "status": 200,
