@@ -123433,7 +123433,7 @@
       "why": {
        "rfc3161_FreeTSA": "stamp routines:ts_check_status_info:no time stamp token:../crypto/ts/ts_rsp_verify.c:389:status code: rejection, status text: Error during serial number generation., failure codes: addInfoNotAvailable"
       },
-      "at": "2026-12-14T05:29:43Z"
+      "at": "2026-12-14T06:04:40Z"
      },
      "bitcoin_block": 979155,
      "confirmed_checked": "2026-12-07T13:33:22Z"
@@ -171494,7 +171494,7 @@
      "file": "events/archive/news-flood-myagdi-2026-11-29_14853a57ca31.json",
      "ots": "events/archive/news-flood-myagdi-2026-11-29_14853a57ca31.json.ots",
      "stamped": "2026-12-14T03:34:39Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -171530,7 +171530,9 @@
       "failed": [],
       "why": {},
       "at": "2026-12-14T03:46:11Z"
-     }
+     },
+     "bitcoin_block": 980082,
+     "confirmed_checked": "2026-12-14T05:49:00Z"
     },
     {
      "sha256": "30a013d79078caf89a455072967b2ac30ddcf4594f9afd086bad2aec71a2748b",
@@ -171574,6 +171576,49 @@
       "why": {},
       "at": "2026-12-14T05:01:55Z"
      }
+    },
+    {
+     "sha256": "b9d122035c1a291a2853773b020a9727e284512bdb070c38dd1e934866bcc0e0",
+     "file": "events/archive/news-flood-myagdi-2026-11-29_b9d122035c1a.json",
+     "ots": "events/archive/news-flood-myagdi-2026-11-29_b9d122035c1a.json.ots",
+     "stamped": "2026-12-14T05:49:00Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "err": "HTTP Error 500: Internal Server Error"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/news-flood-myagdi-2026-11-29_b9d122035c1a.json.DigiCert.tsr",
+       "time": "Dec 14 06:01:07 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/news-flood-myagdi-2026-11-29_b9d122035c1a.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4390448642",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4390448642"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 8,
+      "total": 8,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-14T06:04:41Z"
+     }
     }
    ],
    "title": "Myagdi 洪水（新闻线索）",
@@ -171587,10 +171632,10 @@
    "lon": 83.5,
    "v": 25,
    "man": "4f53cda18c2baa0c",
-   "n": 76,
+   "n": 74,
    "src_n": 3,
-   "built": "2026-12-14T04:44:14Z",
-   "missing": 5
+   "built": "2026-12-14T05:49:00Z",
+   "missing": 6
   },
   "news-flood-rasuwa-2026-11-30": {
    "ots": [
@@ -186280,6 +186325,49 @@
       "why": {},
       "at": "2026-12-14T05:01:56Z"
      }
+    },
+    {
+     "sha256": "3f73c9935a4b7c7913d10b99f6a656a364dac5cbd918665d7d6c592785540bfe",
+     "file": "events/archive/news-flood-rasuwa-2026-11-30_3f73c9935a4b.json",
+     "ots": "events/archive/news-flood-rasuwa-2026-11-30_3f73c9935a4b.json.ots",
+     "stamped": "2026-12-14T05:49:00Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "err": "HTTP Error 500: Internal Server Error"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/news-flood-rasuwa-2026-11-30_3f73c9935a4b.json.DigiCert.tsr",
+       "time": "Dec 14 05:57:39 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/news-flood-rasuwa-2026-11-30_3f73c9935a4b.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4390394645",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4390394645"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 8,
+      "total": 8,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-14T06:04:42Z"
+     }
     }
    ],
    "title": "Rasuwa 洪水（新闻线索）",
@@ -186293,10 +186381,10 @@
    "lon": 85.3,
    "v": 25,
    "man": "4f53cda18c2baa0c",
-   "n": 70,
+   "n": 69,
    "src_n": 6,
-   "built": "2026-12-14T04:44:14Z",
-   "missing": 8
+   "built": "2026-12-14T05:49:00Z",
+   "missing": 10
   },
   "news-flood-rasuwa-2026-12-06": {
    "ots": [
@@ -194579,7 +194667,7 @@
      "file": "events/archive/news-flood-rasuwa-2026-12-06_99ab7ae9e03a.json",
      "ots": "events/archive/news-flood-rasuwa-2026-12-06_99ab7ae9e03a.json.ots",
      "stamped": "2026-12-14T04:44:14Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -194615,6 +194703,51 @@
       "failed": [],
       "why": {},
       "at": "2026-12-14T05:01:57Z"
+     },
+     "bitcoin_block": 980086,
+     "confirmed_checked": "2026-12-14T05:49:00Z"
+    },
+    {
+     "sha256": "03004c98d3bf4920f3018d7d5fadc77d39e54de01028fda06c8d0a0763b041ca",
+     "file": "events/archive/news-flood-rasuwa-2026-12-06_03004c98d3bf.json",
+     "ots": "events/archive/news-flood-rasuwa-2026-12-06_03004c98d3bf.json.ots",
+     "stamped": "2026-12-14T05:49:00Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "err": "HTTP Error 500: Internal Server Error"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/news-flood-rasuwa-2026-12-06_03004c98d3bf.json.DigiCert.tsr",
+       "time": "Dec 14 05:55:24 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/news-flood-rasuwa-2026-12-06_03004c98d3bf.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4390339977",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4390339977"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 8,
+      "total": 8,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-14T06:04:43Z"
      }
     }
    ],
@@ -194631,8 +194764,8 @@
    "man": "4f53cda18c2baa0c",
    "n": 64,
    "src_n": 2,
-   "built": "2026-12-14T04:44:14Z",
-   "missing": 8
+   "built": "2026-12-14T05:49:00Z",
+   "missing": 6
   },
   "hz-bipad-i-96901": {
    "ots": [
@@ -202047,13 +202180,56 @@
       "why": {},
       "at": "2026-12-14T05:01:59Z"
      }
+    },
+    {
+     "sha256": "8486647133c313c40ce80db9a7640074a309b85f45af3a0e5cbe10116c14b970",
+     "file": "events/archive/hz-bipad-i-96901_8486647133c3.json",
+     "ots": "events/archive/hz-bipad-i-96901_8486647133c3.json.ots",
+     "stamped": "2026-12-14T05:49:00Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "err": "HTTP Error 500: Internal Server Error"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/hz-bipad-i-96901_8486647133c3.json.DigiCert.tsr",
+       "time": "Dec 14 06:04:11 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/hz-bipad-i-96901_8486647133c3.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4390472850",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4390472850"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 8,
+      "total": 8,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-14T06:04:44Z"
+     }
     }
    ],
    "title": "Landslide at Mathagadhi Rural Municipality-1",
    "t": "2026-12-05T18:15:00Z",
    "t_detected": "2026-12-05T18:15:00Z",
    "t_prec": "day",
-   "first_seen": "2026-12-14T04:39:29Z",
+   "first_seen": "2026-12-14T05:25:18Z",
    "kind": "Landslide",
    "place": "Mathagadhi Rural Municipality-1",
    "lat": 27.82173,
@@ -202062,8 +202238,8 @@
    "man": "4f53cda18c2baa0c",
    "n": 73,
    "src_n": 1,
-   "built": "2026-12-14T04:44:14Z",
-   "missing": 6
+   "built": "2026-12-14T05:49:00Z",
+   "missing": 7
   },
   "news-flood-rasuwa-2026-12-13": {
    "ots": [
@@ -202657,7 +202833,7 @@
      "file": "events/archive/news-flood-rasuwa-2026-12-13_475faab96b38.json",
      "ots": "events/archive/news-flood-rasuwa-2026-12-13_475faab96b38.json.ots",
      "stamped": "2026-12-14T04:44:14Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -202693,6 +202869,51 @@
       "failed": [],
       "why": {},
       "at": "2026-12-14T05:02:00Z"
+     },
+     "bitcoin_block": 980084,
+     "confirmed_checked": "2026-12-14T05:49:00Z"
+    },
+    {
+     "sha256": "41190eb1fbecf35eb2e95759c785a2c4bacde309737fb9f00110e2e7724f00dc",
+     "file": "events/archive/news-flood-rasuwa-2026-12-13_41190eb1fbec.json",
+     "ots": "events/archive/news-flood-rasuwa-2026-12-13_41190eb1fbec.json.ots",
+     "stamped": "2026-12-14T05:49:00Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "err": "HTTP Error 500: Internal Server Error"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/news-flood-rasuwa-2026-12-13_41190eb1fbec.json.DigiCert.tsr",
+       "time": "Dec 14 05:53:03 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/news-flood-rasuwa-2026-12-13_41190eb1fbec.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4390281102",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4390281102"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 8,
+      "total": 8,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-14T06:04:45Z"
      }
     }
    ],
@@ -202707,11 +202928,11 @@
    "lon": 85.3,
    "v": 25,
    "man": "4f53cda18c2baa0c",
-   "n": 51,
+   "n": 54,
    "src_n": 3,
-   "built": "2026-12-14T04:44:14Z",
-   "missing": 9
+   "built": "2026-12-14T05:49:00Z",
+   "missing": 11
   }
  },
- "updated": "2026-12-14T05:29:21Z"
+ "updated": "2026-12-14T05:49:00Z"
 }
