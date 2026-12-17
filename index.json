@@ -110908,7 +110908,7 @@
       "why": {
        "rfc3161_FreeTSA": "stamp routines:ts_check_status_info:no time stamp token:../crypto/ts/ts_rsp_verify.c:389:status code: rejection, status text: Error during serial number generation., failure codes: addInfoNotAvailable"
       },
-      "at": "2026-12-17T20:44:31Z"
+      "at": "2026-12-17T21:19:47Z"
      },
      "bitcoin_block": 979155,
      "confirmed_checked": "2026-12-07T13:33:22Z"
@@ -186841,7 +186841,7 @@
      "file": "events/archive/news-flood-rasuwa-2026-12-06_4aef7e001f0f.json",
      "ots": "events/archive/news-flood-rasuwa-2026-12-06_4aef7e001f0f.json.ots",
      "stamped": "2026-12-17T17:14:10Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -186879,14 +186879,16 @@
       "failed": [],
       "why": {},
       "at": "2026-12-17T17:22:38Z"
-     }
+     },
+     "bitcoin_block": 980577,
+     "confirmed_checked": "2026-12-17T21:10:25Z"
     },
     {
      "sha256": "26721c1a729977e6588f61dd51dd8c9a64afd7408163eae9709c3ab762b39637",
      "file": "events/archive/news-flood-rasuwa-2026-12-06_26721c1a7299.json",
      "ots": "events/archive/news-flood-rasuwa-2026-12-06_26721c1a7299.json.ots",
      "stamped": "2026-12-17T18:10:49Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -186924,14 +186926,16 @@
       "failed": [],
       "why": {},
       "at": "2026-12-17T18:17:33Z"
-     }
+     },
+     "bitcoin_block": 980577,
+     "confirmed_checked": "2026-12-17T21:10:25Z"
     },
     {
      "sha256": "2ebe8800e7ff6a46b40254bcb0830c1f2acfcc4e1a3c1d76e1b5581c90301447",
      "file": "events/archive/news-flood-rasuwa-2026-12-06_2ebe8800e7ff.json",
      "ots": "events/archive/news-flood-rasuwa-2026-12-06_2ebe8800e7ff.json.ots",
      "stamped": "2026-12-17T19:14:25Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -186969,14 +186973,16 @@
       "failed": [],
       "why": {},
       "at": "2026-12-17T19:24:08Z"
-     }
+     },
+     "bitcoin_block": 980577,
+     "confirmed_checked": "2026-12-17T21:10:25Z"
     },
     {
      "sha256": "5c3ee7303189b6b8a119273ca06b6de32f19cd281a789c4f381235088d0dac47",
      "file": "events/archive/news-flood-rasuwa-2026-12-06_5c3ee7303189.json",
      "ots": "events/archive/news-flood-rasuwa-2026-12-06_5c3ee7303189.json.ots",
      "stamped": "2026-12-17T20:04:33Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -187014,6 +187020,53 @@
       "failed": [],
       "why": {},
       "at": "2026-12-17T20:10:33Z"
+     },
+     "bitcoin_block": 980581,
+     "confirmed_checked": "2026-12-17T21:10:25Z"
+    },
+    {
+     "sha256": "f22c5cde938b133c08df3efc729d269534958eaac89a3aa1d7cf287a6f07088d",
+     "file": "events/archive/news-flood-rasuwa-2026-12-06_f22c5cde938b.json",
+     "ots": "events/archive/news-flood-rasuwa-2026-12-06_f22c5cde938b.json.ots",
+     "stamped": "2026-12-17T21:10:25Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/news-flood-rasuwa-2026-12-06_f22c5cde938b.json.FreeTSA.tsr",
+       "time": "Dec 17 21:13:08.419 2026 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/news-flood-rasuwa-2026-12-06_f22c5cde938b.json.DigiCert.tsr",
+       "time": "Dec 17 21:13:08 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/news-flood-rasuwa-2026-12-06_f22c5cde938b.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4453214325",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4453214325"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-17T21:19:48Z"
      }
     }
    ],
@@ -187028,10 +187081,10 @@
    "lon": 85.3,
    "v": 25,
    "man": "4f53cda18c2baa0c",
-   "n": 63,
+   "n": 64,
    "src_n": 2,
-   "built": "2026-12-17T20:04:33Z",
-   "missing": 6
+   "built": "2026-12-17T21:10:25Z",
+   "missing": 7
   },
   "hz-bipad-i-96901": {
    "ots": [
@@ -198139,7 +198192,7 @@
      "file": "events/archive/hz-bipad-i-96901_6fd5a25134ea.json",
      "ots": "events/archive/hz-bipad-i-96901_6fd5a25134ea.json.ots",
      "stamped": "2026-12-17T17:14:10Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -198177,14 +198230,16 @@
       "failed": [],
       "why": {},
       "at": "2026-12-17T17:22:39Z"
-     }
+     },
+     "bitcoin_block": 980583,
+     "confirmed_checked": "2026-12-17T21:10:25Z"
     },
     {
      "sha256": "bbe32872d23ed387dea33b165e6fc7ce6cca9d1aae5f7c9b105b2a81fd09d750",
      "file": "events/archive/hz-bipad-i-96901_bbe32872d23e.json",
      "ots": "events/archive/hz-bipad-i-96901_bbe32872d23e.json.ots",
      "stamped": "2026-12-17T18:10:49Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -198222,14 +198277,16 @@
       "failed": [],
       "why": {},
       "at": "2026-12-17T18:17:34Z"
-     }
+     },
+     "bitcoin_block": 980581,
+     "confirmed_checked": "2026-12-17T21:10:25Z"
     },
     {
      "sha256": "5061d715d8989b8b6f718a89c6e58e394aa89509618a40710e669b2c1168e35b",
      "file": "events/archive/hz-bipad-i-96901_5061d715d898.json",
      "ots": "events/archive/hz-bipad-i-96901_5061d715d898.json.ots",
      "stamped": "2026-12-17T19:14:25Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -198267,14 +198324,16 @@
       "failed": [],
       "why": {},
       "at": "2026-12-17T19:24:09Z"
-     }
+     },
+     "bitcoin_block": 980581,
+     "confirmed_checked": "2026-12-17T21:10:25Z"
     },
     {
      "sha256": "c4a97607b60f7569db8a9ad78e7cdbebf2c9244602d7a12c1b4b8343b4e5b644",
      "file": "events/archive/hz-bipad-i-96901_c4a97607b60f.json",
      "ots": "events/archive/hz-bipad-i-96901_c4a97607b60f.json.ots",
      "stamped": "2026-12-17T20:04:33Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -198312,6 +198371,53 @@
       "failed": [],
       "why": {},
       "at": "2026-12-17T20:10:34Z"
+     },
+     "bitcoin_block": 980581,
+     "confirmed_checked": "2026-12-17T21:10:25Z"
+    },
+    {
+     "sha256": "96b1c5184c0df26df37355843173a23aee8fca7041a01a933371d1636cb91e36",
+     "file": "events/archive/hz-bipad-i-96901_96b1c5184c0d.json",
+     "ots": "events/archive/hz-bipad-i-96901_96b1c5184c0d.json.ots",
+     "stamped": "2026-12-17T21:10:25Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/hz-bipad-i-96901_96b1c5184c0d.json.FreeTSA.tsr",
+       "time": "Dec 17 21:18:56.823 2026 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/hz-bipad-i-96901_96b1c5184c0d.json.DigiCert.tsr",
+       "time": "Dec 17 21:18:56 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/hz-bipad-i-96901_96b1c5184c0d.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4453290209",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4453290209"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-17T21:19:49Z"
      }
     }
    ],
@@ -198319,7 +198425,7 @@
    "t": "2026-12-05T18:15:00Z",
    "t_detected": "2026-12-05T18:15:00Z",
    "t_prec": "day",
-   "first_seen": "2026-12-17T19:59:56Z",
+   "first_seen": "2026-12-17T21:05:01Z",
    "kind": "Landslide",
    "place": "Mathagadhi Rural Municipality-1",
    "lat": 27.82173,
@@ -198328,7 +198434,7 @@
    "man": "4f53cda18c2baa0c",
    "n": 73,
    "src_n": 1,
-   "built": "2026-12-17T20:04:33Z",
+   "built": "2026-12-17T21:10:25Z",
    "missing": 6
   },
   "news-flood-rasuwa-2026-12-13": {
@@ -202698,7 +202804,7 @@
      "file": "events/archive/news-flood-rasuwa-2026-12-13_d6b04e969472.json",
      "ots": "events/archive/news-flood-rasuwa-2026-12-13_d6b04e969472.json.ots",
      "stamped": "2026-12-17T17:14:10Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -202736,14 +202842,16 @@
       "failed": [],
       "why": {},
       "at": "2026-12-17T17:22:40Z"
-     }
+     },
+     "bitcoin_block": 980581,
+     "confirmed_checked": "2026-12-17T21:10:25Z"
     },
     {
      "sha256": "4c27cb1423dbe9b3e424d1fa77425b2b171fa38f57bb7fad64015e01016189c7",
      "file": "events/archive/news-flood-rasuwa-2026-12-13_4c27cb1423db.json",
      "ots": "events/archive/news-flood-rasuwa-2026-12-13_4c27cb1423db.json.ots",
      "stamped": "2026-12-17T18:10:49Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -202781,14 +202889,16 @@
       "failed": [],
       "why": {},
       "at": "2026-12-17T18:17:35Z"
-     }
+     },
+     "bitcoin_block": 980583,
+     "confirmed_checked": "2026-12-17T21:10:25Z"
     },
     {
      "sha256": "7e51f575ecf2ff8309c10870d684e556331eae0f6334876ff61b0173dea49efb",
      "file": "events/archive/news-flood-rasuwa-2026-12-13_7e51f575ecf2.json",
      "ots": "events/archive/news-flood-rasuwa-2026-12-13_7e51f575ecf2.json.ots",
      "stamped": "2026-12-17T19:14:25Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -202826,14 +202936,16 @@
       "failed": [],
       "why": {},
       "at": "2026-12-17T19:24:10Z"
-     }
+     },
+     "bitcoin_block": 980577,
+     "confirmed_checked": "2026-12-17T21:10:25Z"
     },
     {
      "sha256": "dea9bd851b5d0802a371bd524595589a2dc10556451677e3df9447262e3b6c4c",
      "file": "events/archive/news-flood-rasuwa-2026-12-13_dea9bd851b5d.json",
      "ots": "events/archive/news-flood-rasuwa-2026-12-13_dea9bd851b5d.json.ots",
      "stamped": "2026-12-17T20:04:33Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -202871,6 +202983,53 @@
       "failed": [],
       "why": {},
       "at": "2026-12-17T20:10:35Z"
+     },
+     "bitcoin_block": 980581,
+     "confirmed_checked": "2026-12-17T21:10:25Z"
+    },
+    {
+     "sha256": "1b32c5115d801c41e6964434a058bc8ca7c738d0d28aee4b530b938ea124b3fe",
+     "file": "events/archive/news-flood-rasuwa-2026-12-13_1b32c5115d80.json",
+     "ots": "events/archive/news-flood-rasuwa-2026-12-13_1b32c5115d80.json.ots",
+     "stamped": "2026-12-17T21:10:25Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/news-flood-rasuwa-2026-12-13_1b32c5115d80.json.FreeTSA.tsr",
+       "time": "Dec 17 21:11:43.809 2026 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/news-flood-rasuwa-2026-12-13_1b32c5115d80.json.DigiCert.tsr",
+       "time": "Dec 17 21:11:43 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/news-flood-rasuwa-2026-12-13_1b32c5115d80.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4453198712",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4453198712"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-17T21:19:50Z"
      }
     }
    ],
@@ -202887,9 +203046,9 @@
    "man": "4f53cda18c2baa0c",
    "n": 64,
    "src_n": 4,
-   "built": "2026-12-17T20:04:33Z",
+   "built": "2026-12-17T21:10:25Z",
    "missing": 6
   }
  },
- "updated": "2026-12-17T20:44:05Z"
+ "updated": "2026-12-17T21:10:25Z"
 }
