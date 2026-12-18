@@ -110908,7 +110908,7 @@
       "why": {
        "rfc3161_FreeTSA": "stamp routines:ts_check_status_info:no time stamp token:../crypto/ts/ts_rsp_verify.c:389:status code: rejection, status text: Error during serial number generation., failure codes: addInfoNotAvailable"
       },
-      "at": "2026-12-18T15:43:18Z"
+      "at": "2026-12-18T15:50:27Z"
      },
      "bitcoin_block": 979155,
      "confirmed_checked": "2026-12-07T13:33:22Z"
@@ -205486,6 +205486,51 @@
       "why": {},
       "at": "2026-12-18T15:43:22Z"
      }
+    },
+    {
+     "sha256": "044b2f2d7e7fff7a949bdc8e5a0fbefcc172c949abb6b9af4f75c9554856a8d8",
+     "file": "events/archive/bipad-dolakha-2026-12-18_044b2f2d7e7f.json",
+     "ots": "events/archive/bipad-dolakha-2026-12-18_044b2f2d7e7f.json.ots",
+     "stamped": "2026-12-18T15:44:09Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/bipad-dolakha-2026-12-18_044b2f2d7e7f.json.FreeTSA.tsr",
+       "time": "Dec 18 15:50:00.372 2026 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/bipad-dolakha-2026-12-18_044b2f2d7e7f.json.DigiCert.tsr",
+       "time": "Dec 18 15:50:00 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/bipad-dolakha-2026-12-18_044b2f2d7e7f.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4467677006",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4467677006"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-18T15:50:28Z"
+     }
     }
    ],
    "title": "Dolakha 洪水预警",
@@ -205493,17 +205538,17 @@
    "t_detected": "2026-12-18T15:20:00.000Z",
    "t_prec": null,
    "first_seen": "2026-12-18T15:32:41.120Z",
-   "kind": "洪水",
+   "kind": "洪水、水位越线",
    "place": "Gaurishankar-9, Dolakha",
    "lat": 27.86915,
    "lon": 86.462423,
    "v": 25,
    "man": "4f53cda18c2baa0c",
-   "n": 42,
-   "src_n": 1,
-   "built": "2026-12-18T15:33:17Z",
+   "n": 45,
+   "src_n": 2,
+   "built": "2026-12-18T15:44:09Z",
    "missing": 10
   }
  },
- "updated": "2026-12-18T15:33:17Z"
+ "updated": "2026-12-18T15:44:09Z"
 }
