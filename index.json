@@ -110908,7 +110908,7 @@
       "why": {
        "rfc3161_FreeTSA": "stamp routines:ts_check_status_info:no time stamp token:../crypto/ts/ts_rsp_verify.c:389:status code: rejection, status text: Error during serial number generation., failure codes: addInfoNotAvailable"
       },
-      "at": "2026-12-18T19:11:27Z"
+      "at": "2026-12-18T19:21:32Z"
      },
      "bitcoin_block": 979155,
      "confirmed_checked": "2026-12-07T13:33:22Z"
@@ -206373,6 +206373,51 @@
       "why": {},
       "at": "2026-12-18T19:10:10Z"
      }
+    },
+    {
+     "sha256": "6472bd72e014a7815caf239c525987c40a1dd04cc00d63c67cd0cafb07d25b0b",
+     "file": "events/archive/bipad-dolakha-2026-12-18_6472bd72e014.json",
+     "ots": "events/archive/bipad-dolakha-2026-12-18_6472bd72e014.json.ots",
+     "stamped": "2026-12-18T19:18:19Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/bipad-dolakha-2026-12-18_6472bd72e014.json.FreeTSA.tsr",
+       "time": "Dec 18 19:20:59.009 2026 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/bipad-dolakha-2026-12-18_6472bd72e014.json.DigiCert.tsr",
+       "time": "Dec 18 19:20:59 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/bipad-dolakha-2026-12-18_6472bd72e014.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4470573804",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4470573804"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-18T19:21:33Z"
+     }
     }
    ],
    "title": "Dolakha 洪水预警",
@@ -206387,10 +206432,10 @@
    "v": 25,
    "man": "4f53cda18c2baa0c",
    "n": 53,
-   "src_n": 11,
-   "built": "2026-12-18T19:06:23Z",
-   "missing": 11
+   "src_n": 12,
+   "built": "2026-12-18T19:18:19Z",
+   "missing": 10
   }
  },
- "updated": "2026-12-18T19:11:00Z"
+ "updated": "2026-12-18T19:18:19Z"
 }
