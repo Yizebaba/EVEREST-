@@ -110908,7 +110908,7 @@
       "why": {
        "rfc3161_FreeTSA": "stamp routines:ts_check_status_info:no time stamp token:../crypto/ts/ts_rsp_verify.c:389:status code: rejection, status text: Error during serial number generation., failure codes: addInfoNotAvailable"
       },
-      "at": "2026-12-19T04:48:06Z"
+      "at": "2026-12-19T04:53:16Z"
      },
      "bitcoin_block": 979155,
      "confirmed_checked": "2026-12-07T13:33:22Z"
@@ -203614,7 +203614,7 @@
      "file": "events/archive/bipad-dolakha-2026-12-18_d6ea1c719435.json",
      "ots": "events/archive/bipad-dolakha-2026-12-18_d6ea1c719435.json.ots",
      "stamped": "2026-12-19T03:28:24Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -203652,14 +203652,16 @@
       "failed": [],
       "why": {},
       "at": "2026-12-19T03:32:44Z"
-     }
+     },
+     "bitcoin_block": 980744,
+     "confirmed_checked": "2026-12-19T04:49:07Z"
     },
     {
      "sha256": "2fdf1a285e05fd7c8074641dd35830fcfd82d8c03d50d94394153feb23716f24",
      "file": "events/archive/bipad-dolakha-2026-12-18_2fdf1a285e05.json",
      "ots": "events/archive/bipad-dolakha-2026-12-18_2fdf1a285e05.json.ots",
      "stamped": "2026-12-19T03:42:08Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -203697,7 +203699,9 @@
       "failed": [],
       "why": {},
       "at": "2026-12-19T03:44:38Z"
-     }
+     },
+     "bitcoin_block": 980744,
+     "confirmed_checked": "2026-12-19T04:49:07Z"
     },
     {
      "sha256": "df96009d57d54043c36972588a4a64f749ddf9b00b987959872c449b1ec70e2b",
@@ -203833,6 +203837,51 @@
       "why": {},
       "at": "2026-12-19T04:48:07Z"
      }
+    },
+    {
+     "sha256": "5d513f6d01dcced25234734768e5583625cb4b491a6fe1eca16903d19200e105",
+     "file": "events/archive/bipad-dolakha-2026-12-18_5d513f6d01dc.json",
+     "ots": "events/archive/bipad-dolakha-2026-12-18_5d513f6d01dc.json.ots",
+     "stamped": "2026-12-19T04:49:07Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/bipad-dolakha-2026-12-18_5d513f6d01dc.json.FreeTSA.tsr",
+       "time": "Dec 19 04:52:44.999 2026 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/bipad-dolakha-2026-12-18_5d513f6d01dc.json.DigiCert.tsr",
+       "time": "Dec 19 04:52:45 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/bipad-dolakha-2026-12-18_5d513f6d01dc.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4479816172",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4479816172"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-19T04:53:17Z"
+     }
     }
    ],
    "title": "Dolakha 洪水预警",
@@ -203846,10 +203895,10 @@
    "lon": 86.462423,
    "v": 25,
    "man": "4f53cda18c2baa0c",
-   "n": 101,
-   "src_n": 58,
-   "built": "2026-12-19T04:38:32Z",
-   "missing": 10
+   "n": 104,
+   "src_n": 59,
+   "built": "2026-12-19T04:49:07Z",
+   "missing": 9
   },
   "news-flood-manaslu-2026-12-12": {
    "ots": [
@@ -203905,7 +203954,7 @@
      "file": "events/archive/news-flood-manaslu-2026-12-12_d045e7013af7.json",
      "ots": "events/archive/news-flood-manaslu-2026-12-12_d045e7013af7.json.ots",
      "stamped": "2026-12-19T03:34:22Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -203943,7 +203992,9 @@
       "failed": [],
       "why": {},
       "at": "2026-12-19T03:41:20Z"
-     }
+     },
+     "bitcoin_block": 980744,
+     "confirmed_checked": "2026-12-19T04:49:07Z"
     },
     {
      "sha256": "4760fb6b5f2cbbef98777b12a6cc8ab8468c1b1ce1769e4b0a845e100209617a",
@@ -204008,5 +204059,5 @@
    "missing": 5
   }
  },
- "updated": "2026-12-19T04:38:32Z"
+ "updated": "2026-12-19T04:49:07Z"
 }
