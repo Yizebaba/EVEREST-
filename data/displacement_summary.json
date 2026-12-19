@@ -1,6 +1,6 @@
 {
   "pipeline": "Everest Autonomous InSAR & Multi-Hazard Pipeline (v5.0)",
-  "timestamp_utc": "2026-12-19T11:23:26.373775",
+  "timestamp_utc": "2026-12-19T17:29:41.676379",
   "insar_pair": {
     "master": "2026-11-27",
     "slave": "2026-12-09"
@@ -118,18 +118,10 @@
     "realtime_seismic": {
       "status": "success",
       "source": "USGS Earthquake Hazards Program",
-      "total_events_in_radius": 1,
-      "nearby_earthquake_detected": true,
-      "max_magnitude": 4.5,
-      "events": [
-        {
-          "place": "11 km SW of Ha, Bhutan",
-          "magnitude": 4.5,
-          "depth_km": 10,
-          "distance_km": 236.6,
-          "time": 1797603633848
-        }
-      ]
+      "total_events_in_radius": 0,
+      "nearby_earthquake_detected": false,
+      "max_magnitude": 0.0,
+      "events": []
     },
     "realtime_weather": {
       "status": "success",
@@ -185,12 +177,10 @@
       "uncertainty_reasons": [
         "LOW_INSAR_COHERENCE_NOISE"
       ],
-      "active_evidences": [
-        "Seismic vibration ground motion trigger"
-      ],
+      "active_evidences": [],
       "persistence_index": 0.4,
       "spatial_consistency_index": 0.5,
-      "evidence_score": 0.2,
+      "evidence_score": 0.0,
       "human_verification_required": false,
       "alert_dispatched": false
     },
