@@ -110908,7 +110908,7 @@
       "why": {
        "rfc3161_FreeTSA": "stamp routines:ts_check_status_info:no time stamp token:../crypto/ts/ts_rsp_verify.c:389:status code: rejection, status text: Error during serial number generation., failure codes: addInfoNotAvailable"
       },
-      "at": "2026-12-19T03:19:42Z"
+      "at": "2026-12-19T03:32:43Z"
      },
      "bitcoin_block": 979155,
      "confirmed_checked": "2026-12-07T13:33:22Z"
@@ -188345,7 +188345,7 @@
      "file": "events/archive/news-flood-rasuwa-2026-12-06_c5f576584b90.json",
      "ots": "events/archive/news-flood-rasuwa-2026-12-06_c5f576584b90.json.ots",
      "stamped": "2026-12-19T02:14:02Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -188383,7 +188383,9 @@
       "failed": [],
       "why": {},
       "at": "2026-12-19T02:21:00Z"
-     }
+     },
+     "bitcoin_block": 980736,
+     "confirmed_checked": "2026-12-19T03:28:24Z"
     },
     {
      "sha256": "9044c6e4ac7a7d2747a24483ef7f38a8447c3b5257c38cee5c20e368fe05e9bc",
@@ -201057,7 +201059,7 @@
      "file": "events/archive/hz-bipad-i-96901_483dd2b91d9b.json",
      "ots": "events/archive/hz-bipad-i-96901_483dd2b91d9b.json.ots",
      "stamped": "2026-12-19T02:14:02Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -201095,7 +201097,9 @@
       "failed": [],
       "why": {},
       "at": "2026-12-19T02:21:01Z"
-     }
+     },
+     "bitcoin_block": 980736,
+     "confirmed_checked": "2026-12-19T03:28:24Z"
     },
     {
      "sha256": "d4e73067977f750fcf445c2bdfde12bfc39f2c221bcfa35e2645cb89e413de29",
@@ -203500,6 +203504,51 @@
       "why": {},
       "at": "2026-12-19T03:19:43Z"
      }
+    },
+    {
+     "sha256": "d6ea1c7194358aa8730b6de6d39205a3f7dfb01e1c55ed6b692bd4cd2de822c0",
+     "file": "events/archive/bipad-dolakha-2026-12-18_d6ea1c719435.json",
+     "ots": "events/archive/bipad-dolakha-2026-12-18_d6ea1c719435.json.ots",
+     "stamped": "2026-12-19T03:28:24Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/bipad-dolakha-2026-12-18_d6ea1c719435.json.FreeTSA.tsr",
+       "time": "Dec 19 03:32:05.975 2026 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/bipad-dolakha-2026-12-18_d6ea1c719435.json.DigiCert.tsr",
+       "time": "Dec 19 03:32:06 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/bipad-dolakha-2026-12-18_d6ea1c719435.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4478445291",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4478445291"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-19T03:32:44Z"
+     }
     }
    ],
    "title": "Dolakha 洪水预警",
@@ -203513,10 +203562,10 @@
    "lon": 86.462423,
    "v": 25,
    "man": "4f53cda18c2baa0c",
-   "n": 97,
-   "src_n": 53,
-   "built": "2026-12-19T03:15:12Z",
-   "missing": 11
+   "n": 99,
+   "src_n": 54,
+   "built": "2026-12-19T03:28:24Z",
+   "missing": 10
   },
   "news-flood-manaslu-2026-12-12": {
    "ots": [
@@ -203583,5 +203632,5 @@
    "missing": 6
   }
  },
- "updated": "2026-12-19T03:15:12Z"
+ "updated": "2026-12-19T03:28:24Z"
 }
