@@ -110908,7 +110908,7 @@
       "why": {
        "rfc3161_FreeTSA": "stamp routines:ts_check_status_info:no time stamp token:../crypto/ts/ts_rsp_verify.c:389:status code: rejection, status text: Error during serial number generation., failure codes: addInfoNotAvailable"
       },
-      "at": "2026-12-19T03:14:14Z"
+      "at": "2026-12-19T03:19:42Z"
      },
      "bitcoin_block": 979155,
      "confirmed_checked": "2026-12-07T13:33:22Z"
@@ -203140,7 +203140,7 @@
      "file": "events/archive/bipad-dolakha-2026-12-18_a39dfb831dfc.json",
      "ots": "events/archive/bipad-dolakha-2026-12-18_a39dfb831dfc.json.ots",
      "stamped": "2026-12-19T01:54:21Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -203178,14 +203178,16 @@
       "failed": [],
       "why": {},
       "at": "2026-12-19T02:01:02Z"
-     }
+     },
+     "bitcoin_block": 980735,
+     "confirmed_checked": "2026-12-19T03:15:12Z"
     },
     {
      "sha256": "aab1be752aaa3c369b23adf99bb45810d5b02423c73f2d1f9daa07bef7559ec8",
      "file": "events/archive/bipad-dolakha-2026-12-18_aab1be752aaa.json",
      "ots": "events/archive/bipad-dolakha-2026-12-18_aab1be752aaa.json.ots",
      "stamped": "2026-12-19T02:03:14Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -203223,14 +203225,16 @@
       "failed": [],
       "why": {},
       "at": "2026-12-19T02:06:09Z"
-     }
+     },
+     "bitcoin_block": 980735,
+     "confirmed_checked": "2026-12-19T03:15:12Z"
     },
     {
      "sha256": "bde2ea04423389b7277b623b38861199275bf9fb38c4f492e79d58120473e9e6",
      "file": "events/archive/bipad-dolakha-2026-12-18_bde2ea044233.json",
      "ots": "events/archive/bipad-dolakha-2026-12-18_bde2ea044233.json.ots",
      "stamped": "2026-12-19T02:14:02Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -203268,7 +203272,9 @@
       "failed": [],
       "why": {},
       "at": "2026-12-19T02:21:03Z"
-     }
+     },
+     "bitcoin_block": 980735,
+     "confirmed_checked": "2026-12-19T03:15:12Z"
     },
     {
      "sha256": "c553f91087990175dfffa441abdf79a11dc83ff144db6d11b62f2648de4ade32",
@@ -203449,6 +203455,51 @@
       "why": {},
       "at": "2026-12-19T03:08:58Z"
      }
+    },
+    {
+     "sha256": "bdeeaf3d4e4ba35fe3f93e933e0a50f52022785976a189fdaece101cd8b5508b",
+     "file": "events/archive/bipad-dolakha-2026-12-18_bdeeaf3d4e4b.json",
+     "ots": "events/archive/bipad-dolakha-2026-12-18_bdeeaf3d4e4b.json.ots",
+     "stamped": "2026-12-19T03:15:12Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/bipad-dolakha-2026-12-18_bdeeaf3d4e4b.json.FreeTSA.tsr",
+       "time": "Dec 19 03:18:58.556 2026 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/bipad-dolakha-2026-12-18_bdeeaf3d4e4b.json.DigiCert.tsr",
+       "time": "Dec 19 03:18:58 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/bipad-dolakha-2026-12-18_bdeeaf3d4e4b.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4478178004",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4478178004"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-19T03:19:43Z"
+     }
     }
    ],
    "title": "Dolakha 洪水预警",
@@ -203463,9 +203514,9 @@
    "v": 25,
    "man": "4f53cda18c2baa0c",
    "n": 97,
-   "src_n": 52,
-   "built": "2026-12-19T03:03:23Z",
-   "missing": 9
+   "src_n": 53,
+   "built": "2026-12-19T03:15:12Z",
+   "missing": 11
   },
   "news-flood-manaslu-2026-12-12": {
    "ots": [
@@ -203532,5 +203583,5 @@
    "missing": 6
   }
  },
- "updated": "2026-12-19T03:09:50Z"
+ "updated": "2026-12-19T03:15:12Z"
 }
