@@ -110908,7 +110908,7 @@
       "why": {
        "rfc3161_FreeTSA": "stamp routines:ts_check_status_info:no time stamp token:../crypto/ts/ts_rsp_verify.c:389:status code: rejection, status text: Error during serial number generation., failure codes: addInfoNotAvailable"
       },
-      "at": "2026-12-20T02:15:07Z"
+      "at": "2026-12-20T02:53:23Z"
      },
      "bitcoin_block": 979155,
      "confirmed_checked": "2026-12-07T13:33:22Z"
@@ -189332,7 +189332,7 @@
      "file": "events/archive/news-flood-rasuwa-2026-12-06_0bcd5b1e15c6.json",
      "ots": "events/archive/news-flood-rasuwa-2026-12-06_0bcd5b1e15c6.json.ots",
      "stamped": "2026-12-19T23:12:44Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -189370,7 +189370,9 @@
       "failed": [],
       "why": {},
       "at": "2026-12-19T23:26:07Z"
-     }
+     },
+     "bitcoin_block": 980858,
+     "confirmed_checked": "2026-12-20T02:36:51Z"
     },
     {
      "sha256": "a07a92de4a6a4381e98a772e784b9b55ab1b8018bc4dab4a68f8b4623020ff9e",
@@ -189461,6 +189463,51 @@
       "why": {},
       "at": "2026-12-20T01:41:22Z"
      }
+    },
+    {
+     "sha256": "6feeced3d7f176f36206d4c2f66eeaeb0753fa4d4b356d4f452ebd96b33deb93",
+     "file": "events/archive/news-flood-rasuwa-2026-12-06_6feeced3d7f1.json",
+     "ots": "events/archive/news-flood-rasuwa-2026-12-06_6feeced3d7f1.json.ots",
+     "stamped": "2026-12-20T02:36:51Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/news-flood-rasuwa-2026-12-06_6feeced3d7f1.json.FreeTSA.tsr",
+       "time": "Dec 20 02:49:03.405 2026 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/news-flood-rasuwa-2026-12-06_6feeced3d7f1.json.DigiCert.tsr",
+       "time": "Dec 20 02:49:03 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/news-flood-rasuwa-2026-12-06_6feeced3d7f1.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4501653419",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4501653419"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-20T02:53:24Z"
+     }
     }
    ],
    "title": "Rasuwa 洪水（新闻线索）",
@@ -189474,10 +189521,10 @@
    "lon": 85.3,
    "v": 25,
    "man": "4f53cda18c2baa0c",
-   "n": 63,
+   "n": 64,
    "src_n": 2,
-   "built": "2026-12-20T01:29:02Z",
-   "missing": 6
+   "built": "2026-12-20T02:36:51Z",
+   "missing": 7
   },
   "hz-bipad-i-96901": {
    "ots": [
@@ -203207,23 +203254,68 @@
       "why": {},
       "at": "2026-12-20T01:41:24Z"
      }
+    },
+    {
+     "sha256": "9b84b31a42211e8702d8a43d5ebcdede978dd907d9dc4511f5a6bd533efc2613",
+     "file": "events/archive/hz-bipad-i-96901_9b84b31a4221.json",
+     "ots": "events/archive/hz-bipad-i-96901_9b84b31a4221.json.ots",
+     "stamped": "2026-12-20T02:36:51Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/hz-bipad-i-96901_9b84b31a4221.json.FreeTSA.tsr",
+       "time": "Dec 20 02:52:40.235 2026 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/hz-bipad-i-96901_9b84b31a4221.json.DigiCert.tsr",
+       "time": "Dec 20 02:52:40 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/hz-bipad-i-96901_9b84b31a4221.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4501699763",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4501699763"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-20T02:53:25Z"
+     }
     }
    ],
    "title": "Landslide at Mathagadhi Rural Municipality-1",
    "t": "2026-12-05T18:15:00Z",
    "t_detected": "2026-12-05T18:15:00Z",
    "t_prec": "day",
-   "first_seen": "2026-12-20T01:25:49Z",
+   "first_seen": "2026-12-20T02:30:44Z",
    "kind": "Landslide",
    "place": "Mathagadhi Rural Municipality-1",
    "lat": 27.82173,
    "lon": 83.63419,
    "v": 25,
    "man": "4f53cda18c2baa0c",
-   "n": 73,
+   "n": 72,
    "src_n": 1,
-   "built": "2026-12-20T01:29:02Z",
-   "missing": 5
+   "built": "2026-12-20T02:36:51Z",
+   "missing": 7
   },
   "bipad-dolakha-2026-12-18": {
    "ots": [
@@ -206841,6 +206933,51 @@
       "why": {},
       "at": "2026-12-20T01:41:25Z"
      }
+    },
+    {
+     "sha256": "5730d23810a385b5617f158c5fa7733e95d9128d08dc3d2af0a6e76cfbffec20",
+     "file": "events/archive/bipad-dolakha-2026-12-18_5730d23810a3.json",
+     "ots": "events/archive/bipad-dolakha-2026-12-18_5730d23810a3.json.ots",
+     "stamped": "2026-12-20T02:36:51Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/bipad-dolakha-2026-12-18_5730d23810a3.json.FreeTSA.tsr",
+       "time": "Dec 20 02:43:58.088 2026 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/bipad-dolakha-2026-12-18_5730d23810a3.json.DigiCert.tsr",
+       "time": "Dec 20 02:43:58 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/bipad-dolakha-2026-12-18_5730d23810a3.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4501593820",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4501593820"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-20T02:53:27Z"
+     }
     }
    ],
    "title": "Dolakha 洪水预警",
@@ -206856,8 +206993,8 @@
    "man": "4f53cda18c2baa0c",
    "n": 116,
    "src_n": 61,
-   "built": "2026-12-20T01:29:02Z",
-   "missing": 10
+   "built": "2026-12-20T02:36:51Z",
+   "missing": 9
   },
   "news-flood-manaslu-2026-12-12": {
    "ots": [
@@ -207937,6 +208074,51 @@
       "why": {},
       "at": "2026-12-20T01:41:26Z"
      }
+    },
+    {
+     "sha256": "891be54447c45c354d75dda20884a2b53ece32af8a1eb1d7540b2ffbc2670b16",
+     "file": "events/archive/news-flood-manaslu-2026-12-12_891be54447c4.json",
+     "ots": "events/archive/news-flood-manaslu-2026-12-12_891be54447c4.json.ots",
+     "stamped": "2026-12-20T02:36:51Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/news-flood-manaslu-2026-12-12_891be54447c4.json.FreeTSA.tsr",
+       "time": "Dec 20 02:46:56.942 2026 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/news-flood-manaslu-2026-12-12_891be54447c4.json.DigiCert.tsr",
+       "time": "Dec 20 02:46:57 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/news-flood-manaslu-2026-12-12_891be54447c4.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4501625303",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4501625303"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-20T02:53:28Z"
+     }
     }
    ],
    "title": "Manaslu 洪水（新闻线索）",
@@ -207950,11 +208132,11 @@
    "lon": 84.56,
    "v": 25,
    "man": "4f53cda18c2baa0c",
-   "n": 65,
+   "n": 66,
    "src_n": 7,
-   "built": "2026-12-20T01:29:02Z",
+   "built": "2026-12-20T02:36:51Z",
    "missing": 6
   }
  },
- "updated": "2026-12-20T02:14:29Z"
+ "updated": "2026-12-20T02:36:51Z"
 }
