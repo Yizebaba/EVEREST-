@@ -110908,7 +110908,7 @@
       "why": {
        "rfc3161_FreeTSA": "stamp routines:ts_check_status_info:no time stamp token:../crypto/ts/ts_rsp_verify.c:389:status code: rejection, status text: Error during serial number generation., failure codes: addInfoNotAvailable"
       },
-      "at": "2026-12-22T21:59:12Z"
+      "at": "2026-12-22T22:19:16Z"
      },
      "bitcoin_block": 979155,
      "confirmed_checked": "2026-12-07T13:33:22Z"
@@ -211796,7 +211796,7 @@
      "file": "events/archive/bipad-dolakha-2026-12-18_db5574c69f20.json",
      "ots": "events/archive/bipad-dolakha-2026-12-18_db5574c69f20.json.ots",
      "stamped": "2026-12-22T20:37:55Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -211834,7 +211834,9 @@
       "failed": [],
       "why": {},
       "at": "2026-12-22T20:52:14Z"
-     }
+     },
+     "bitcoin_block": 981229,
+     "confirmed_checked": "2026-12-22T22:00:02Z"
     },
     {
      "sha256": "e26a0b98d370ed139efe6236dc9f686d45668e2d2a9cf50b080ebd7473850ef0",
@@ -215947,7 +215949,7 @@
      "file": "events/archive/news-flood-manaslu-2026-12-12_4c72c9ddac9b.json",
      "ots": "events/archive/news-flood-manaslu-2026-12-12_4c72c9ddac9b.json.ots",
      "stamped": "2026-12-22T20:37:55Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -215985,7 +215987,9 @@
       "failed": [],
       "why": {},
       "at": "2026-12-22T20:52:15Z"
-     }
+     },
+     "bitcoin_block": 981229,
+     "confirmed_checked": "2026-12-22T22:00:02Z"
     },
     {
      "sha256": "4a6f8ef8de36d2c30c1ca8b430946e6ffa8aee1d065c17e99008538b5bf96571",
@@ -216714,7 +216718,7 @@
      "file": "events/archive/news-flood-gorkha-2026-12-22_ff03216aa196.json",
      "ots": "events/archive/news-flood-gorkha-2026-12-22_ff03216aa196.json.ots",
      "stamped": "2026-12-22T20:37:55Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -216752,7 +216756,9 @@
       "failed": [],
       "why": {},
       "at": "2026-12-22T20:52:16Z"
-     }
+     },
+     "bitcoin_block": 981229,
+     "confirmed_checked": "2026-12-22T22:00:02Z"
     },
     {
      "sha256": "bf71685ccebecb7a3e5876cf296a7284e687307923d44fc2a25fd279a58d6b71",
@@ -216798,6 +216804,51 @@
       "why": {},
       "at": "2026-12-22T21:59:15Z"
      }
+    },
+    {
+     "sha256": "dd5bb29d0d92becfc04b6d9349d0b0593be3e5e978251e3dff5b71a84e8d2962",
+     "file": "events/archive/news-flood-gorkha-2026-12-22_dd5bb29d0d92.json",
+     "ots": "events/archive/news-flood-gorkha-2026-12-22_dd5bb29d0d92.json.ots",
+     "stamped": "2026-12-22T22:00:02Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/news-flood-gorkha-2026-12-22_dd5bb29d0d92.json.FreeTSA.tsr",
+       "time": "Dec 22 22:18:52.638 2026 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/news-flood-gorkha-2026-12-22_dd5bb29d0d92.json.DigiCert.tsr",
+       "time": "Dec 22 22:18:52 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/news-flood-gorkha-2026-12-22_dd5bb29d0d92.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4552352586",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4552352586"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-22T22:19:17Z"
+     }
     }
    ],
    "title": "Gorkha 洪水（新闻线索）",
@@ -216811,11 +216862,11 @@
    "lon": 84.63,
    "v": 25,
    "man": "4f53cda18c2baa0c",
-   "n": 61,
-   "src_n": 5,
-   "built": "2026-12-22T21:42:35Z",
+   "n": 63,
+   "src_n": 6,
+   "built": "2026-12-22T22:00:02Z",
    "missing": 9
   }
  },
- "updated": "2026-12-22T21:42:35Z"
+ "updated": "2026-12-22T22:00:02Z"
 }
