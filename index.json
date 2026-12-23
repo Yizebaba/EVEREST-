@@ -110908,7 +110908,7 @@
       "why": {
        "rfc3161_FreeTSA": "stamp routines:ts_check_status_info:no time stamp token:../crypto/ts/ts_rsp_verify.c:389:status code: rejection, status text: Error during serial number generation., failure codes: addInfoNotAvailable"
       },
-      "at": "2026-12-23T10:44:05Z"
+      "at": "2026-12-23T11:20:41Z"
      },
      "bitcoin_block": 979155,
      "confirmed_checked": "2026-12-07T13:33:22Z"
@@ -212360,7 +212360,7 @@
      "file": "events/archive/bipad-dolakha-2026-12-18_65bc107c6ddd.json",
      "ots": "events/archive/bipad-dolakha-2026-12-18_65bc107c6ddd.json.ots",
      "stamped": "2026-12-23T09:03:45Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -212398,7 +212398,9 @@
       "failed": [],
       "why": {},
       "at": "2026-12-23T09:19:24Z"
-     }
+     },
+     "bitcoin_block": 981298,
+     "confirmed_checked": "2026-12-23T11:08:44Z"
     },
     {
      "sha256": "d12aef94e39408c8b75b2313023f39dc6eccf22825ef0f1ba39055aa400bea06",
@@ -212444,6 +212446,51 @@
       "why": {},
       "at": "2026-12-23T10:23:16Z"
      }
+    },
+    {
+     "sha256": "7255b09861ad45236105ff787ba8f0c06915fe4336b4c52d29ff89735a009101",
+     "file": "events/archive/bipad-dolakha-2026-12-18_7255b09861ad.json",
+     "ots": "events/archive/bipad-dolakha-2026-12-18_7255b09861ad.json.ots",
+     "stamped": "2026-12-23T11:08:44Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/bipad-dolakha-2026-12-18_7255b09861ad.json.FreeTSA.tsr",
+       "time": "Dec 23 11:17:19.841 2026 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/bipad-dolakha-2026-12-18_7255b09861ad.json.DigiCert.tsr",
+       "time": "Dec 23 11:17:19 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/bipad-dolakha-2026-12-18_7255b09861ad.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4564763481",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4564763481"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-23T11:20:42Z"
+     }
     }
    ],
    "title": "Dolakha 洪水预警",
@@ -212457,10 +212504,10 @@
    "lon": 86.462423,
    "v": 25,
    "man": "4f53cda18c2baa0c",
-   "n": 128,
+   "n": 126,
    "src_n": 61,
-   "built": "2026-12-23T10:03:55Z",
-   "missing": 6
+   "built": "2026-12-23T11:08:44Z",
+   "missing": 8
   },
   "news-flood-manaslu-2026-12-12": {
    "ots": [
@@ -217159,6 +217206,51 @@
       "why": {},
       "at": "2026-12-23T10:23:17Z"
      }
+    },
+    {
+     "sha256": "9f38ced8d60e601531ac321bd27f0f7d3bf8ed112c2ef2417db89e27f7f47d83",
+     "file": "events/archive/news-flood-manaslu-2026-12-12_9f38ced8d60e.json",
+     "ots": "events/archive/news-flood-manaslu-2026-12-12_9f38ced8d60e.json.ots",
+     "stamped": "2026-12-23T11:08:44Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/news-flood-manaslu-2026-12-12_9f38ced8d60e.json.FreeTSA.tsr",
+       "time": "Dec 23 11:20:03.239 2026 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/news-flood-manaslu-2026-12-12_9f38ced8d60e.json.DigiCert.tsr",
+       "time": "Dec 23 11:20:03 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/news-flood-manaslu-2026-12-12_9f38ced8d60e.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4564799242",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4564799242"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-23T11:20:43Z"
+     }
     }
    ],
    "title": "Manaslu 洪水（新闻线索）",
@@ -217172,10 +217264,10 @@
    "lon": 84.56,
    "v": 25,
    "man": "4f53cda18c2baa0c",
-   "n": 67,
+   "n": 64,
    "src_n": 7,
-   "built": "2026-12-23T10:03:55Z",
-   "missing": 6
+   "built": "2026-12-23T11:08:44Z",
+   "missing": 8
   },
   "news-flood-gorkha-2026-12-22": {
    "ots": [
@@ -218453,7 +218545,7 @@
      "file": "events/archive/news-flood-gorkha-2026-12-22_d91d231c49c4.json",
      "ots": "events/archive/news-flood-gorkha-2026-12-22_d91d231c49c4.json.ots",
      "stamped": "2026-12-23T09:03:45Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -218491,7 +218583,9 @@
       "failed": [],
       "why": {},
       "at": "2026-12-23T09:19:26Z"
-     }
+     },
+     "bitcoin_block": 981298,
+     "confirmed_checked": "2026-12-23T11:08:44Z"
     },
     {
      "sha256": "664660a0740393b709b2393f5a499580b8b9383ee0dfc752e838b797056a7e7f",
@@ -218537,6 +218631,51 @@
       "why": {},
       "at": "2026-12-23T10:23:17Z"
      }
+    },
+    {
+     "sha256": "cde4799481912ff7ea01262c757bc65c54ec2e641b079424922d49e17dacb826",
+     "file": "events/archive/news-flood-gorkha-2026-12-22_cde479948191.json",
+     "ots": "events/archive/news-flood-gorkha-2026-12-22_cde479948191.json.ots",
+     "stamped": "2026-12-23T11:08:44Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/news-flood-gorkha-2026-12-22_cde479948191.json.FreeTSA.tsr",
+       "time": "Dec 23 11:14:55.625 2026 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/news-flood-gorkha-2026-12-22_cde479948191.json.DigiCert.tsr",
+       "time": "Dec 23 11:14:55 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/news-flood-gorkha-2026-12-22_cde479948191.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4564723254",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4564723254"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-23T11:20:44Z"
+     }
     }
    ],
    "title": "Gorkha 洪水（新闻线索）",
@@ -218550,10 +218689,10 @@
    "lon": 84.63,
    "v": 25,
    "man": "4f53cda18c2baa0c",
-   "n": 69,
+   "n": 65,
    "src_n": 8,
-   "built": "2026-12-23T10:03:55Z",
-   "missing": 10
+   "built": "2026-12-23T11:08:44Z",
+   "missing": 12
   },
   "news-wildfire-solukhumbu-2026-12-23": {
    "ots": [
@@ -218609,7 +218748,7 @@
      "file": "events/archive/news-wildfire-solukhumbu-2026-12-23_8eaa6ee0b4e2.json",
      "ots": "events/archive/news-wildfire-solukhumbu-2026-12-23_8eaa6ee0b4e2.json.ots",
      "stamped": "2026-12-23T09:03:45Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -218647,7 +218786,9 @@
       "failed": [],
       "why": {},
       "at": "2026-12-23T09:19:27Z"
-     }
+     },
+     "bitcoin_block": 981298,
+     "confirmed_checked": "2026-12-23T11:08:44Z"
     },
     {
      "sha256": "5c9143e41846871f06edd69e4739e0b50a7f66aace4ab51420b64b408d0c1544",
@@ -218693,6 +218834,51 @@
       "why": {},
       "at": "2026-12-23T10:23:18Z"
      }
+    },
+    {
+     "sha256": "dee31d637259e7e1d84b3a01467ccb91420bad1ee55a1f98b2062b9c0bab0fdc",
+     "file": "events/archive/news-wildfire-solukhumbu-2026-12-23_dee31d637259.json",
+     "ots": "events/archive/news-wildfire-solukhumbu-2026-12-23_dee31d637259.json.ots",
+     "stamped": "2026-12-23T11:08:44Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/news-wildfire-solukhumbu-2026-12-23_dee31d637259.json.FreeTSA.tsr",
+       "time": "Dec 23 11:12:49.028 2026 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/news-wildfire-solukhumbu-2026-12-23_dee31d637259.json.DigiCert.tsr",
+       "time": "Dec 23 11:12:49 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/news-wildfire-solukhumbu-2026-12-23_dee31d637259.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4564688825",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4564688825"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-23T11:20:45Z"
+     }
     }
    ],
    "title": "Solukhumbu 森林火灾（新闻线索）",
@@ -218706,11 +218892,11 @@
    "lon": 86.66,
    "v": 25,
    "man": "4f53cda18c2baa0c",
-   "n": 55,
+   "n": 56,
    "src_n": 2,
-   "built": "2026-12-23T10:03:55Z",
-   "missing": 10
+   "built": "2026-12-23T11:08:44Z",
+   "missing": 12
   }
  },
- "updated": "2026-12-23T10:43:43Z"
+ "updated": "2026-12-23T11:08:44Z"
 }
