@@ -45,8 +45,8 @@
    "id": 19984,
    "title": "Dordi Khola at Sherabeshi( Ambote bazar)",
    "km": 20,
-   "level": 1.13520002365,
-   "at": "2026-12-25T01:30:00+05:45",
+   "level": 1.13619995117,
+   "at": "2026-12-25T02:40:00+05:45",
    "warning": 4.0,
    "danger": null,
    "status": "BELOW WARNING LEVEL",
@@ -67,8 +67,8 @@
    "id": 2725,
    "title": "Marsyangdi at Bhakundabesi",
    "km": 25,
-   "level": 2.8482003212,
-   "at": "2026-12-25T01:30:00+05:45",
+   "level": 2.85150051117,
+   "at": "2026-12-25T02:30:00+05:45",
    "warning": 5.7,
    "danger": 7.2,
    "status": "BELOW WARNING LEVEL",
@@ -78,8 +78,8 @@
    "id": 19615,
    "title": "Khudi Khola at Khudibazar",
    "km": 27,
-   "level": 0.465000152588,
-   "at": "2026-12-25T01:40:00+05:45",
+   "level": 0.475999832153,
+   "at": "2026-12-25T02:40:00+05:45",
    "warning": 4.0,
    "danger": 3.3,
    "status": "BELOW WARNING LEVEL",
@@ -89,8 +89,8 @@
    "id": 3508,
    "title": "Daraudi Khola at Naya Sangu",
    "km": 29,
-   "level": 1.29199981689,
-   "at": "2026-12-25T01:30:00+05:45",
+   "level": 1.31000041962,
+   "at": "2026-12-25T02:40:00+05:45",
    "warning": 3.5,
    "danger": null,
    "status": "BELOW WARNING LEVEL",
@@ -101,7 +101,7 @@
    "title": "Chepe Khola at Garambesi",
    "km": 30,
    "level": 1.42599964142,
-   "at": "2026-12-25T01:40:00+05:45",
+   "at": "2026-12-25T02:40:00+05:45",
    "warning": 3.2,
    "danger": 3.8,
    "status": "BELOW WARNING LEVEL",
@@ -111,8 +111,8 @@
    "id": 30383,
    "title": "Ghap HS",
    "km": 32,
-   "level": 1.41609954834,
-   "at": "2026-12-25T01:35:00+05:45",
+   "level": 1.42189979553,
+   "at": "2026-12-25T02:45:00+05:45",
    "warning": null,
    "danger": null,
    "status": "BELOW WARNING LEVEL",
@@ -133,8 +133,8 @@
    "id": 30742,
    "title": "Marsyangdi River at Dharapani",
    "km": 36,
-   "level": 1.22290039062,
-   "at": "2026-12-25T01:30:00+05:45",
+   "level": 1.24050045013,
+   "at": "2026-12-25T02:40:00+05:45",
    "warning": 4.5,
    "danger": null,
    "status": "BELOW WARNING LEVEL",
@@ -155,8 +155,8 @@
    "id": 2491,
    "title": "Marsyangdi at Bimalnagar",
    "km": 43,
-   "level": 5.70299911499,
-   "at": "2026-12-25T01:30:00+05:45",
+   "level": 5.54999923706,
+   "at": "2026-12-25T02:40:00+05:45",
    "warning": 10.0,
    "danger": null,
    "status": "BELOW WARNING LEVEL",
@@ -166,8 +166,8 @@
    "id": 2704,
    "title": "Madi River at Sisaghat",
    "km": 46,
-   "level": 1.61600017548,
-   "at": "2026-12-25T01:30:00+05:45",
+   "level": 1.6360001564,
+   "at": "2026-12-25T02:40:00+05:45",
    "warning": 3.6,
    "danger": 4.2,
    "status": "BELOW WARNING LEVEL",
@@ -253,7 +253,18 @@
   "accepted": 0,
   "pending": 0
  },
- "news": [],
+ "rshake": {
+  "stations": [
+   {
+    "sta": "R2C6D",
+    "km": 15
+   },
+   {
+    "sta": "S8618",
+    "km": 26
+   }
+  ]
+ },
  "kp_max": 2.0,
  "hazard_links": {
   "n": 37,
@@ -513,16 +524,24 @@
    "t": "2026-12-22T06:12:06Z",
    "src": "Raspberry Shake 地震仪",
    "kind": "MISSING",
-   "text": "台站查询失败（HTTP Error 502: Bad Gateway）",
-   "text_en": "Station query failed (HTTP Error 502: Bad Gateway)",
+   "text": "AM.R2C6D 取不到波形（HTTP Error 502: Bad Gateway）",
+   "text_en": "AM.R2C6D waveform not available (HTTP Error 502: Bad Gateway)",
+   "bound": "Raspberry Shake"
+  },
+  {
+   "t": "2026-12-22T06:12:06Z",
+   "src": "Raspberry Shake 地震仪",
+   "kind": "MISSING",
+   "text": "AM.S8618 取不到波形（HTTP Error 502: Bad Gateway）",
+   "text_en": "AM.S8618 waveform not available (HTTP Error 502: Bad Gateway)",
    "bound": "Raspberry Shake"
   },
   {
    "t": "2026-12-22T06:12:06Z",
    "src": "GDELT 新闻",
-   "kind": "NEUTRAL",
-   "text": "没有找到“Gorkha”的相关新闻",
-   "text_en": "No related news found for “Gorkha”",
+   "kind": "MISSING",
+   "text": "查询失败（HTTP Error 429: Too Many Requests）",
+   "text_en": "Query failed (HTTP Error 429: Too Many Requests)",
    "bound": "GDELT 新闻"
   },
   {
@@ -842,20 +861,6 @@
    "bound": "灾种扫描"
   },
   {
-   "t": "2026-12-24T13:58:00Z",
-   "src": "灾种扫描 · BIPAD 空气质量站",
-   "kind": "SUPPORTING",
-   "hips": [
-    "EN0103",
-    "MH0203",
-    "EN0104"
-   ],
-   "text": "Bharatpur AQI 154.0",
-   "text_en": "Bharatpur AQI 154.0",
-   "url": null,
-   "bound": "灾种扫描"
-  },
-  {
    "t": "2026-12-24T15:56:00Z",
    "src": "灾种扫描 · BIPAD 空气质量站",
    "kind": "SUPPORTING",
@@ -870,7 +875,7 @@
    "bound": "灾种扫描"
   },
   {
-   "t": "2026-12-24T18:53:00Z",
+   "t": "2026-12-24T19:53:00Z",
    "src": "灾种扫描 · BIPAD 空气质量站",
    "kind": "SUPPORTING",
    "hips": [
@@ -878,13 +883,13 @@
     "MH0203",
     "EN0104"
    ],
-   "text": "TU Kirtipur AQI 164.0",
-   "text_en": "TU Kirtipur AQI 164.0",
+   "text": "TU Kirtipur AQI 162.0",
+   "text_en": "TU Kirtipur AQI 162.0",
    "url": null,
    "bound": "灾种扫描"
   },
   {
-   "t": "2026-12-24T18:53:00Z",
+   "t": "2026-12-24T19:53:00Z",
    "src": "灾种扫描 · BIPAD 空气质量站",
    "kind": "SUPPORTING",
    "hips": [
@@ -892,13 +897,13 @@
     "MH0203",
     "EN0104"
    ],
-   "text": "Pulchowk AQI 174.0",
-   "text_en": "Pulchowk AQI 174.0",
+   "text": "Pulchowk AQI 163.0",
+   "text_en": "Pulchowk AQI 163.0",
    "url": null,
    "bound": "灾种扫描"
   },
   {
-   "t": "2026-12-24T18:56:00Z",
+   "t": "2026-12-24T19:56:00Z",
    "src": "灾种扫描 · BIPAD 空气质量站",
    "kind": "SUPPORTING",
    "hips": [
@@ -906,13 +911,13 @@
     "MH0203",
     "EN0104"
    ],
-   "text": "Bhaktapur  AQI 167.0",
-   "text_en": "Bhaktapur  AQI 167.0",
+   "text": "Bhaktapur  AQI 163.0",
+   "text_en": "Bhaktapur  AQI 163.0",
    "url": null,
    "bound": "灾种扫描"
   },
   {
-   "t": "2026-12-24T18:58:00Z",
+   "t": "2026-12-24T19:57:00Z",
    "src": "灾种扫描 · BIPAD 空气质量站",
    "kind": "SUPPORTING",
    "hips": [
@@ -920,13 +925,27 @@
     "MH0203",
     "EN0104"
    ],
-   "text": "Bhaisipati AQI 163.0",
-   "text_en": "Bhaisipati AQI 163.0",
+   "text": "Bharatpur AQI 500.0",
+   "text_en": "Bharatpur AQI 500.0",
    "url": null,
    "bound": "灾种扫描"
   },
   {
-   "t": "2026-12-24T19:02:00Z",
+   "t": "2026-12-24T19:58:00Z",
+   "src": "灾种扫描 · BIPAD 空气质量站",
+   "kind": "SUPPORTING",
+   "hips": [
+    "EN0103",
+    "MH0203",
+    "EN0104"
+   ],
+   "text": "Bhaisipati AQI 157.0",
+   "text_en": "Bhaisipati AQI 157.0",
+   "url": null,
+   "bound": "灾种扫描"
+  },
+  {
+   "t": "2026-12-24T20:02:00Z",
    "src": "灾种扫描 · BIPAD 空气质量站",
    "kind": "SUPPORTING",
    "hips": [
@@ -940,7 +959,7 @@
    "bound": "灾种扫描"
   },
   {
-   "t": "2026-12-24T20:04:51Z",
+   "t": "2026-12-24T21:13:21Z",
    "src": "BIPAD 水位站",
    "kind": "MISSING",
    "text_en": "12 public gauges within 80 km, 9 reporting now; not reporting: Dwang Khola (Chiti, Lamjung), Budhi Gandaki at Aarughat, Ankhu Khola at Ankhu Bagar",
@@ -948,7 +967,7 @@
    "bound": "BIPAD 水位站"
   },
   {
-   "t": "2026-12-24T20:04:51Z",
+   "t": "2026-12-24T21:13:21Z",
    "src": "Copernicus EMS",
    "kind": "NEUTRAL",
    "text_en": "No rapid mapping activated for this event",
@@ -956,7 +975,7 @@
    "bound": "Copernicus EMS"
   },
   {
-   "t": "2026-12-24T20:04:51Z",
+   "t": "2026-12-24T21:13:21Z",
    "src": "Sentinel-1 雷达",
    "kind": "MISSING",
    "text_en": "No new scene after the first public signal yet (filled in automatically)",
@@ -964,7 +983,7 @@
    "bound": "Sentinel-1 雷达"
   },
   {
-   "t": "2026-12-24T20:04:51Z",
+   "t": "2026-12-24T21:13:21Z",
    "src": "Sentinel-2 光学",
    "kind": "MISSING",
    "text_en": "No new scene after the first public signal yet (filled in automatically)",
@@ -972,7 +991,7 @@
    "bound": "Sentinel-2 光学"
   },
   {
-   "t": "2026-12-24T20:04:51Z",
+   "t": "2026-12-24T21:13:21Z",
    "src": "IFRC Montandon",
    "kind": "NEUTRAL",
    "text": "国际灾害事件库里还没有这次事件",
@@ -980,7 +999,7 @@
    "bound": "IFRC Montandon"
   },
   {
-   "t": "2026-12-24T20:04:51Z",
+   "t": "2026-12-24T21:13:21Z",
    "src": "ReliefWeb",
    "kind": "MISSING",
    "text": "需要申请 ReliefWeb appname（未配置）",
@@ -988,7 +1007,7 @@
    "bound": "ReliefWeb"
   },
   {
-   "t": "2026-12-24T20:04:51Z",
+   "t": "2026-12-24T21:13:21Z",
    "src": "Cloudflare Radar",
    "kind": "MISSING",
    "text": "需要 Cloudflare API 令牌（未配置）",
@@ -996,7 +1015,7 @@
    "bound": "Cloudflare Radar"
   },
   {
-   "t": "2026-12-24T20:04:51Z",
+   "t": "2026-12-24T21:13:21Z",
    "src": "NASA FIRMS 火点",
    "kind": "MISSING",
    "text": "需要 FIRMS MAP_KEY（未配置）",
@@ -1004,7 +1023,7 @@
    "bound": "NASA FIRMS"
   },
   {
-   "t": "2026-12-24T20:04:51Z",
+   "t": "2026-12-24T21:13:21Z",
    "src": "NASA 夜间灯光",
    "kind": "MISSING",
    "text": "需要 NASA Earthdata 账号令牌（未配置）",
@@ -1012,7 +1031,7 @@
    "bound": "NASA 夜间灯光"
   },
   {
-   "t": "2026-12-24T20:04:51Z",
+   "t": "2026-12-24T21:13:21Z",
    "src": "Vantor 开放影像",
    "kind": "NEUTRAL",
    "text": "这次事件没有启动开放影像",
@@ -1020,7 +1039,7 @@
    "bound": "Vantor 开放影像"
   }
  ],
- "built": "2026-12-24T20:04:51Z",
+ "built": "2026-12-24T21:13:21Z",
  "bounds": {
   "IO.EVN 地震台": {
    "can": "台站在这一时刻记录到的地面震动强弱（1–5 Hz，相对自身背景）；有数据缺口时说明台站或传输中断。",
@@ -1117,7 +1136,7 @@
  "note": "只陈述公开来源记录了什么、什么时候；不判断成因，不预测。地震台强信号只说明那一刻台站记录到较强震动，来源需要结合其他证据。",
  "receipts": [
   {
-   "t": "2026-12-24T20:07:30Z",
+   "t": "2026-12-24T21:19:02Z",
    "method": "GET",
    "url": "https://geofon.gfz.de/fdsnws/dataselect/1/query?net=IO&sta=EVN&cha=BHZ&starttime=2026-12-21T06:12:06&endtime=2026-12-22T09:12:06",
    "status": 200,
@@ -1126,7 +1145,7 @@
    "type": "application/vnd.fdsn.mseed"
   },
   {
-   "t": "2026-12-24T20:07:33Z",
+   "t": "2026-12-24T21:19:06Z",
    "method": "GET",
    "url": "https://service.iris.edu/fdsnws/dataselect/1/query?net=NK&sta=KKN&cha=BHZ&loc=*&starttime=2026-12-21T06:12:06&endtime=2026-12-22T09:12:06",
    "status": 200,
@@ -1135,17 +1154,17 @@
    "type": "application/vnd.fdsn.mseed"
   },
   {
-   "t": "2026-12-24T20:07:34Z",
+   "t": "2026-12-24T21:19:07Z",
    "method": "GET",
    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&latitude=28.3&longitude=84.63&maxradiuskm=300&starttime=2026-12-21T06:12:06Z&endtime=2026-12-23T06:12:06Z",
    "status": 200,
    "bytes": 323,
-   "sha256": "f4c7ef3c766e445a2d57fbd329808abfafd5ec59feb8acdf381214f5df72742c",
+   "sha256": "249983417a2530743cb63b7ec7c9b404e151616be202e2befbf29387f635aaba",
    "type": "application/json; charset=utf-8",
-   "body": "events/raw/f4c7ef3c766e445a2d57fbd329808abfafd5ec59feb8acdf381214f5df72742c.gz"
+   "body": "events/raw/249983417a2530743cb63b7ec7c9b404e151616be202e2befbf29387f635aaba.gz"
   },
   {
-   "t": "2026-12-24T20:07:35Z",
+   "t": "2026-12-24T21:19:08Z",
    "method": "GET",
    "url": "https://www.seismicportal.eu/fdsnws/event/1/query?format=json&lat=28.3&lon=84.63&maxradius=2.7&start=2026-12-21T06:12:06&end=2026-12-23T06:12:06",
    "status": 204,
@@ -1154,35 +1173,35 @@
    "type": ""
   },
   {
-   "t": "2026-12-24T20:07:37Z",
+   "t": "2026-12-24T21:19:09Z",
    "method": "GET",
    "url": "https://bipadportal.gov.np/api/v1/river-stations/?format=json&limit=100&offset=0",
    "status": 200,
-   "bytes": 73193,
-   "sha256": "40becb38479bf7170c07aa9e202a124ee05304553d4e6ba47d604488552635f1",
+   "bytes": 73169,
+   "sha256": "21c75462c07ee1a3a768cec23b3f9a79c42b32efb025a64da418f061739b6c10",
    "type": "application/json"
   },
   {
-   "t": "2026-12-24T20:07:39Z",
+   "t": "2026-12-24T21:19:12Z",
    "method": "GET",
    "url": "https://bipadportal.gov.np/api/v1/river-stations/?format=json&limit=100&offset=100",
    "status": 200,
-   "bytes": 73124,
-   "sha256": "54636b76800c57ee75ebc469d16334ca37c9be929fd14c54fb2d2004c6473f20",
+   "bytes": 73198,
+   "sha256": "d2c89643ab4179f37d8a4dcbcb944c391c43652f1b627185e74045fbe2cc2a29",
    "type": "application/json"
   },
   {
-   "t": "2026-12-24T20:07:41Z",
+   "t": "2026-12-24T21:19:13Z",
    "method": "GET",
    "url": "https://bipadportal.gov.np/api/v1/river-stations/?format=json&limit=100&offset=200",
    "status": 200,
-   "bytes": 61530,
-   "sha256": "d42432c0e647d4cea3912175b48a4ec87fec7cc3ad623cc9a3dd05cbd7002c19",
+   "bytes": 61474,
+   "sha256": "6c9c6c7b8dc9ae2376a953b1d568650659364f131b12b7aebed40adf78235f8d",
    "type": "application/json",
-   "body": "events/raw/d42432c0e647d4cea3912175b48a4ec87fec7cc3ad623cc9a3dd05cbd7002c19.gz"
+   "body": "events/raw/6c9c6c7b8dc9ae2376a953b1d568650659364f131b12b7aebed40adf78235f8d.gz"
   },
   {
-   "t": "2026-12-24T20:07:42Z",
+   "t": "2026-12-24T21:19:14Z",
    "method": "GET",
    "url": "https://bipadportal.gov.np/api/v1/river-stations/?format=json&limit=100&offset=300",
    "status": 200,
@@ -1192,26 +1211,26 @@
    "body": "events/raw/628a1562f0d9b0619735bfb6ad5e60a3cd7e37f4f1a83a96c3f97fac5400820f.gz"
   },
   {
-   "t": "2026-12-24T20:07:44Z",
+   "t": "2026-12-24T21:19:15Z",
    "method": "GET",
    "url": "https://api.ioda.inetintel.cc.gatech.edu/v2/entities/query?entityType=region&search=Gandaki",
    "status": 200,
    "bytes": 560,
-   "sha256": "96dee34f8bd63181138384e59285b25365f1061a5c48f4f7e9edd851e2e51a39",
+   "sha256": "da142240ecce5891d452f852ea6ee52bc69734afae711827c6bb3743aba84f35",
    "type": "application/json",
-   "body": "events/raw/96dee34f8bd63181138384e59285b25365f1061a5c48f4f7e9edd851e2e51a39.gz"
+   "body": "events/raw/da142240ecce5891d452f852ea6ee52bc69734afae711827c6bb3743aba84f35.gz"
   },
   {
-   "t": "2026-12-24T20:07:46Z",
+   "t": "2026-12-24T21:19:15Z",
    "method": "GET",
    "url": "https://api.ioda.inetintel.cc.gatech.edu/v2/signals/raw/region/3017?from=1797833526&until=1798006326",
    "status": 200,
    "bytes": 115684,
-   "sha256": "444bae7a314b476e67df4790eb435ec4080c4b7d6a7873f886ed0e4106d4d384",
+   "sha256": "27da0e8ec2c7e62abcd80a92be3bc3778d853946b64b983b431ddfd957f975ca",
    "type": "application/json"
   },
   {
-   "t": "2026-12-24T20:07:47Z",
+   "t": "2026-12-24T21:19:16Z",
    "method": "GET",
    "url": "https://rapidmapping.emergency.copernicus.eu/backend/dashboard-api/public-activations-info/?limit=400",
    "status": 200,
@@ -1220,7 +1239,7 @@
    "type": "application/json"
   },
   {
-   "t": "2026-12-24T20:07:47Z",
+   "t": "2026-12-24T21:19:17Z",
    "method": "POST",
    "url": "https://planetarycomputer.microsoft.com/api/stac/v1/search",
    "status": 200,
@@ -1230,7 +1249,7 @@
    "body": "events/raw/089e6d88b570e3d2f0a9551025b1fadf47f78496cea793c02421cde6fa0322a0.gz"
   },
   {
-   "t": "2026-12-24T20:07:47Z",
+   "t": "2026-12-24T21:19:17Z",
    "method": "POST",
    "url": "https://planetarycomputer.microsoft.com/api/stac/v1/search",
    "status": 200,
@@ -1240,7 +1259,7 @@
    "body": "events/raw/972225b3d056011f9c4b1be82a3843e70b2442e6109c86501e454d8abf5b4891.gz"
   },
   {
-   "t": "2026-12-24T20:07:47Z",
+   "t": "2026-12-24T21:19:17Z",
    "method": "POST",
    "url": "https://planetarycomputer.microsoft.com/api/stac/v1/search",
    "status": 200,
@@ -1250,7 +1269,7 @@
    "body": "events/raw/c6284ef3b98d946fb6307215c3480b49687db0f043dce6ee477cd95fcddeb107.gz"
   },
   {
-   "t": "2026-12-24T20:07:48Z",
+   "t": "2026-12-24T21:19:17Z",
    "method": "POST",
    "url": "https://planetarycomputer.microsoft.com/api/stac/v1/search",
    "status": 200,
@@ -1260,7 +1279,7 @@
    "body": "events/raw/fb971d8c3f7ccccba9fac5cf0f4f48af4651ba62d22e01b73fc5f7912552f479.gz"
   },
   {
-   "t": "2026-12-24T20:07:49Z",
+   "t": "2026-12-24T21:19:18Z",
    "method": "POST",
    "url": "https://stac.eodc.eu/api/v1/search",
    "status": 200,
@@ -1269,7 +1288,7 @@
    "type": "application/geo+json"
   },
   {
-   "t": "2026-12-24T20:07:49Z",
+   "t": "2026-12-24T21:19:19Z",
    "method": "POST",
    "url": "https://montandon-eoapi-stage.ifrc.org/stac/search",
    "status": 200,
@@ -1279,37 +1298,37 @@
    "body": "events/raw/4a6be9abf786e3ebcbd6f0508679d5f3dbeb98f50a45044810c73115d5613b41.gz"
   },
   {
-   "t": "2026-12-24T20:07:53Z",
+   "t": "2026-12-24T21:19:28Z",
+   "method": "GET",
+   "url": "https://data.raspberryshake.org/fdsnws/station/1/query?network=AM&latitude=28.3&longitude=84.63&maxradius=1.35&level=channel&format=text&starttime=2026-12-22T00:12:06&endtime=2026-12-22T09:12:06",
+   "status": 200,
+   "bytes": 14105,
+   "sha256": "62a32996fa9980e3270ab31b918d1e7d63cf901b88cfaa8e8325d96244240090",
+   "type": "text/plain; charset=utf-8",
+   "body": "events/raw/62a32996fa9980e3270ab31b918d1e7d63cf901b88cfaa8e8325d96244240090.gz"
+  },
+  {
+   "t": "2026-12-24T21:19:46Z",
    "method": "GET",
    "url": "https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&latitude=28.3&longitude=84.63&maxradiuskm=300&starttime=2026-12-21T06:12:06Z&endtime=2026-12-23T06:12:06Z&minmagnitude=4",
    "status": 200,
    "bytes": 338,
-   "sha256": "45622b6b5dd781fa37a7e8443ad1aabb2603ad8b09364a60b293844751b8c6d2",
+   "sha256": "ad79b65ffbb4dce611583b5eb3bf0f823d69760a02a2d2d9a9fcb56de29570d3",
    "type": "application/json; charset=utf-8",
-   "body": "events/raw/45622b6b5dd781fa37a7e8443ad1aabb2603ad8b09364a60b293844751b8c6d2.gz"
+   "body": "events/raw/ad79b65ffbb4dce611583b5eb3bf0f823d69760a02a2d2d9a9fcb56de29570d3.gz"
   },
   {
-   "t": "2026-12-24T20:08:59Z",
-   "method": "GET",
-   "url": "https://api.gdeltproject.org/api/v2/doc/doc?query=%22Gorkha%22+%28flood+OR+landslide+OR+avalanche+OR+earthquake+OR+%22glacial+lake%22+OR+%22debris+flow%22+OR+snowstorm+OR+rockfall%29+Nepal+sourcelang%3Aenglish&mode=artlist&maxrecords=75&format=json&sort=dateasc&startdatetime=20261221061206&enddatetime=20261224200451",
-   "status": 200,
-   "bytes": 2,
-   "sha256": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
-   "type": "application/json; charset=utf-8",
-   "body": "events/raw/44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a.gz"
-  },
-  {
-   "t": "2026-12-24T20:09:00Z",
+   "t": "2026-12-24T21:20:48Z",
    "method": "GET",
    "url": "https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=Gorkha+2026+flood&format=json&srlimit=5",
    "status": 200,
-   "bytes": 2136,
-   "sha256": "60f8a5e9e50b75ed10039e190e9cf49284c71fb5e0e3f6730903f256fb89ca17",
+   "bytes": 2132,
+   "sha256": "861e078e177123739fa101ace2ec6c0e32dc2229d79de517b8aa66cecf19714a",
    "type": "application/json; charset=utf-8",
-   "body": "events/raw/60f8a5e9e50b75ed10039e190e9cf49284c71fb5e0e3f6730903f256fb89ca17.gz"
+   "body": "events/raw/861e078e177123739fa101ace2ec6c0e32dc2229d79de517b8aa66cecf19714a.gz"
   },
   {
-   "t": "2026-12-24T20:09:00Z",
+   "t": "2026-12-24T21:20:48Z",
    "method": "GET",
    "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=2026+Budhi+Gandaki+flood&rvlimit=1&rvdir=newer&rvprop=timestamp&format=json",
    "status": 200,
@@ -1319,7 +1338,7 @@
    "body": "events/raw/26ecdf61e1e29047d64b1db20dd0265a70171a0734e68dbc31d97dbc6543b85e.gz"
   },
   {
-   "t": "2026-12-24T20:09:00Z",
+   "t": "2026-12-24T21:20:48Z",
    "method": "GET",
    "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=2026+Nepal%E2%80%93Tibet+floods&rvlimit=1&rvdir=newer&rvprop=timestamp&format=json",
    "status": 200,
@@ -1329,7 +1348,7 @@
    "body": "events/raw/d6855fbb07daa708ddbb4b865d4650775c6f90a600f2014f420d5e3a64305208.gz"
   },
   {
-   "t": "2026-12-24T20:09:00Z",
+   "t": "2026-12-24T21:20:48Z",
    "method": "GET",
    "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Timeline+of+the+2026+Nepal%E2%80%93Tibet+floods&rvlimit=1&rvdir=newer&rvprop=timestamp&format=json",
    "status": 200,
@@ -1339,17 +1358,7 @@
    "body": "events/raw/553ed39da47aa49d3b12712733c1cb01aa52422221158c6ab9be28c61cb11af5.gz"
   },
   {
-   "t": "2026-12-24T20:09:00Z",
-   "method": "GET",
-   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Budhi+Gandaki+River&rvlimit=1&rvdir=newer&rvprop=timestamp&format=json",
-   "status": 200,
-   "bytes": 209,
-   "sha256": "1ca1a4f34798b52ecbe4c772df153c2fb16c2c752d5f0c62c6304f6ba8053ecf",
-   "type": "application/json; charset=utf-8",
-   "body": "events/raw/1ca1a4f34798b52ecbe4c772df153c2fb16c2c752d5f0c62c6304f6ba8053ecf.gz"
-  },
-  {
-   "t": "2026-12-24T20:09:00Z",
+   "t": "2026-12-24T21:20:48Z",
    "method": "GET",
    "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Sudan+Gurung&rvlimit=1&rvdir=newer&rvprop=timestamp&format=json",
    "status": 200,
@@ -1359,7 +1368,17 @@
    "body": "events/raw/b3d0a669dc59ec8094442d12f4c897de8afe55b8b2710b52ee8626ebebb392af.gz"
   },
   {
-   "t": "2026-12-24T20:09:00Z",
+   "t": "2026-12-24T21:20:48Z",
+   "method": "GET",
+   "url": "https://en.wikipedia.org/w/api.php?action=query&prop=revisions&titles=Budhi+Gandaki+River&rvlimit=1&rvdir=newer&rvprop=timestamp&format=json",
+   "status": 200,
+   "bytes": 209,
+   "sha256": "1ca1a4f34798b52ecbe4c772df153c2fb16c2c752d5f0c62c6304f6ba8053ecf",
+   "type": "application/json; charset=utf-8",
+   "body": "events/raw/1ca1a4f34798b52ecbe4c772df153c2fb16c2c752d5f0c62c6304f6ba8053ecf.gz"
+  },
+  {
+   "t": "2026-12-24T21:20:48Z",
    "method": "GET",
    "url": "https://data.humdata.org/api/3/action/package_search?q=flood+OR+landslide+OR+avalanche+OR+earthquake+OR+disaster&fq=groups%3Anpl+AND+metadata_created%3A%5B2026-12-21T06%3A12%3A06Z+TO+NOW%5D&sort=metadata_created+asc&rows=10",
    "status": 200,
@@ -1369,7 +1388,7 @@
    "body": "events/raw/57c17659bf3ca406184ebd539b7ba731e17b3c7230d1d9606689e123d07ec1e3.gz"
   },
   {
-   "t": "2026-12-24T20:09:02Z",
+   "t": "2026-12-24T21:20:49Z",
    "method": "GET",
    "url": "https://kp.gfz-potsdam.de/app/json/?start=2026-12-21T06%3A12%3A06Z&end=2026-12-23T06%3A12%3A06Z&index=Kp",
    "status": 200,
