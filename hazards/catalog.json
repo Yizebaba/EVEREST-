@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T04:55:43Z",
+ "updated": "2026-12-25T05:20:56Z",
  "skills": [
   {
    "name": "academy-guide",
@@ -10,28 +10,12 @@
    "raw": "https://raw.githubusercontent.com/anthropics/skills/main/skills/academy-guide/SKILL.md"
   },
   {
-   "name": "algorithmic-art",
-   "desc": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avoid copyright violations.",
-   "license": "Complete terms in LICENSE.txt",
-   "src": "anthropics/skills",
-   "url": "https://github.com/anthropics/skills/tree/main/skills/algorithmic-art",
-   "raw": "https://raw.githubusercontent.com/anthropics/skills/main/skills/algorithmic-art/SKILL.md"
-  },
-  {
    "name": "brand-guidelines",
    "desc": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
    "license": "Complete terms in LICENSE.txt",
    "src": "anthropics/skills",
    "url": "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines",
    "raw": "https://raw.githubusercontent.com/anthropics/skills/main/skills/brand-guidelines/SKILL.md"
-  },
-  {
-   "name": "canvas-design",
-   "desc": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
-   "license": "Complete terms in LICENSE.txt",
-   "src": "anthropics/skills",
-   "url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
-   "raw": "https://raw.githubusercontent.com/anthropics/skills/main/skills/canvas-design/SKILL.md"
   },
   {
    "name": "claude-api",
@@ -72,14 +56,6 @@
    "src": "anthropics/skills",
    "url": "https://github.com/anthropics/skills/tree/main/skills/frontend-design",
    "raw": "https://raw.githubusercontent.com/anthropics/skills/main/skills/frontend-design/SKILL.md"
-  },
-  {
-   "name": "internal-comms",
-   "desc": "A set of resources to help me write all kinds of internal communications, using the formats that my company likes to use. Claude should use this skill whenever asked to write some sort of internal communications (status reports, leadership updates, 3P updates, company newsletters, FAQs, incident reports, project updates, etc.).",
-   "license": "Complete terms in LICENSE.txt",
-   "src": "anthropics/skills",
-   "url": "https://github.com/anthropics/skills/tree/main/skills/internal-comms",
-   "raw": "https://raw.githubusercontent.com/anthropics/skills/main/skills/internal-comms/SKILL.md"
   },
   {
    "name": "mcp-builder",
@@ -136,14 +112,6 @@
    "src": "anthropics/skills",
    "url": "https://github.com/anthropics/skills/tree/main/skills/web-artifacts-builder",
    "raw": "https://raw.githubusercontent.com/anthropics/skills/main/skills/web-artifacts-builder/SKILL.md"
-  },
-  {
-   "name": "webapp-testing",
-   "desc": "Toolkit for interacting with and testing local web applications using Playwright. Supports verifying frontend functionality, debugging UI behavior, capturing browser screenshots, and viewing browser logs.",
-   "license": "Complete terms in LICENSE.txt",
-   "src": "anthropics/skills",
-   "url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
-   "raw": "https://raw.githubusercontent.com/anthropics/skills/main/skills/webapp-testing/SKILL.md"
   },
   {
    "name": "xlsx",
@@ -4858,6 +4826,21 @@
    "updated": "2026-12-20T19:22:41.948361Z"
   },
   {
+   "name": "io.github.cyanheads/satellite-imagery-mcp-server",
+   "title": "",
+   "desc": "Get Sentinel and Landsat satellite images of any place on land by name and date, and measure change.",
+   "version": "0.2.1",
+   "repo": "https://github.com/cyanheads/satellite-imagery-mcp-server",
+   "remote": "https://satellite-imagery.caseyjhand.com/mcp",
+   "pkg": [
+    "npm:@cyanheads/satellite-imagery-mcp-server",
+    "npm:@cyanheads/satellite-imagery-mcp-server"
+   ],
+   "site": "",
+   "term": "satellite",
+   "updated": "2026-12-25T04:59:54.490099Z"
+  },
+  {
    "name": "io.github.cyanheads/usgs-water-mcp-server",
    "title": "",
    "desc": "Query real-time and historical USGS water data from ~8,000 stream gages and groundwater wells.",
@@ -5548,21 +5531,6 @@
    "updated": "2026-10-24T02:56:35.883009Z"
   },
   {
-   "name": "io.github.cyanheads/satellite-imagery-mcp-server",
-   "title": "",
-   "desc": "Get Sentinel and Landsat satellite images of any place on land by name and date, and measure change.",
-   "version": "0.2.0",
-   "repo": "https://github.com/cyanheads/satellite-imagery-mcp-server",
-   "remote": "",
-   "pkg": [
-    "npm:@cyanheads/satellite-imagery-mcp-server",
-    "npm:@cyanheads/satellite-imagery-mcp-server"
-   ],
-   "site": "",
-   "term": "satellite",
-   "updated": "2026-12-24T20:20:04.920688Z"
-  },
-  {
    "name": "io.github.hoon1983/seismic-mcp",
    "title": "",
    "desc": "Unified earthquake data from 20 global seismic agencies, with cross-agency report reconciliation.",
@@ -6011,5 +5979,10 @@
    "updated": "2026-03-29T05:47:42.050751Z"
   }
  ],
- "log": []
+ "log": [
+  "skill skills/algorithmic-art/SKILL.md: HTTP Error 503: Backend.max_conn reached",
+  "skill skills/canvas-design/SKILL.md: HTTP Error 503: Backend.max_conn reached",
+  "skill skills/internal-comms/SKILL.md: HTTP Error 503: Backend.max_conn reached",
+  "skill skills/webapp-testing/SKILL.md: HTTP Error 503: Backend.max_conn reached"
+ ]
 }
