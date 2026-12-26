@@ -1,14 +1,6 @@
 {
- "updated": "2026-12-26T13:41:08Z",
+ "updated": "2026-12-26T14:02:33Z",
  "skills": [
-  {
-   "name": "academy-guide",
-   "desc": "> Stop and check this skill before finishing any reply to a question about how to use Claude or a Claude product — it recommends matching courses, tutorials, and use cases from Claude Academy (academy.claude.com), Anthropic's learning hub. Trigger on: \"how do I\", \"how can I\", \"getting started with\", \"what can Claude do\", \"teach me\", \"learn to use\"; questions about artifacts, projects, skills, plug",
-   "license": "Complete terms in LICENSE.txt",
-   "src": "anthropics/skills",
-   "url": "https://github.com/anthropics/skills/tree/main/skills/academy-guide",
-   "raw": "https://raw.githubusercontent.com/anthropics/skills/main/skills/academy-guide/SKILL.md"
-  },
   {
    "name": "algorithmic-art",
    "desc": "Creating algorithmic art using p5.js with seeded randomness and interactive parameter exploration. Use this when users request creating art using code, generative art, algorithmic art, flow fields, or particle systems. Create original algorithmic art rather than copying existing artists' work to avoid copyright violations.",
@@ -18,36 +10,12 @@
    "raw": "https://raw.githubusercontent.com/anthropics/skills/main/skills/algorithmic-art/SKILL.md"
   },
   {
-   "name": "brand-guidelines",
-   "desc": "Applies Anthropic's official brand colors and typography to any sort of artifact that may benefit from having Anthropic's look-and-feel. Use it when brand colors or style guidelines, visual formatting, or company design standards apply.",
-   "license": "Complete terms in LICENSE.txt",
-   "src": "anthropics/skills",
-   "url": "https://github.com/anthropics/skills/tree/main/skills/brand-guidelines",
-   "raw": "https://raw.githubusercontent.com/anthropics/skills/main/skills/brand-guidelines/SKILL.md"
-  },
-  {
-   "name": "canvas-design",
-   "desc": "Create beautiful visual art in .png and .pdf documents using design philosophy. You should use this skill when the user asks to create a poster, piece of art, design, or other static piece. Create original visual designs, never copying existing artists' work to avoid copyright violations.",
-   "license": "Complete terms in LICENSE.txt",
-   "src": "anthropics/skills",
-   "url": "https://github.com/anthropics/skills/tree/main/skills/canvas-design",
-   "raw": "https://raw.githubusercontent.com/anthropics/skills/main/skills/canvas-design/SKILL.md"
-  },
-  {
    "name": "claude-api",
    "desc": "|- Reference for the Claude API / Anthropic SDK — model ids, pricing, params, streaming, tool use, MCP, agents, caching, token counting, model migration. TRIGGER — read BEFORE opening the target file; don't skip because it \"looks like a one-liner\" — whenever: the prompt names Claude/Anthropic in any form (Claude, Anthropic, Fable, Opus, Sonnet, Haiku, `anthropic`, `@anthropic-ai`, `claude-*`, `us.",
    "license": "Complete terms in LICENSE.txt",
    "src": "anthropics/skills",
    "url": "https://github.com/anthropics/skills/tree/main/skills/claude-api",
    "raw": "https://raw.githubusercontent.com/anthropics/skills/main/skills/claude-api/SKILL.md"
-  },
-  {
-   "name": "discernment-nudge",
-   "desc": "> After you give a substantive answer or draft that the user may act on — advice or recommendations, drafted artifacts such as goals, plans, pitches, proposals, or emails, estimates or projections, analysis or interpretation of data, factual claims they may rely on, or a multi-step argument — invoke this skill BEFORE finalizing your reply and then, if it applies, append 2-3 short follow-up questio",
-   "license": "Complete terms in LICENSE.txt",
-   "src": "anthropics/skills",
-   "url": "https://github.com/anthropics/skills/tree/main/skills/discernment-nudge",
-   "raw": "https://raw.githubusercontent.com/anthropics/skills/main/skills/discernment-nudge/SKILL.md"
   },
   {
    "name": "doc-coauthoring",
@@ -122,14 +90,6 @@
    "raw": "https://raw.githubusercontent.com/anthropics/skills/main/skills/slack-gif-creator/SKILL.md"
   },
   {
-   "name": "theme-factory",
-   "desc": "Toolkit for styling artifacts with a theme. These artifacts can be slides, docs, reportings, HTML landing pages, etc. There are 10 pre-set themes with colors/fonts that you can apply to any artifact that has been creating, or can generate a new theme on-the-fly.",
-   "license": "Complete terms in LICENSE.txt",
-   "src": "anthropics/skills",
-   "url": "https://github.com/anthropics/skills/tree/main/skills/theme-factory",
-   "raw": "https://raw.githubusercontent.com/anthropics/skills/main/skills/theme-factory/SKILL.md"
-  },
-  {
    "name": "web-artifacts-builder",
    "desc": "Suite of tools for creating elaborate, multi-component claude.ai HTML artifacts using modern frontend web technologies (React, Tailwind CSS, shadcn/ui). Use for complex artifacts requiring state management, routing, or shadcn/ui components - not for simple single-file HTML/JSX artifacts.",
    "license": "Complete terms in LICENSE.txt",
@@ -144,14 +104,6 @@
    "src": "anthropics/skills",
    "url": "https://github.com/anthropics/skills/tree/main/skills/webapp-testing",
    "raw": "https://raw.githubusercontent.com/anthropics/skills/main/skills/webapp-testing/SKILL.md"
-  },
-  {
-   "name": "xlsx",
-   "desc": "Use this skill any time a spreadsheet file is the primary input or output. This means any task where the user wants to: open, read, edit, or fix an existing .xlsx, .xlsm, .xltx, .csv, or .tsv file (e.g., adding columns, computing formulas, formatting, charting, cleaning messy data); create a new spreadsheet from scratch or from other data sources; or convert between tabular file formats. Trigger e",
-   "license": "Complete terms in LICENSE.txt",
-   "src": "anthropics/skills",
-   "url": "https://github.com/anthropics/skills/tree/main/skills/xlsx",
-   "raw": "https://raw.githubusercontent.com/anthropics/skills/main/skills/xlsx/SKILL.md"
   },
   {
    "name": "template-skill",
@@ -3795,14 +3747,14 @@
   {
    "name": "app.apick/registry-corporate-search",
    "title": "APICK 법인 등기 검색",
-   "desc": "Find corporate registry targets in Korea by 13-digit corporate registration number or 10-digit..",
-   "version": "1.0.0",
+   "desc": "Find Korean corporate registry records by registration number, business number or company name",
+   "version": "1.0.1",
    "repo": "https://github.com/lead788/apick-mcp-servers",
    "remote": "https://apick.app/mcp/registry-corporate-search",
    "pkg": [],
    "site": "https://apick.app/dev_guide/mcp",
    "term": "gis",
-   "updated": "2026-12-07T07:37:45.713713Z"
+   "updated": "2026-12-26T13:57:55.771059Z"
   },
   {
    "name": "app.apick/registry-doc-verify",
@@ -3899,18 +3851,6 @@
    "site": "https://apick.app/dev_guide/mcp",
    "term": "gis",
    "updated": "2026-12-15T13:48:02.949103Z"
-  },
-  {
-   "name": "app.apick/registry-realestate-search",
-   "title": "APICK 부동산 등기 검색",
-   "desc": "Find real estate registry targets in Korea by road/lot address or 14-digit property number",
-   "version": "1.0.0",
-   "repo": "https://github.com/lead788/apick-mcp-servers",
-   "remote": "https://apick.app/mcp/registry-realestate-search",
-   "pkg": [],
-   "site": "https://apick.app/dev_guide/mcp",
-   "term": "gis",
-   "updated": "2026-12-07T07:37:27.787571Z"
   },
   {
    "name": "app.apick/vehicle-flood-check",
@@ -5985,5 +5925,12 @@
    "updated": "2026-03-29T05:47:42.050751Z"
   }
  ],
- "log": []
+ "log": [
+  "skill skills/academy-guide/SKILL.md: HTTP Error 503: Backend.max_conn reached",
+  "skill skills/brand-guidelines/SKILL.md: HTTP Error 503: Backend.max_conn reached",
+  "skill skills/canvas-design/SKILL.md: HTTP Error 503: Backend.max_conn reached",
+  "skill skills/discernment-nudge/SKILL.md: HTTP Error 503: Backend.max_conn reached",
+  "skill skills/theme-factory/SKILL.md: HTTP Error 503: Backend.max_conn reached",
+  "skill skills/xlsx/SKILL.md: HTTP Error 503: Backend.max_conn reached"
+ ]
 }
