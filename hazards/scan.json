@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-28T14:31:05Z",
+ "updated": "2026-12-28T14:56:12Z",
  "sources": {
   "BIPAD 灾害事件库": {
    "state": "ok",
    "n": 500,
    "local": 500,
    "latest": "2026-12-26T18:15:00Z",
-   "sec": 4.3,
+   "sec": 6.8,
    "window_days": 30,
    "hazard_types": 47,
    "latency": "准实时"
@@ -16,7 +16,7 @@
    "n": 100,
    "local": 100,
    "latest": "2026-12-28T13:56:00Z",
-   "sec": 2.7,
+   "sec": 2.4,
    "latency": "实时"
   },
   "BIPAD 空气质量站": {
@@ -24,7 +24,7 @@
    "n": 11,
    "local": 11,
    "latest": "2026-12-28T14:00:00Z",
-   "sec": 1.5,
+   "sec": 1.6,
    "stations": 31,
    "latency": "实时"
   },
@@ -33,7 +33,7 @@
    "n": 127,
    "local": 0,
    "latest": "2026-12-25T06:00:00Z",
-   "sec": 7.1,
+   "sec": 4.5,
    "latency": "准实时"
   },
   "USGS 地震目录": {
@@ -41,15 +41,15 @@
    "n": 2,
    "local": 2,
    "latest": "2026-12-18T14:20:33Z",
-   "sec": 0.3,
+   "sec": 0.5,
    "latency": "实时"
   },
   "GDACS": {
    "state": "ok",
    "n": 100,
    "local": 0,
-   "latest": "2026-12-28T11:26:32Z",
-   "sec": 2.4,
+   "latest": "2026-12-28T14:25:23Z",
+   "sec": 3.0,
    "latency": "实时"
   },
   "NOAA SWPC 空间天气": {
@@ -72,16 +72,14 @@
    "state": "ok",
    "n": 175,
    "local": 0,
-   "latest": "2026-12-28T14:31:05Z",
-   "sec": 5.1,
+   "latest": "2026-12-28T14:56:12Z",
+   "sec": 3.2,
    "latency": "实时"
   },
   "WHO 疫情通报": {
-   "state": "ok",
-   "n": 100,
-   "local": 0,
-   "latest": "2026-12-20T16:27:18Z",
-   "sec": 0.8,
+   "state": "fail",
+   "err": "The read operation timed out",
+   "sec": 62.0,
    "latency": "准实时"
   },
   "WHO FluNet（尼泊尔）": {
@@ -89,7 +87,7 @@
    "n": 8,
    "local": 8,
    "latest": "2026-12-14T00:00:00Z",
-   "sec": 0.2,
+   "sec": 0.8,
    "latency": "定期"
   },
   "WOAH WAHIS 动物疫情": {
@@ -97,7 +95,7 @@
    "n": 50,
    "local": 0,
    "latest": "2026-12-22T00:00:00Z",
-   "sec": 3.8,
+   "sec": 2.9,
    "latency": "准实时"
   },
   "openFDA 食品药品召回": {
@@ -105,7 +103,7 @@
    "n": 100,
    "local": 0,
    "latest": "2026-12-16T00:00:00Z",
-   "sec": 1.4,
+   "sec": 1.2,
    "latency": "定期"
   },
   "CISA 已利用漏洞": {
@@ -113,14 +111,14 @@
    "n": 59,
    "local": 0,
    "latest": "2026-12-23T00:00:00Z",
-   "sec": 0.2,
+   "sec": 0.3,
    "latency": "准实时"
   },
   "Have I Been Pwned 数据泄露": {
    "state": "ok",
-   "n": 11,
+   "n": 12,
    "local": 0,
-   "latest": "2026-12-28T12:28:49Z",
+   "latest": "2026-12-28T14:36:58Z",
    "sec": 0.6,
    "latency": "准实时"
   },
@@ -134,7 +132,7 @@
    "n": 2,
    "local": 2,
    "latest": "2026-12-24T05:27:00Z",
-   "sec": 0.1,
+   "sec": 0.3,
    "latency": "实时"
   },
   "尼泊尔央行汇率": {
@@ -142,7 +140,7 @@
    "n": 0,
    "local": 0,
    "latest": null,
-   "sec": 3.3,
+   "sec": 2.8,
    "usd_latest": [
     "2026-12-28",
     149.0
@@ -163,7 +161,7 @@
    "n": 7,
    "local": 7,
    "latest": "2026-12-28T07:50:40Z",
-   "sec": 1.6,
+   "sec": 0.5,
    "products": [
     "L2__AER_AI",
     "L2__CH4___",
@@ -178,22 +176,21 @@
   "机场天气实况 METAR": {
    "state": "ok",
    "n": 11,
-   "local": 0,
-   "latest": "2026-12-28T14:30:00Z",
+   "local": 1,
+   "latest": "2026-12-28T14:55:00Z",
    "sec": 0.1,
-   "stations": 5247,
+   "stations": 5221,
    "phenomena": {
-    "霾": 43,
-    "烟": 19,
-    "雾": 84,
-    "持续风 ≥34 节（烈风）": 19,
+    "霾": 46,
+    "雾": 76,
+    "持续风 ≥34 节（烈风）": 20,
+    "阵风 ≥50 节": 4,
     "大雨": 12,
-    "冻雨/冻毛毛雨": 2,
-    "大雪": 2,
-    "飑": 1,
-    "雷暴": 5,
-    "扬沙/浮尘": 3,
-    "阵风 ≥50 节": 2
+    "冻雨/冻毛毛雨": 1,
+    "大雪": 1,
+    "烟": 16,
+    "雷暴": 3,
+    "扬沙/浮尘": 3
    },
    "latency": "实时"
   },
@@ -201,8 +198,8 @@
    "state": "ok",
    "n": 11,
    "local": 0,
-   "latest": "2026-12-28T14:01:00Z",
-   "sec": 0.0,
+   "latest": "2026-12-28T14:50:00Z",
+   "sec": 0.1,
    "latency": "实时"
   },
   "美国风暴实况报告 SPC": {
@@ -217,8 +214,8 @@
    "state": "ok",
    "n": 55,
    "local": 0,
-   "latest": "2026-12-28T14:11:00Z",
-   "sec": 2.6,
+   "latest": "2026-12-28T14:56:00Z",
+   "sec": 1.1,
    "latency": "实时"
   },
   "USGS 火山通告": {
@@ -233,9 +230,9 @@
    "state": "ok",
    "n": 1,
    "local": 0,
-   "latest": "2026-12-28T14:31:05Z",
+   "latest": "2026-12-28T14:56:12Z",
    "sec": 0.1,
-   "new_48h": 19,
+   "new_48h": 20,
    "latency": "实时"
   },
   "abuse.ch ThreatFox": {
@@ -248,7 +245,7 @@
    "state": "ok",
    "n": 1,
    "local": 0,
-   "latest": "2026-12-28T14:31:05Z",
+   "latest": "2026-12-28T14:56:12Z",
    "sec": 0.4,
    "urls": 219,
    "latency": "准实时"
@@ -267,7 +264,7 @@
    "n": 2,
    "local": 0,
    "latest": "2026-12-25T15:58:29Z",
-   "sec": 0.3,
+   "sec": 0.2,
    "latency": "实时"
   },
   "NOAA NCEI 历史灾害库": {
@@ -275,17 +272,17 @@
    "n": 46,
    "local": 0,
    "latest": "2026-11-30T00:00:00Z",
-   "sec": 0.6,
+   "sec": 8.1,
    "latency": "定期"
   },
   "IOC 海平面站": {
    "state": "ok",
    "n": 1,
    "local": 0,
-   "latest": "2026-12-28T14:31:05Z",
-   "sec": 4.4,
+   "latest": "2026-12-28T14:56:12Z",
+   "sec": 4.6,
    "stations": 2337,
-   "reporting_6h": 1630,
+   "reporting_6h": 1631,
    "latency": "实时"
   },
   "IBTrACS 活跃气旋": {
@@ -293,7 +290,7 @@
    "n": 2,
    "local": 0,
    "latest": "2026-12-25T12:00:00Z",
-   "sec": 0.4,
+   "sec": 0.3,
    "latency": "准实时"
   },
   "NSIDC 海冰": {
@@ -301,14 +298,14 @@
    "n": 2,
    "local": 0,
    "latest": "2026-12-27T00:00:00Z",
-   "sec": 3.3,
+   "sec": 1.1,
    "latency": "准实时"
   },
   "史密森尼火山周报": {
    "state": "ok",
    "n": 14,
    "local": 0,
-   "latest": "2026-12-28T14:31:05Z",
+   "latest": "2026-12-28T14:56:12Z",
    "sec": 0.1,
    "latency": "定期"
   },
@@ -316,8 +313,8 @@
    "state": "ok",
    "n": 2,
    "local": 2,
-   "latest": "2026-12-28T14:31:05Z",
-   "sec": 1.2,
+   "latest": "2026-12-28T14:56:12Z",
+   "sec": 2.6,
    "latency": "定期"
   },
   "Global Forest Watch": {
@@ -347,10 +344,10 @@
   },
   "新闻 RSS": {
    "state": "ok",
-   "n": 126,
-   "local": 126,
+   "n": 122,
+   "local": 122,
    "latest": "2026-12-28T11:48:59Z",
-   "sec": 5.5,
+   "sec": 4.8,
    "feeds": {
     "Kathmandu Post": "失败：not well-formed (invalid token): line 1, column 11245",
     "OnlineKhabar English": 20,
@@ -360,21 +357,21 @@
     "Rising Nepal": 10,
     "ReliefWeb（尼泊尔）": 20,
     "Google News（尼泊尔灾害）": 100,
-    "Google News（西藏灾害）": 53
+    "Google News（西藏灾害）": 50
    },
    "latency": "实时"
   }
  },
  "by_latency": {
-  "只有新闻": 112,
+  "只有新闻": 142,
   "实时": 60,
-  "准实时": 101,
-  "定期": 8
+  "准实时": 69,
+  "定期": 10
  },
  "by_state": {
-  "ok_none": 146,
+  "ok_none": 154,
   "local": 81,
-  "global": 50,
+  "global": 42,
   "observed": 4
  },
  "by_family": {
@@ -407,8 +404,8 @@
   },
   "生物": {
    "local": 17,
-   "ok_none": 48,
-   "global": 18
+   "ok_none": 56,
+   "global": 10
   },
   "技术": {
    "local": 20,
@@ -463,9 +460,9 @@
     "航空危险天气通报 SIGMET"
    ],
    "n_90d": 1148,
-   "n_local_90d": 7,
-   "latest": "2026-12-28T14:01:00Z",
-   "latest_title": "VILK 机场实况：雷暴（METAR VILK 280600Z 17004KT 0700 R27/1400 TS SCT020 FEW030CB BKN100 21/20 Q1019 NOSIG）",
+   "n_local_90d": 8,
+   "latest": "2026-12-28T14:50:00Z",
+   "latest_title": "VILK 机场实况：雷暴（METAR VILK 281430Z COR 09006KT 1000 R27/2000 -TSRA SCT020 FEW030CB OVC090 18/18 Q1017 TEMP）",
    "latest_url": "https://aviationweather.gov/data/metar/?ids=VILK",
    "observed": null,
    "state": "local",
@@ -491,10 +488,10 @@
     "美国气象局已观测警报 NWS",
     "航空危险天气通报 SIGMET"
    ],
-   "n_90d": 1929,
-   "n_local_90d": 5,
-   "latest": "2026-12-28T14:01:00Z",
-   "latest_title": "VILK 机场实况：雷暴（METAR VILK 280600Z 17004KT 0700 R27/1400 TS SCT020 FEW030CB BKN100 21/20 Q1019 NOSIG）",
+   "n_90d": 1928,
+   "n_local_90d": 6,
+   "latest": "2026-12-28T14:50:00Z",
+   "latest_title": "VILK 机场实况：雷暴（METAR VILK 281430Z COR 09006KT 1000 R27/2000 -TSRA SCT020 FEW030CB OVC090 18/18 Q1017 TEMP）",
    "latest_url": "https://aviationweather.gov/data/metar/?ids=VILK",
    "observed": null,
    "state": "local",
@@ -549,7 +546,7 @@
    ],
    "n_90d": 1353,
    "n_local_90d": 782,
-   "latest": "2026-12-28T14:30:00Z",
+   "latest": "2026-12-28T14:55:00Z",
    "latest_title": "VEAY 机场实况：雾（METAR VEAY 281300Z 00000KT 0800 R29/1900 MIFG FEW025 SCT100 19/16 Q1016 NOSIG）",
    "latest_url": "https://aviationweather.gov/data/metar/?ids=VEAY",
    "observed": null,
@@ -576,9 +573,9 @@
     "新闻 RSS",
     "机场天气实况 METAR"
    ],
-   "n_90d": 1730,
+   "n_90d": 1729,
    "n_local_90d": 1159,
-   "latest": "2026-12-28T14:30:00Z",
+   "latest": "2026-12-28T14:55:00Z",
    "latest_title": "Damak AQI 172.0",
    "latest_url": null,
    "observed": "Sentinel-5P __AER_AI 覆盖喜马拉雅（有观测，未计算数值）",
@@ -601,10 +598,10 @@
     "新闻 RSS",
     "机场天气实况 METAR"
    ],
-   "n_90d": 504,
+   "n_90d": 503,
    "n_local_90d": 0,
    "latest": "2026-12-28T14:00:00Z",
-   "latest_title": "全球 3 个机场此刻报告“扬沙/浮尘”（例：SAVC、OJAI、FTTJ）",
+   "latest_title": "全球 3 个机场此刻报告“扬沙/浮尘”（例：FTTJ、SAVC、OJAI）",
    "latest_url": "https://aviationweather.gov/data/metar/",
    "observed": null,
    "state": "global",
@@ -631,7 +628,7 @@
     "机场天气实况 METAR",
     "美国气象局已观测警报 NWS"
    ],
-   "n_90d": 667,
+   "n_90d": 666,
    "n_local_90d": 96,
    "latest": "2026-12-28T14:30:00Z",
    "latest_title": "VEAY 机场实况：烟（METAR VEAY 271000Z 05003KT 0800 R29/1100 FU SCT020 BKN100 22/16 Q1017 NOSIG）",
@@ -660,9 +657,9 @@
     "美国气象局已观测警报 NWS",
     "美国风暴实况报告 SPC"
    ],
-   "n_90d": 1086,
+   "n_90d": 1085,
    "n_local_90d": 2,
-   "latest": "2026-12-28T14:00:00Z",
+   "latest": "2026-12-28T14:53:00Z",
    "latest_title": "OnlineKhabar English：Maldives declares national disaster as rare twin cyclones cause widespread damage",
    "latest_url": "https://english.onlinekhabar.com/maldives-declares-national-disaster-as-rare-twin-cyclones-cause-widespread-damage.html",
    "observed": null,
@@ -706,8 +703,8 @@
    ],
    "n_90d": 570,
    "n_local_90d": 0,
-   "latest": "2026-12-28T14:25:00Z",
-   "latest_title": "全球 19 个机场此刻报告“持续风 ≥34 节（烈风）”（例：EHJA、EHFD、ENGC）",
+   "latest": "2026-12-28T14:53:00Z",
+   "latest_title": "全球 20 个机场此刻报告“持续风 ≥34 节（烈风）”（例：PAJN、ENSL、ENSF）",
    "latest_url": "https://aviationweather.gov/data/metar/",
    "observed": null,
    "state": "global",
@@ -756,7 +753,7 @@
     "美国气象局已观测警报 NWS",
     "美国风暴实况报告 SPC"
    ],
-   "n_90d": 504,
+   "n_90d": 503,
    "n_local_90d": 0,
    "latest": "2026-12-26T19:48:00Z",
    "latest_title": "NWS（已观测）Tornado Warning · San Mateo, CA",
@@ -916,9 +913,9 @@
     "新闻 RSS",
     "机场天气实况 METAR"
    ],
-   "n_90d": 594,
+   "n_90d": 593,
    "n_local_90d": 25,
-   "latest": "2026-12-28T14:24:00Z",
+   "latest": "2026-12-28T14:53:00Z",
    "latest_title": "Google News（尼泊尔灾害）：Nepal sees heavy rain in parts, flash flood risk rises in west - DD News",
    "latest_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDNKa0lrTFRWekdqUkFVc3hlNDFWQXFUUElVaFhDZFJhRFNjUGFMVGtqODlON2tZUFh2THhrT0kwMk1LUEhhRWhSNHg4Mm5hN2xxNm9CTzMxbU04WkcxWGMwU0ZnWTFIc2psdktMc2tpZUlJbVR3dWtoQ1V1bXYtY2tNT0ZYcGNSNEtiVTJmVFQ?oc=5",
    "observed": null,
@@ -941,7 +938,7 @@
     "机场天气实况 METAR",
     "美国气象局已观测警报 NWS"
    ],
-   "n_90d": 279,
+   "n_90d": 278,
    "n_local_90d": 0,
    "latest": "2026-12-28T04:14:00Z",
    "latest_title": "全球 1 个机场此刻报告“高吹雪+大风”（例：BGTL）",
@@ -997,7 +994,7 @@
    ],
    "n_90d": 554,
    "n_local_90d": 26,
-   "latest": "2026-12-28T14:20:00Z",
+   "latest": "2026-12-28T14:35:00Z",
    "latest_title": "Rising Nepal：Humla temperature drops to minus nine degree Celsius; snowfall brings joy to farmers despite inconveniences",
    "latest_url": "https://risingnepaldaily.com/news/90344",
    "observed": null,
@@ -1170,8 +1167,8 @@
    ],
    "n_90d": 564,
    "n_local_90d": 0,
-   "latest": "2026-12-28T14:23:00Z",
-   "latest_title": "全球 2 个机场此刻报告“冻雨/冻毛毛雨”（例：PAFR、URWW）",
+   "latest": "2026-12-28T14:52:00Z",
+   "latest_title": "全球 1 个机场此刻报告“冻雨/冻毛毛雨”（例：URWW）",
    "latest_url": "https://aviationweather.gov/data/metar/",
    "observed": null,
    "state": "global",
@@ -1279,8 +1276,8 @@
     "NASA EONET",
     "新闻 RSS"
    ],
-   "n_90d": 862,
-   "n_local_90d": 834,
+   "n_90d": 863,
+   "n_local_90d": 835,
    "latest": "2026-12-28T10:35:48Z",
    "latest_title": "Google News（尼泊尔灾害）：How the Bhotekoshi Flood Exposed Nepal’s ‘Disaster Governance’ - Centre for Investigative Journalism - Nepal",
    "latest_url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNeExJMFV2S0NBdHNDVjBsZjVGNzZVdXdYcGpOUHlaUkVWQzVJQkNhUU1CRWVJX1Q5a0U4cjc4c0FhNUJGdnhoRjFrSDNpNjZyZDRHcnVFU0VwMDU3OEQxQUtFQlFhQXJrU2RtSFZ6aDNab0Z4Qk5UcEpXZlplN0VEUkpZTTJCTVZIQmtJbUFn?oc=5",
@@ -1304,10 +1301,10 @@
     "新闻 RSS",
     "美国气象局已观测警报 NWS"
    ],
-   "n_90d": 571,
+   "n_90d": 570,
    "n_local_90d": 0,
-   "latest": "2026-12-28T14:31:05Z",
-   "latest_title": "全球 2337 个潮位站，最近 6 小时在报 1630 个",
+   "latest": "2026-12-28T14:56:12Z",
+   "latest_title": "全球 2337 个潮位站，最近 6 小时在报 1631 个",
    "latest_url": "https://www.ioc-sealevelmonitoring.org/",
    "observed": null,
    "state": "global",
@@ -1327,10 +1324,10 @@
     "IOC 海平面站",
     "新闻 RSS"
    ],
-   "n_90d": 571,
+   "n_90d": 570,
    "n_local_90d": 0,
-   "latest": "2026-12-28T14:31:05Z",
-   "latest_title": "全球 2337 个潮位站，最近 6 小时在报 1630 个",
+   "latest": "2026-12-28T14:56:12Z",
+   "latest_title": "全球 2337 个潮位站，最近 6 小时在报 1631 个",
    "latest_url": "https://www.ioc-sealevelmonitoring.org/",
    "observed": null,
    "state": "global",
@@ -1377,9 +1374,9 @@
     "新闻 RSS",
     "美国气象局已观测警报 NWS"
    ],
-   "n_90d": 1555,
+   "n_90d": 1566,
    "n_local_90d": 50,
-   "latest": "2026-12-28T14:11:00Z",
+   "latest": "2026-12-28T14:56:00Z",
    "latest_title": "Flood warning at Surunga-4, Saptari",
    "latest_url": null,
    "observed": null,
@@ -1530,10 +1527,10 @@
     "IOC 海平面站",
     "新闻 RSS"
    ],
-   "n_90d": 571,
+   "n_90d": 570,
    "n_local_90d": 0,
-   "latest": "2026-12-28T14:31:05Z",
-   "latest_title": "全球 2337 个潮位站，最近 6 小时在报 1630 个",
+   "latest": "2026-12-28T14:56:12Z",
+   "latest_title": "全球 2337 个潮位站，最近 6 小时在报 1631 个",
    "latest_url": "https://www.ioc-sealevelmonitoring.org/",
    "observed": null,
    "state": "global",
@@ -1553,10 +1550,10 @@
     "IOC 海平面站",
     "新闻 RSS"
    ],
-   "n_90d": 571,
+   "n_90d": 570,
    "n_local_90d": 0,
-   "latest": "2026-12-28T14:31:05Z",
-   "latest_title": "全球 2337 个潮位站，最近 6 小时在报 1630 个",
+   "latest": "2026-12-28T14:56:12Z",
+   "latest_title": "全球 2337 个潮位站，最近 6 小时在报 1631 个",
    "latest_url": "https://www.ioc-sealevelmonitoring.org/",
    "observed": null,
    "state": "global",
@@ -1578,10 +1575,10 @@
     "新闻 RSS",
     "美国气象局已观测警报 NWS"
    ],
-   "n_90d": 571,
+   "n_90d": 570,
    "n_local_90d": 0,
-   "latest": "2026-12-28T14:31:05Z",
-   "latest_title": "全球 2337 个潮位站，最近 6 小时在报 1630 个",
+   "latest": "2026-12-28T14:56:12Z",
+   "latest_title": "全球 2337 个潮位站，最近 6 小时在报 1631 个",
    "latest_url": "https://www.ioc-sealevelmonitoring.org/",
    "observed": null,
    "state": "global",
@@ -1601,10 +1598,10 @@
     "IOC 海平面站",
     "新闻 RSS"
    ],
-   "n_90d": 571,
+   "n_90d": 570,
    "n_local_90d": 0,
-   "latest": "2026-12-28T14:31:05Z",
-   "latest_title": "全球 2337 个潮位站，最近 6 小时在报 1630 个",
+   "latest": "2026-12-28T14:56:12Z",
+   "latest_title": "全球 2337 个潮位站，最近 6 小时在报 1631 个",
    "latest_url": "https://www.ioc-sealevelmonitoring.org/",
    "observed": null,
    "state": "global",
@@ -1960,7 +1957,7 @@
    ],
    "n_90d": 570,
    "n_local_90d": 0,
-   "latest": "2026-12-28T14:31:05Z",
+   "latest": "2026-12-28T14:56:12Z",
    "latest_title": "跟踪中的碎片（四次大型解体事件）2685 个",
    "latest_url": null,
    "observed": null,
@@ -1991,9 +1988,9 @@
     "新闻 RSS",
     "美国气象局已观测警报 NWS"
    ],
-   "n_90d": 415,
+   "n_90d": 416,
    "n_local_90d": 72,
-   "latest": "2026-12-28T11:26:32Z",
+   "latest": "2026-12-28T14:25:23Z",
    "latest_title": "Google News（西藏灾害）：M3.7 earthquake strikes near XIZANG-QINGHAI BORDER REGION - cedarnews.net",
    "latest_url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPZzluclktVlcydGpqTVhhUlFncEhYTGx5cFR0MWtudGZGQTdVZW1TS3hldlZEVEFVWU5OSWM3eVZWMlpLTk9EbTZ2aUxYNF84U04xWjZBbGNOMkZXLVQ1WHc2Vi1sMUNfVzlnVGRNOC1PSWpYX1BTdGppMjN6OTZzOEdmOUtqdTg4QmowT1VEVWNTM09SSDJJcEtlNC10akk?oc=5",
    "observed": null,
@@ -2024,7 +2021,7 @@
    ],
    "n_90d": 31,
    "n_local_90d": 0,
-   "latest": "2026-12-28T14:31:05Z",
+   "latest": "2026-12-28T14:56:12Z",
    "latest_title": "Aira (Japan) - Report for 17 December-23 December 2026 - Continuing Eruptive Activity",
    "latest_url": "https://volcano.si.edu/reports_weekly.cfm",
    "observed": null,
@@ -2059,9 +2056,9 @@
     "美国气象局已观测警报 NWS",
     "航空危险天气通报 SIGMET"
    ],
-   "n_90d": 1168,
+   "n_90d": 1170,
    "n_local_90d": 0,
-   "latest": "2026-12-28T14:31:05Z",
+   "latest": "2026-12-28T14:56:12Z",
    "latest_title": "Aira (Japan) - Report for 17 December-23 December 2026 - Continuing Eruptive Activity",
    "latest_url": "https://volcano.si.edu/reports_weekly.cfm",
    "observed": null,
@@ -2144,7 +2141,7 @@
    ],
    "n_90d": 27,
    "n_local_90d": 0,
-   "latest": "2026-12-28T14:31:05Z",
+   "latest": "2026-12-28T14:56:12Z",
    "latest_title": "Aira (Japan) - Report for 17 December-23 December 2026 - Continuing Eruptive Activity",
    "latest_url": "https://volcano.si.edu/reports_weekly.cfm",
    "observed": "Sentinel-5P __SO2 覆盖喜马拉雅（有观测，未计算数值）",
@@ -2826,9 +2823,9 @@
     "美国林火实时 NIFC",
     "美国气象局已观测警报 NWS"
    ],
-   "n_90d": 1407,
+   "n_90d": 1406,
    "n_local_90d": 7,
-   "latest": "2026-12-28T14:31:05Z",
+   "latest": "2026-12-28T14:56:12Z",
    "latest_title": "Forest Fire at Gorakhani, Khumbu Pasanglhamu Rural Municipality-3",
    "latest_url": "https://bipadportal.gov.np/incidents/97247",
    "observed": null,
@@ -3017,10 +3014,10 @@
     "IOC 海平面站",
     "新闻 RSS"
    ],
-   "n_90d": 571,
+   "n_90d": 570,
    "n_local_90d": 0,
-   "latest": "2026-12-28T14:31:05Z",
-   "latest_title": "全球 2337 个潮位站，最近 6 小时在报 1630 个",
+   "latest": "2026-12-28T14:56:12Z",
+   "latest_title": "全球 2337 个潮位站，最近 6 小时在报 1631 个",
    "latest_url": "https://www.ioc-sealevelmonitoring.org/",
    "observed": null,
    "state": "global",
@@ -3716,10 +3713,9 @@
    "tested_ok": [
     "BIPAD 灾害事件库",
     "WHO FluNet（尼泊尔）",
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
-   "n_90d": 37,
+   "n_90d": 10,
    "n_local_90d": 8,
    "latest": "2026-12-19T19:00:00Z",
    "latest_title": "尼泊尔流感监测第 51 周：检测 25 份，阳性 12",
@@ -3873,7 +3869,6 @@
    ],
    "tested_ok": [
     "BIPAD 灾害事件库",
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
    "n_90d": 0,
@@ -3897,11 +3892,10 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "WOAH WAHIS 动物疫情",
     "新闻 RSS"
    ],
-   "n_90d": 3,
+   "n_90d": 2,
    "n_local_90d": 0,
    "latest": "2026-08-16T00:00:00Z",
    "latest_title": "Colombia · Pathogenic rabbit lagoviruses (Inf. with) (Rabbit haemorrhagic disease)",
@@ -3986,7 +3980,6 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
    "n_90d": 0,
@@ -3996,7 +3989,7 @@
    "latest_url": null,
    "observed": null,
    "state": "ok_none",
-   "rt_tier": "准实时"
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0201",
@@ -4010,11 +4003,10 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "WOAH WAHIS 动物疫情",
     "新闻 RSS"
    ],
-   "n_90d": 2,
+   "n_90d": 1,
    "n_local_90d": 0,
    "latest": "2025-07-25T00:00:00Z",
    "latest_title": "Greece · Anthrax ",
@@ -4034,7 +4026,6 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
    "n_90d": 0,
@@ -4044,7 +4035,7 @@
    "latest_url": null,
    "observed": null,
    "state": "ok_none",
-   "rt_tier": "准实时"
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0203",
@@ -4057,17 +4048,16 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
-   "n_90d": 4,
+   "n_90d": 0,
    "n_local_90d": 0,
-   "latest": "2026-12-03T16:03:26Z",
-   "latest_title": "Arboviral diseases (chikungunya, dengue, Zika) - Global",
-   "latest_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
+   "latest": null,
+   "latest_title": null,
+   "latest_url": null,
    "observed": null,
-   "state": "global",
-   "rt_tier": "准实时"
+   "state": "ok_none",
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0204",
@@ -4080,17 +4070,16 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
-   "n_90d": 4,
+   "n_90d": 2,
    "n_local_90d": 2,
    "latest": "2026-12-20T14:02:27Z",
    "latest_title": "Google News（尼泊尔灾害）：Oral vaccination against cholera rolling out in flood affected areas - Nepalnews.com",
    "latest_url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxQY0Z4OU1RbExXaFBVWlVvRTBya3F3N1JNMnJfdVJ2RlBfaTBnekhPMU44TzVaM1pvX3poMTJ0MkJ5VUVRcTNuNHZjS2cwMGMySHZaX1ZiZGdrMU9KOVFKWVVLMFZLRnF2VXBla0k3d1ZMTl9zUDVQNmdxSTNRZ3VOeXFoS18xSzB3UjVLY0xqYVNMT0ZKRURJMWZxR2dfZXE3SFZXQXl5ek9NakoxN2Y0cmJiV1RTWWxWMUxxMmpLc2tQcXNxSE4zeE55bi05bnNQTVFPTFVn?oc=5",
    "observed": null,
    "state": "local",
-   "rt_tier": "准实时"
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0205",
@@ -4105,10 +4094,9 @@
    ],
    "tested_ok": [
     "BIPAD 灾害事件库",
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
-   "n_90d": 4,
+   "n_90d": 3,
    "n_local_90d": 3,
    "latest": "2026-12-22T08:31:24Z",
    "latest_title": "OnlineKhabar English：How vulnerable is Nepal to MERS coronavirus after cases emerge in China?",
@@ -4128,7 +4116,6 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
    "n_90d": 0,
@@ -4138,7 +4125,7 @@
    "latest_url": null,
    "observed": null,
    "state": "ok_none",
-   "rt_tier": "准实时"
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0207",
@@ -4151,17 +4138,16 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
-   "n_90d": 2,
+   "n_90d": 1,
    "n_local_90d": 1,
    "latest": "2026-12-10T00:48:31Z",
    "latest_title": "Rising Nepal：Heat, rain fuel dengue surge in B'desh",
    "latest_url": "https://risingnepaldaily.com/news/89572",
    "observed": null,
    "state": "local",
-   "rt_tier": "准实时"
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0208",
@@ -4174,17 +4160,16 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
-   "n_90d": 1,
+   "n_90d": 0,
    "n_local_90d": 0,
-   "latest": "2025-11-21T19:00:00Z",
-   "latest_title": "Diphtheria - African Region (AFRO)",
-   "latest_url": "https://www.who.int/emergencies/disease-outbreak-news/item/DON588",
+   "latest": null,
+   "latest_title": null,
+   "latest_url": null,
    "observed": null,
-   "state": "global",
-   "rt_tier": "准实时"
+   "state": "ok_none",
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0209",
@@ -4197,17 +4182,16 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
-   "n_90d": 25,
+   "n_90d": 5,
    "n_local_90d": 4,
    "latest": "2026-12-26T00:00:00Z",
    "latest_title": "Kathmandu Post：Congo says Ebola outbreak death toll tops 7,000",
    "latest_url": "https://kathmandupost.com/world/2026/12/26/congo-says-ebola-outbreak-death-toll-tops-7-000",
    "observed": null,
    "state": "local",
-   "rt_tier": "准实时"
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0210",
@@ -4221,7 +4205,6 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "openFDA 食品药品召回",
     "新闻 RSS"
    ],
@@ -4232,7 +4215,7 @@
    "latest_url": null,
    "observed": null,
    "state": "global",
-   "rt_tier": "准实时"
+   "rt_tier": "定期"
   },
   {
    "code": "BI0211",
@@ -4245,7 +4228,6 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
    "n_90d": 0,
@@ -4255,7 +4237,7 @@
    "latest_url": null,
    "observed": null,
    "state": "ok_none",
-   "rt_tier": "准实时"
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0212",
@@ -4268,7 +4250,6 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
    "n_90d": 0,
@@ -4278,7 +4259,7 @@
    "latest_url": null,
    "observed": null,
    "state": "ok_none",
-   "rt_tier": "准实时"
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0213",
@@ -4291,7 +4272,6 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
    "n_90d": 0,
@@ -4301,7 +4281,7 @@
    "latest_url": null,
    "observed": null,
    "state": "ok_none",
-   "rt_tier": "准实时"
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0214",
@@ -4335,7 +4315,6 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
    "n_90d": 0,
@@ -4345,7 +4324,7 @@
    "latest_url": null,
    "observed": null,
    "state": "ok_none",
-   "rt_tier": "准实时"
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0216",
@@ -4358,7 +4337,6 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
    "n_90d": 0,
@@ -4368,7 +4346,7 @@
    "latest_url": null,
    "observed": null,
    "state": "ok_none",
-   "rt_tier": "准实时"
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0217",
@@ -4381,7 +4359,6 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
    "n_90d": 0,
@@ -4391,7 +4368,7 @@
    "latest_url": null,
    "observed": null,
    "state": "ok_none",
-   "rt_tier": "准实时"
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0218",
@@ -4405,7 +4382,6 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "openFDA 食品药品召回",
     "新闻 RSS"
    ],
@@ -4416,7 +4392,7 @@
    "latest_url": null,
    "observed": null,
    "state": "global",
-   "rt_tier": "准实时"
+   "rt_tier": "定期"
   },
   {
    "code": "BI0219",
@@ -4429,17 +4405,16 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
-   "n_90d": 2,
+   "n_90d": 0,
    "n_local_90d": 0,
-   "latest": "2024-12-27T19:00:00Z",
-   "latest_title": "Acute respiratory infections complicated by malaria (previously undiagnosed disease) - Democratic Republic of the Congo",
-   "latest_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2024-DON547",
+   "latest": null,
+   "latest_title": null,
+   "latest_url": null,
    "observed": null,
-   "state": "global",
-   "rt_tier": "准实时"
+   "state": "ok_none",
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0220",
@@ -4452,17 +4427,16 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
-   "n_90d": 12,
+   "n_90d": 0,
    "n_local_90d": 0,
-   "latest": "2026-01-26T19:00:00Z",
-   "latest_title": "Marburg virus disease- Ethiopia",
-   "latest_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON592",
+   "latest": null,
+   "latest_title": null,
+   "latest_url": null,
    "observed": null,
-   "state": "global",
-   "rt_tier": "准实时"
+   "state": "ok_none",
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0221",
@@ -4475,17 +4449,16 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
-   "n_90d": 10,
+   "n_90d": 6,
    "n_local_90d": 6,
    "latest": "2026-12-18T16:01:59Z",
    "latest_title": "Rising Nepal：Special vaccination campaign in floods-hit areas of Dhading",
    "latest_url": "https://risingnepaldaily.com/news/89931",
    "observed": null,
    "state": "local",
-   "rt_tier": "准实时"
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0222",
@@ -4498,17 +4471,16 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
-   "n_90d": 1,
+   "n_90d": 0,
    "n_local_90d": 0,
-   "latest": "2025-04-11T10:58:47Z",
-   "latest_title": "Invasive meningococcal disease - Kingdom of Saudi Arabia",
-   "latest_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON563",
+   "latest": null,
+   "latest_title": null,
+   "latest_url": null,
    "observed": null,
-   "state": "global",
-   "rt_tier": "准实时"
+   "state": "ok_none",
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0223",
@@ -4521,17 +4493,16 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
-   "n_90d": 4,
+   "n_90d": 3,
    "n_local_90d": 2,
    "latest": "2026-12-22T08:31:24Z",
    "latest_title": "OnlineKhabar English：How vulnerable is Nepal to MERS coronavirus after cases emerge in China?",
    "latest_url": "https://english.onlinekhabar.com/how-vulnerable-is-nepal-to-mers-coronavirus-after-cases-emerge-in-china.html",
    "observed": null,
    "state": "local",
-   "rt_tier": "准实时"
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0224",
@@ -4544,17 +4515,16 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
-   "n_90d": 3,
+   "n_90d": 1,
    "n_local_90d": 0,
    "latest": "2026-12-18T19:00:00Z",
    "latest_title": "Mpox clade Ia-Germany",
    "latest_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON633",
    "observed": null,
    "state": "global",
-   "rt_tier": "准实时"
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0225",
@@ -4588,7 +4558,6 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
    "n_90d": 0,
@@ -4598,7 +4567,7 @@
    "latest_url": null,
    "observed": null,
    "state": "ok_none",
-   "rt_tier": "准实时"
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0227",
@@ -4611,7 +4580,6 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
    "n_90d": 0,
@@ -4621,7 +4589,7 @@
    "latest_url": null,
    "observed": null,
    "state": "ok_none",
-   "rt_tier": "准实时"
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0228",
@@ -4634,7 +4602,6 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
    "n_90d": 0,
@@ -4644,7 +4611,7 @@
    "latest_url": null,
    "observed": null,
    "state": "ok_none",
-   "rt_tier": "准实时"
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0229",
@@ -4657,17 +4624,16 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
-   "n_90d": 4,
+   "n_90d": 1,
    "n_local_90d": 1,
    "latest": "2026-12-12T01:25:46Z",
    "latest_title": "Rising Nepal：Polio worker ban raises health risk",
    "latest_url": "https://risingnepaldaily.com/news/89668",
    "observed": null,
    "state": "local",
-   "rt_tier": "准实时"
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0230",
@@ -4680,7 +4646,6 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
    "n_90d": 0,
@@ -4690,7 +4655,7 @@
    "latest_url": null,
    "observed": null,
    "state": "ok_none",
-   "rt_tier": "准实时"
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0231",
@@ -4703,7 +4668,6 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
    "n_90d": 0,
@@ -4713,7 +4677,7 @@
    "latest_url": null,
    "observed": null,
    "state": "ok_none",
-   "rt_tier": "准实时"
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0232",
@@ -4727,17 +4691,16 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "WOAH WAHIS 动物疫情",
     "新闻 RSS"
    ],
-   "n_90d": 1,
+   "n_90d": 0,
    "n_local_90d": 0,
-   "latest": "2025-07-24T18:00:00Z",
-   "latest_title": "Rabies - Timor-Leste",
-   "latest_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2025-DON576",
+   "latest": null,
+   "latest_title": null,
+   "latest_url": null,
    "observed": null,
-   "state": "global",
+   "state": "ok_none",
    "rt_tier": "准实时"
   },
   {
@@ -4814,7 +4777,6 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
    "n_90d": 0,
@@ -4824,7 +4786,7 @@
    "latest_url": null,
    "observed": null,
    "state": "ok_none",
-   "rt_tier": "准实时"
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0237",
@@ -4838,7 +4800,6 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "WOAH WAHIS 动物疫情",
     "新闻 RSS"
    ],
@@ -4904,17 +4865,16 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
-   "n_90d": 1,
+   "n_90d": 0,
    "n_local_90d": 0,
-   "latest": "2024-10-03T15:35:45Z",
-   "latest_title": "West Nile virus- Barbados",
-   "latest_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2024-DON538",
+   "latest": null,
+   "latest_title": null,
+   "latest_url": null,
    "observed": null,
-   "state": "global",
-   "rt_tier": "准实时"
+   "state": "ok_none",
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0241",
@@ -4927,17 +4887,16 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
-   "n_90d": 4,
+   "n_90d": 1,
    "n_local_90d": 0,
    "latest": "2026-12-18T19:00:00Z",
    "latest_title": "Yellow fever - WHO African Region",
    "latest_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON637",
    "observed": null,
    "state": "global",
-   "rt_tier": "准实时"
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0242",
@@ -4950,17 +4909,16 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
-   "n_90d": 2,
+   "n_90d": 0,
    "n_local_90d": 0,
-   "latest": "2026-12-03T16:03:26Z",
-   "latest_title": "Arboviral diseases (chikungunya, dengue, Zika) - Global",
-   "latest_url": "https://www.who.int/emergencies/disease-outbreak-news/item/2026-DON631",
+   "latest": null,
+   "latest_title": null,
+   "latest_url": null,
    "observed": null,
-   "state": "global",
-   "rt_tier": "准实时"
+   "state": "ok_none",
+   "rt_tier": "只有新闻"
   },
   {
    "code": "BI0243",
@@ -4998,7 +4956,6 @@
    ],
    "tested_ok": [
     "BIPAD 灾害事件库",
-    "WHO 疫情通报",
     "新闻 RSS"
    ],
    "n_90d": 0,
@@ -5026,11 +4983,10 @@
    "tested_ok": [
     "BIPAD 灾害事件库",
     "WHO FluNet（尼泊尔）",
-    "WHO 疫情通报",
     "WOAH WAHIS 动物疫情",
     "新闻 RSS"
    ],
-   "n_90d": 23,
+   "n_90d": 18,
    "n_local_90d": 1,
    "latest": "2026-12-22T00:00:00Z",
    "latest_title": "Kathmandu Post：Bird flu detected at seven sites in Kathmandu Valley since mid-July",
@@ -5074,7 +5030,6 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "WOAH WAHIS 动物疫情",
     "新闻 RSS"
    ],
@@ -5168,7 +5123,6 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "WOAH WAHIS 动物疫情",
     "新闻 RSS"
    ],
@@ -5285,11 +5239,10 @@
     "新闻 RSS"
    ],
    "tested_ok": [
-    "WHO 疫情通报",
     "WOAH WAHIS 动物疫情",
     "新闻 RSS"
    ],
-   "n_90d": 2,
+   "n_90d": 1,
    "n_local_90d": 0,
    "latest": "2026-12-10T00:00:00Z",
    "latest_title": "South Africa · Rift Valley fever virus (Inf. with) ",
@@ -5650,10 +5603,10 @@
     "Have I Been Pwned 数据泄露",
     "新闻 RSS"
    ],
-   "n_90d": 11,
+   "n_90d": 12,
    "n_local_90d": 0,
-   "latest": "2026-12-28T12:28:49Z",
-   "latest_title": "Mouvement Réformateur 泄露 57678 个账号",
+   "latest": "2026-12-28T14:36:58Z",
+   "latest_title": "Leaked.cx 泄露 327296 个账号",
    "latest_url": "https://haveibeenpwned.com/PwnedWebsites",
    "observed": null,
    "state": "global",
@@ -5762,9 +5715,9 @@
     "OpenPhish 钓鱼列表",
     "新闻 RSS"
    ],
-   "n_90d": 578,
+   "n_90d": 577,
    "n_local_90d": 7,
-   "latest": "2026-12-28T14:31:05Z",
+   "latest": "2026-12-28T14:56:12Z",
    "latest_title": "The Himalayan Times：Over 130 foreign nationals detained in a month",
    "latest_url": "https://thehimalayantimes.com/nepal/over-130-foreign-nationals-detained-in-a-month",
    "observed": null,
@@ -6331,8 +6284,8 @@
     "BIPAD 灾害事件库",
     "新闻 RSS"
    ],
-   "n_90d": 16,
-   "n_local_90d": 16,
+   "n_90d": 17,
+   "n_local_90d": 17,
    "latest": "2026-12-27T18:43:36Z",
    "latest_title": "Google News（尼泊尔灾害）：Helicopter crash in Nepal kills all four on board - Al Jazeera",
    "latest_url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxOejctRmxlQXVremlRc1pEeEJEWmNkaUZEVVdGOUJuN0dkYUJGWXMtSVE1QWZNeVpzTjNhS1pYYWt0R1JPeHowU2YxN09pZHZnRTVlc2dsSXl3VkFDVU1wYnpkNzZYTFk3Z3NWelVGSmRkQklpek5EV2NOSXlZYl9qakEtbklSdjVka0VSUGF2d25uRDdpZ2fSAZsBQVVfeXFMUFoxbmZiRzhVa29Bc1NFMGdEZGl6d3hNSEtYMmJUR2J6c3hyS25wc0lmSHBCNFNQRktlcTBkMUFBMVluNkhyUGxGYXpPblZVRTliZGVPNnZ2SERUM2MxNU5WRFh1dTBESExfT0tQMzZ5a2VweTZfbzMxSXBLczI5dzNpemdtbDRkUnF3eTBZaUZMbEt4WDVJQ1NTdlU?oc=5",
