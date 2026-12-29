@@ -63683,7 +63683,7 @@
       "why": {
        "rfc3161_FreeTSA": "stamp routines:ts_check_status_info:no time stamp token:../crypto/ts/ts_rsp_verify.c:389:status code: rejection, status text: Error during serial number generation., failure codes: addInfoNotAvailable"
       },
-      "at": "2026-12-29T16:06:18Z"
+      "at": "2026-12-29T16:44:00Z"
      },
      "bitcoin_block": 979155,
      "confirmed_checked": "2026-12-07T13:33:22Z"
@@ -171809,7 +171809,7 @@
      "file": "events/archive/bipad-dolakha-2026-12-18_253858196e79.json",
      "ots": "events/archive/bipad-dolakha-2026-12-18_253858196e79.json.ots",
      "stamped": "2026-12-29T14:29:54Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -171847,7 +171847,9 @@
       "failed": [],
       "why": {},
       "at": "2026-12-29T14:43:22Z"
-     }
+     },
+     "bitcoin_block": 982185,
+     "confirmed_checked": "2026-12-29T16:29:02Z"
     },
     {
      "sha256": "24b2130f4c9f6f84566cb14e7e3ab152f66c5c6e015fcc83d2601bdd595dbbc0",
@@ -171893,6 +171895,51 @@
       "why": {},
       "at": "2026-12-29T15:36:51Z"
      }
+    },
+    {
+     "sha256": "246028d9b070c1142eaed0efa73c8032f89aa64e47d9eb5808e86e8b1db3952a",
+     "file": "events/archive/bipad-dolakha-2026-12-18_246028d9b070.json",
+     "ots": "events/archive/bipad-dolakha-2026-12-18_246028d9b070.json.ots",
+     "stamped": "2026-12-29T16:29:02Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/bipad-dolakha-2026-12-18_246028d9b070.json.FreeTSA.tsr",
+       "time": "Dec 29 16:39:59.912 2026 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/bipad-dolakha-2026-12-18_246028d9b070.json.DigiCert.tsr",
+       "time": "Dec 29 16:40:00 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/bipad-dolakha-2026-12-18_246028d9b070.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4631606972",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4631606972"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-29T16:44:01Z"
+     }
     }
    ],
    "title": "Dolakha 洪水预警",
@@ -171908,8 +171955,8 @@
    "man": "4f53cda18c2baa0c",
    "n": 130,
    "src_n": 61,
-   "built": "2026-12-29T15:20:05Z",
-   "missing": 7
+   "built": "2026-12-29T16:29:02Z",
+   "missing": 6
   },
   "news-flood-manaslu-2026-12-12": {
    "ots": [
@@ -188661,6 +188708,51 @@
       "why": {},
       "at": "2026-12-29T15:36:52Z"
      }
+    },
+    {
+     "sha256": "5056a9aaa2fb09032aa40ee678765afa78820fd4016101726d18c793fbe218d2",
+     "file": "events/archive/news-flood-gorkha-2026-12-22_5056a9aaa2fb.json",
+     "ots": "events/archive/news-flood-gorkha-2026-12-22_5056a9aaa2fb.json.ots",
+     "stamped": "2026-12-29T16:29:02Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/news-flood-gorkha-2026-12-22_5056a9aaa2fb.json.FreeTSA.tsr",
+       "time": "Dec 29 16:38:19.407 2026 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/news-flood-gorkha-2026-12-22_5056a9aaa2fb.json.DigiCert.tsr",
+       "time": "Dec 29 16:38:19 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/news-flood-gorkha-2026-12-22_5056a9aaa2fb.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4631586189",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4631586189"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-29T16:44:02Z"
+     }
     }
    ],
    "title": "Gorkha 洪水（新闻线索）",
@@ -188674,10 +188766,10 @@
    "lon": 84.63,
    "v": 25,
    "man": "4f53cda18c2baa0c",
-   "n": 76,
+   "n": 75,
    "src_n": 9,
-   "built": "2026-12-29T15:20:05Z",
-   "missing": 8
+   "built": "2026-12-29T16:29:02Z",
+   "missing": 6
   },
   "news-wildfire-solukhumbu-2026-12-23": {
    "ots": [
@@ -195493,6 +195585,51 @@
       "why": {},
       "at": "2026-12-29T15:36:53Z"
      }
+    },
+    {
+     "sha256": "8266e54c3e8ad8e3344ca2ef371cc8b3e73a4011db87addc9ff85d325a8710f0",
+     "file": "events/archive/news-wildfire-solukhumbu-2026-12-23_8266e54c3e8a.json",
+     "ots": "events/archive/news-wildfire-solukhumbu-2026-12-23_8266e54c3e8a.json.ots",
+     "stamped": "2026-12-29T16:29:02Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/news-wildfire-solukhumbu-2026-12-23_8266e54c3e8a.json.FreeTSA.tsr",
+       "time": "Dec 29 16:35:46.7 2026 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/news-wildfire-solukhumbu-2026-12-23_8266e54c3e8a.json.DigiCert.tsr",
+       "time": "Dec 29 16:35:46 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/news-wildfire-solukhumbu-2026-12-23_8266e54c3e8a.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4631550746",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4631550746"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-29T16:44:03Z"
+     }
     }
    ],
    "title": "Solukhumbu 森林火灾（新闻线索）",
@@ -195508,8 +195645,8 @@
    "man": "4f53cda18c2baa0c",
    "n": 69,
    "src_n": 2,
-   "built": "2026-12-29T15:20:05Z",
-   "missing": 7
+   "built": "2026-12-29T16:29:02Z",
+   "missing": 8
   },
   "hz-bipad-i-97310": {
    "ots": [
@@ -196458,7 +196595,7 @@
      "file": "events/archive/hz-bipad-i-97310_8944b7056c77.json",
      "ots": "events/archive/hz-bipad-i-97310_8944b7056c77.json.ots",
      "stamped": "2026-12-29T14:29:54Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -196496,7 +196633,9 @@
       "failed": [],
       "why": {},
       "at": "2026-12-29T14:43:25Z"
-     }
+     },
+     "bitcoin_block": 982185,
+     "confirmed_checked": "2026-12-29T16:29:02Z"
     },
     {
      "sha256": "70b628a84f80aed15003ea8a8f55ec1d5b429dd68fe0ecfa395f85af4b609c2f",
@@ -196542,24 +196681,69 @@
       "why": {},
       "at": "2026-12-29T15:36:54Z"
      }
+    },
+    {
+     "sha256": "c634e8505e7cfbb9859b69def35eb49233e09071d2b18c673ad66d751865b571",
+     "file": "events/archive/hz-bipad-i-97310_c634e8505e7c.json",
+     "ots": "events/archive/hz-bipad-i-97310_c634e8505e7c.json.ots",
+     "stamped": "2026-12-29T16:29:02Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/hz-bipad-i-97310_c634e8505e7c.json.FreeTSA.tsr",
+       "time": "Dec 29 16:43:34.663 2026 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/hz-bipad-i-97310_c634e8505e7c.json.DigiCert.tsr",
+       "time": "Dec 29 16:43:34 2026 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/hz-bipad-i-97310_c634e8505e7c.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4631680990",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4631680990"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2026-12-29T16:44:05Z"
+     }
     }
    ],
    "title": "Air Crash at Chhedchhed, Bigu Rural Municipality-1",
    "t": "2026-12-26T18:15:00Z",
    "t_detected": "2026-12-26T18:15:00Z",
    "t_prec": "day",
-   "first_seen": "2026-12-29T15:15:50Z",
+   "first_seen": "2026-12-29T16:25:36Z",
    "kind": "Others (Non-Natural)",
    "place": "Chhedchhed, Bigu Rural Municipality-1",
    "lat": 27.82349,
    "lon": 86.22218,
    "v": 25,
    "man": "4f53cda18c2baa0c",
-   "n": 63,
+   "n": 64,
    "src_n": 1,
-   "built": "2026-12-29T15:20:05Z",
+   "built": "2026-12-29T16:29:02Z",
    "missing": 7
   }
  },
- "updated": "2026-12-29T16:06:01Z"
+ "updated": "2026-12-29T16:29:02Z"
 }
