@@ -47978,7 +47978,7 @@
       "why": {
        "rfc3161_FreeTSA": "stamp routines:ts_check_status_info:no time stamp token:../crypto/ts/ts_rsp_verify.c:389:status code: rejection, status text: Error during serial number generation., failure codes: addInfoNotAvailable"
       },
-      "at": "2027-01-01T05:17:26Z"
+      "at": "2027-01-01T06:06:07Z"
      },
      "bitcoin_block": 979155,
      "confirmed_checked": "2026-12-07T13:33:22Z"
@@ -144422,7 +144422,7 @@
      "file": "events/archive/bipad-dolakha-2026-12-18_4795bc0d0f8f.json",
      "ots": "events/archive/bipad-dolakha-2026-12-18_4795bc0d0f8f.json.ots",
      "stamped": "2027-01-01T04:38:47Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -144460,6 +144460,53 @@
       "failed": [],
       "why": {},
       "at": "2027-01-01T05:16:22Z"
+     },
+     "bitcoin_block": 982578,
+     "confirmed_checked": "2027-01-01T05:29:45Z"
+    },
+    {
+     "sha256": "a01a074f24aba6da85b13900668c95feab9df8de6307fb25047db351db6ee194",
+     "file": "events/archive/bipad-dolakha-2026-12-18_a01a074f24ab.json",
+     "ots": "events/archive/bipad-dolakha-2026-12-18_a01a074f24ab.json.ots",
+     "stamped": "2027-01-01T05:29:45Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/bipad-dolakha-2026-12-18_a01a074f24ab.json.FreeTSA.tsr",
+       "time": "Jan  1 05:58:27.538 2027 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/bipad-dolakha-2026-12-18_a01a074f24ab.json.DigiCert.tsr",
+       "time": "Jan  1 05:58:27 2027 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/bipad-dolakha-2026-12-18_a01a074f24ab.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4686574248",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4686574248"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2027-01-01T06:06:08Z"
      }
     }
    ],
@@ -144476,8 +144523,8 @@
    "man": "4f53cda18c2baa0c",
    "n": 131,
    "src_n": 61,
-   "built": "2027-01-01T04:38:47Z",
-   "missing": 8
+   "built": "2027-01-01T05:29:45Z",
+   "missing": 7
   },
   "news-flood-manaslu-2026-12-12": {
    "ots": [
@@ -163916,7 +163963,7 @@
      "file": "events/archive/news-flood-gorkha-2026-12-22_0091f8b4d6ad.json",
      "ots": "events/archive/news-flood-gorkha-2026-12-22_0091f8b4d6ad.json.ots",
      "stamped": "2027-01-01T04:38:47Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -163954,6 +164001,53 @@
       "failed": [],
       "why": {},
       "at": "2027-01-01T05:16:23Z"
+     },
+     "bitcoin_block": 982578,
+     "confirmed_checked": "2027-01-01T05:29:45Z"
+    },
+    {
+     "sha256": "f28dfba859871c3a86361ef2908d6724d26ddc4ea1228d6c14d2d6975005a65c",
+     "file": "events/archive/news-flood-gorkha-2026-12-22_f28dfba85987.json",
+     "ots": "events/archive/news-flood-gorkha-2026-12-22_f28dfba85987.json.ots",
+     "stamped": "2027-01-01T05:29:45Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/news-flood-gorkha-2026-12-22_f28dfba85987.json.FreeTSA.tsr",
+       "time": "Jan  1 05:52:51.181 2027 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/news-flood-gorkha-2026-12-22_f28dfba85987.json.DigiCert.tsr",
+       "time": "Jan  1 05:52:51 2027 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/news-flood-gorkha-2026-12-22_f28dfba85987.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4686437097",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4686437097"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2027-01-01T06:06:09Z"
      }
     }
    ],
@@ -163968,10 +164062,10 @@
    "lon": 84.63,
    "v": 25,
    "man": "4f53cda18c2baa0c",
-   "n": 70,
+   "n": 72,
    "src_n": 9,
-   "built": "2027-01-01T04:38:47Z",
-   "missing": 9
+   "built": "2027-01-01T05:29:45Z",
+   "missing": 7
   },
   "news-wildfire-solukhumbu-2026-12-23": {
    "ots": [
@@ -173474,7 +173568,7 @@
      "file": "events/archive/news-wildfire-solukhumbu-2026-12-23_afe3cc12bd4f.json",
      "ots": "events/archive/news-wildfire-solukhumbu-2026-12-23_afe3cc12bd4f.json.ots",
      "stamped": "2027-01-01T04:38:47Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -173512,6 +173606,53 @@
       "failed": [],
       "why": {},
       "at": "2027-01-01T05:16:24Z"
+     },
+     "bitcoin_block": 982579,
+     "confirmed_checked": "2027-01-01T05:29:45Z"
+    },
+    {
+     "sha256": "cf634c5565bc4862e5d2b792c66754ef4ed6b36a8048566569b3c4df9619daa5",
+     "file": "events/archive/news-wildfire-solukhumbu-2026-12-23_cf634c5565bc.json",
+     "ots": "events/archive/news-wildfire-solukhumbu-2026-12-23_cf634c5565bc.json.ots",
+     "stamped": "2027-01-01T05:29:45Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/news-wildfire-solukhumbu-2026-12-23_cf634c5565bc.json.FreeTSA.tsr",
+       "time": "Jan  1 05:45:13.306 2027 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/news-wildfire-solukhumbu-2026-12-23_cf634c5565bc.json.DigiCert.tsr",
+       "time": "Jan  1 05:45:13 2027 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/news-wildfire-solukhumbu-2026-12-23_cf634c5565bc.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4686267146",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4686267146"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2027-01-01T06:06:10Z"
      }
     }
    ],
@@ -173526,9 +173667,9 @@
    "lon": 86.66,
    "v": 25,
    "man": "4f53cda18c2baa0c",
-   "n": 68,
+   "n": 69,
    "src_n": 2,
-   "built": "2027-01-01T04:38:47Z",
+   "built": "2027-01-01T05:29:45Z",
    "missing": 8
   },
   "hz-bipad-i-97310": {
@@ -177290,13 +177431,58 @@
       "why": {},
       "at": "2027-01-01T05:16:25Z"
      }
+    },
+    {
+     "sha256": "c599dfa6d36efa39fe210fade1457eee4fff112cec6d8586fef4c65b5e68ee42",
+     "file": "events/archive/hz-bipad-i-97310_c599dfa6d36e.json",
+     "ots": "events/archive/hz-bipad-i-97310_c599dfa6d36e.json.ots",
+     "stamped": "2027-01-01T05:29:45Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/hz-bipad-i-97310_c599dfa6d36e.json.FreeTSA.tsr",
+       "time": "Jan  1 06:05:51.738 2027 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/hz-bipad-i-97310_c599dfa6d36e.json.DigiCert.tsr",
+       "time": "Jan  1 06:05:51 2027 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/hz-bipad-i-97310_c599dfa6d36e.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4686712305",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4686712305"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2027-01-01T06:06:10Z"
+     }
     }
    ],
    "title": "Air Crash at Chhedchhed, Bigu Rural Municipality-1",
    "t": "2026-12-26T18:15:00Z",
    "t_detected": "2026-12-26T18:15:00Z",
    "t_prec": "day",
-   "first_seen": "2027-01-01T04:36:01Z",
+   "first_seen": "2027-01-01T05:25:41Z",
    "kind": "Others (Non-Natural)",
    "place": "Chhedchhed, Bigu Rural Municipality-1",
    "lat": 27.82349,
@@ -177305,7 +177491,7 @@
    "man": "4f53cda18c2baa0c",
    "n": 60,
    "src_n": 1,
-   "built": "2027-01-01T04:38:47Z",
+   "built": "2027-01-01T05:29:45Z",
    "missing": 9
   },
   "news-flood-rasuwa-2026-12-29": {
@@ -179994,7 +180180,7 @@
      "file": "events/archive/news-flood-rasuwa-2026-12-29_6e09fad7acb5.json",
      "ots": "events/archive/news-flood-rasuwa-2026-12-29_6e09fad7acb5.json.ots",
      "stamped": "2027-01-01T04:38:47Z",
-     "status": "pending",
+     "status": "confirmed",
      "err": null,
      "tsa": [
       {
@@ -180032,6 +180218,53 @@
       "failed": [],
       "why": {},
       "at": "2027-01-01T05:16:26Z"
+     },
+     "bitcoin_block": 982579,
+     "confirmed_checked": "2027-01-01T05:29:45Z"
+    },
+    {
+     "sha256": "d4906f2bb9afa90c9323601f8ebafb8d6bdff9b11cd7a9b5a53cc29a9504ece5",
+     "file": "events/archive/news-flood-rasuwa-2026-12-29_d4906f2bb9af.json",
+     "ots": "events/archive/news-flood-rasuwa-2026-12-29_d4906f2bb9af.json.ots",
+     "stamped": "2027-01-01T05:29:45Z",
+     "status": "pending",
+     "err": null,
+     "tsa": [
+      {
+       "tsa": "FreeTSA",
+       "file": "events/archive/news-flood-rasuwa-2026-12-29_d4906f2bb9af.json.FreeTSA.tsr",
+       "time": "Jan  1 05:37:44.632 2027 GMT"
+      },
+      {
+       "tsa": "DigiCert",
+       "file": "events/archive/news-flood-rasuwa-2026-12-29_d4906f2bb9af.json.DigiCert.tsr",
+       "time": "Jan  1 05:37:44 2027 GMT"
+      }
+     ],
+     "sigstore": {
+      "file": "events/archive/news-flood-rasuwa-2026-12-29_d4906f2bb9af.json.sigstore.json",
+      "identity": "https://github.com/Yizebaba/EVEREST-/.github/workflows/evidence.yml@refs/heads/events",
+      "rekor_log_index": "4686123894",
+      "self_verified": true,
+      "rekor": "https://search.sigstore.dev/?logIndex=4686123894"
+     },
+     "verify": {
+      "checks": {
+       "sha256_python": true,
+       "sha256_coreutils": true,
+       "rfc3161_FreeTSA": true,
+       "rfc3161_DigiCert": true,
+       "sigstore_cosign": true,
+       "sigstore_python": true,
+       "ots_parse": true,
+       "prov": true,
+       "rocrate": true
+      },
+      "passed": 9,
+      "total": 9,
+      "failed": [],
+      "why": {},
+      "at": "2027-01-01T06:06:11Z"
      }
     }
    ],
@@ -180046,10 +180279,10 @@
    "lon": 85.3,
    "v": 25,
    "man": "4f53cda18c2baa0c",
-   "n": 56,
+   "n": 55,
    "src_n": 3,
-   "built": "2027-01-01T04:38:47Z",
-   "missing": 10
+   "built": "2027-01-01T05:29:45Z",
+   "missing": 11
   },
   "hz-bipad-i-96901": {
    "ots": [
@@ -180118,5 +180351,5 @@
    "missing": 6
   }
  },
- "updated": "2027-01-01T05:17:12Z"
+ "updated": "2027-01-01T05:29:45Z"
 }
