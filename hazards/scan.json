@@ -1,12 +1,12 @@
 {
- "updated": "2027-01-02T17:31:16Z",
+ "updated": "2027-01-02T17:55:38Z",
  "sources": {
   "BIPAD 灾害事件库": {
    "state": "ok",
    "n": 500,
    "local": 500,
    "latest": "2027-01-01T18:15:00Z",
-   "sec": 4.1,
+   "sec": 4.5,
    "window_days": 30,
    "hazard_types": 47,
    "latency": "准实时"
@@ -16,7 +16,7 @@
    "n": 100,
    "local": 100,
    "latest": "2026-12-31T23:58:00Z",
-   "sec": 2.1,
+   "sec": 2.0,
    "latency": "实时"
   },
   "BIPAD 空气质量站": {
@@ -33,7 +33,7 @@
    "n": 103,
    "local": 0,
    "latest": "2026-12-31T00:00:00Z",
-   "sec": 2.2,
+   "sec": 0.1,
    "latency": "准实时"
   },
   "USGS 地震目录": {
@@ -41,7 +41,7 @@
    "n": 4,
    "local": 2,
    "latest": "2026-12-31T02:17:00Z",
-   "sec": 0.8,
+   "sec": 0.4,
    "latency": "实时"
   },
   "GDACS": {
@@ -49,7 +49,7 @@
    "n": 100,
    "local": 0,
    "latest": "2027-01-02T15:15:30Z",
-   "sec": 16.0,
+   "sec": 1.0,
    "latency": "实时"
   },
   "NOAA SWPC 空间天气": {
@@ -57,7 +57,7 @@
    "n": 86,
    "local": 86,
    "latest": "2027-01-02T05:00:18Z",
-   "sec": 0.1,
+   "sec": 0.0,
    "latency": "实时"
   },
   "NASA CNEOS": {
@@ -65,19 +65,21 @@
    "n": 81,
    "local": 0,
    "latest": "2026-12-30T23:58:00Z",
-   "sec": 0.1,
+   "sec": 0.4,
    "latency": "准实时"
   },
   "CelesTrak 在轨目标": {
-   "state": "fail",
-   "err": "<urlopen error timed out>",
-   "sec": 60.1,
+   "state": "ok",
+   "n": 210,
+   "local": 0,
+   "latest": "2027-01-02T17:55:38Z",
+   "sec": 2.7,
    "latency": "实时"
   },
   "WHO 疫情通报": {
    "state": "fail",
    "err": "HTTP Error 500: Internal Server Error",
-   "sec": 0.5,
+   "sec": 0.8,
    "latency": "准实时"
   },
   "WHO FluNet（尼泊尔）": {
@@ -85,7 +87,7 @@
    "n": 8,
    "local": 8,
    "latest": "2026-12-21T00:00:00Z",
-   "sec": 0.3,
+   "sec": 0.2,
    "latency": "定期"
   },
   "WOAH WAHIS 动物疫情": {
@@ -93,7 +95,7 @@
    "n": 50,
    "local": 0,
    "latest": "2026-12-28T00:00:00Z",
-   "sec": 3.2,
+   "sec": 2.8,
    "latency": "准实时"
   },
   "openFDA 食品药品召回": {
@@ -101,7 +103,7 @@
    "n": 100,
    "local": 0,
    "latest": "2026-12-16T00:00:00Z",
-   "sec": 0.2,
+   "sec": 0.8,
    "latency": "定期"
   },
   "CISA 已利用漏洞": {
@@ -109,7 +111,7 @@
    "n": 73,
    "local": 0,
    "latest": "2026-12-31T00:00:00Z",
-   "sec": 0.3,
+   "sec": 0.1,
    "latency": "准实时"
   },
   "Have I Been Pwned 数据泄露": {
@@ -117,7 +119,7 @@
    "n": 9,
    "local": 0,
    "latest": "2026-12-30T14:30:42Z",
-   "sec": 0.2,
+   "sec": 0.8,
    "latency": "准实时"
   },
   "Cloudflare Radar": {
@@ -130,7 +132,7 @@
    "n": 0,
    "local": 0,
    "latest": null,
-   "sec": 1.5,
+   "sec": 3.8,
    "latency": "实时"
   },
   "尼泊尔央行汇率": {
@@ -138,7 +140,7 @@
    "n": 0,
    "local": 0,
    "latest": null,
-   "sec": 3.5,
+   "sec": 2.3,
    "usd_latest": [
     "2027-01-02",
     150.0
@@ -150,7 +152,7 @@
    "n": 0,
    "local": 0,
    "latest": null,
-   "sec": 0.1,
+   "sec": 0.3,
    "measurements_1y": 100,
    "latency": "实时"
   },
@@ -159,7 +161,7 @@
    "n": 7,
    "local": 7,
    "latest": "2027-01-02T07:55:40Z",
-   "sec": 0.8,
+   "sec": 0.6,
    "products": [
     "L2__AER_AI",
     "L2__CH4___",
@@ -173,22 +175,23 @@
   },
   "机场天气实况 METAR": {
    "state": "ok",
-   "n": 11,
+   "n": 12,
    "local": 1,
-   "latest": "2027-01-02T17:30:00Z",
-   "sec": 0.2,
-   "stations": 5056,
+   "latest": "2027-01-02T17:55:00Z",
+   "sec": 0.1,
+   "stations": 5051,
    "phenomena": {
-    "烟": 11,
-    "霾": 44,
-    "大雨": 4,
-    "雷暴": 17,
-    "雾": 112,
-    "冻雨/冻毛毛雨": 11,
-    "持续风 ≥34 节（烈风）": 6,
-    "大雪": 4,
-    "扬沙/浮尘": 3,
-    "阵风 ≥50 节": 2
+    "雾": 109,
+    "冻雨/冻毛毛雨": 6,
+    "大雨": 6,
+    "霾": 39,
+    "雷暴": 15,
+    "大雪": 5,
+    "漏斗云/龙卷": 1,
+    "烟": 12,
+    "持续风 ≥34 节（烈风）": 5,
+    "阵风 ≥50 节": 2,
+    "扬沙/浮尘": 3
    },
    "latency": "实时"
   },
@@ -196,8 +199,8 @@
    "state": "ok",
    "n": 14,
    "local": 0,
-   "latest": "2027-01-02T17:25:00Z",
-   "sec": 0.1,
+   "latest": "2027-01-02T17:50:00Z",
+   "sec": 0.0,
    "latency": "实时"
   },
   "美国风暴实况报告 SPC": {
@@ -205,7 +208,7 @@
    "n": 46,
    "local": 0,
    "latest": "2027-01-02T03:10:00Z",
-   "sec": 0.3,
+   "sec": 0.1,
    "latency": "实时"
   },
   "美国气象局已观测警报 NWS": {
@@ -213,7 +216,7 @@
    "n": 41,
    "local": 0,
    "latest": "2027-01-02T17:09:00Z",
-   "sec": 0.9,
+   "sec": 0.8,
    "latency": "实时"
   },
   "USGS 火山通告": {
@@ -228,23 +231,23 @@
    "state": "ok",
    "n": 1,
    "local": 0,
-   "latest": "2027-01-02T17:31:16Z",
-   "sec": 0.2,
-   "new_48h": 109,
+   "latest": "2027-01-02T17:55:38Z",
+   "sec": 0.1,
+   "new_48h": 112,
    "latency": "实时"
   },
   "abuse.ch ThreatFox": {
    "state": "fail",
    "err": "HTTP Error 410: Gone",
-   "sec": 0.2,
+   "sec": 0.1,
    "latency": "实时"
   },
   "OpenPhish 钓鱼列表": {
    "state": "ok",
    "n": 1,
    "local": 0,
-   "latest": "2027-01-02T17:31:16Z",
-   "sec": 0.8,
+   "latest": "2027-01-02T17:55:38Z",
+   "sec": 0.4,
    "urls": 236,
    "latency": "准实时"
   },
@@ -253,7 +256,7 @@
    "n": 0,
    "local": 0,
    "latest": null,
-   "sec": 0.6,
+   "sec": 0.3,
    "aircraft": 0,
    "latency": "实时"
   },
@@ -270,15 +273,15 @@
    "n": 19,
    "local": 0,
    "latest": "2026-11-30T00:00:00Z",
-   "sec": 0.4,
+   "sec": 0.7,
    "latency": "定期"
   },
   "IOC 海平面站": {
    "state": "ok",
    "n": 1,
    "local": 0,
-   "latest": "2027-01-02T17:31:16Z",
-   "sec": 4.1,
+   "latest": "2027-01-02T17:55:38Z",
+   "sec": 8.7,
    "stations": 2369,
    "reporting_6h": 1720,
    "latency": "实时"
@@ -288,7 +291,7 @@
    "n": 1,
    "local": 0,
    "latest": "2026-12-25T12:00:00Z",
-   "sec": 1.9,
+   "sec": 0.8,
    "latency": "准实时"
   },
   "NSIDC 海冰": {
@@ -303,7 +306,7 @@
    "state": "ok",
    "n": 15,
    "local": 0,
-   "latest": "2027-01-02T17:31:16Z",
+   "latest": "2027-01-02T17:55:38Z",
    "sec": 0.1,
    "latency": "定期"
   },
@@ -311,8 +314,8 @@
    "state": "ok",
    "n": 2,
    "local": 2,
-   "latest": "2027-01-02T17:31:16Z",
-   "sec": 1.8,
+   "latest": "2027-01-02T17:55:38Z",
+   "sec": 0.8,
    "latency": "定期"
   },
   "Global Forest Watch": {
@@ -342,10 +345,10 @@
   },
   "新闻 RSS": {
    "state": "ok",
-   "n": 102,
-   "local": 102,
+   "n": 100,
+   "local": 100,
    "latest": "2027-01-02T16:29:03Z",
-   "sec": 5.1,
+   "sec": 5.5,
    "feeds": {
     "Kathmandu Post": 40,
     "OnlineKhabar English": 20,
@@ -355,14 +358,14 @@
     "Rising Nepal": 10,
     "ReliefWeb（尼泊尔）": "失败：no element found: line 1, column 0",
     "Google News（尼泊尔灾害）": 100,
-    "Google News（西藏灾害）": 50
+    "Google News（西藏灾害）": 49
    },
    "latency": "实时"
   }
  },
  "by_latency": {
-  "只有新闻": 145,
-  "实时": 58,
+  "只有新闻": 143,
+  "实时": 60,
   "准实时": 68,
   "定期": 10
  },
@@ -457,9 +460,9 @@
     "机场天气实况 METAR",
     "航空危险天气通报 SIGMET"
    ],
-   "n_90d": 1201,
+   "n_90d": 1200,
    "n_local_90d": 14,
-   "latest": "2027-01-02T17:30:00Z",
+   "latest": "2027-01-02T17:50:00Z",
    "latest_title": "VILK 机场实况：雷暴（METAR VILK 290930Z 33005KT 0800 R27/1400 -TSRA SCT020 FEW030CB OVC090 20/19 Q1020 NOSIG）",
    "latest_url": "https://aviationweather.gov/data/metar/?ids=VILK",
    "observed": null,
@@ -486,9 +489,9 @@
     "美国气象局已观测警报 NWS",
     "航空危险天气通报 SIGMET"
    ],
-   "n_90d": 1575,
+   "n_90d": 1574,
    "n_local_90d": 12,
-   "latest": "2027-01-02T17:30:00Z",
+   "latest": "2027-01-02T17:50:00Z",
    "latest_title": "VILK 机场实况：雷暴（METAR VILK 290930Z 33005KT 0800 R27/1400 -TSRA SCT020 FEW030CB OVC090 20/19 Q1020 NOSIG）",
    "latest_url": "https://aviationweather.gov/data/metar/?ids=VILK",
    "observed": null,
@@ -544,7 +547,7 @@
    ],
    "n_90d": 1501,
    "n_local_90d": 906,
-   "latest": "2027-01-02T17:29:00Z",
+   "latest": "2027-01-02T17:55:00Z",
    "latest_title": "VEGK 机场实况：雾（METAR VEGK 021630Z 00000KT 0600 R29/0650 FG VV/// 12/12 Q1022 NOSIG）",
    "latest_url": "https://aviationweather.gov/data/metar/?ids=VEGK",
    "observed": null,
@@ -573,7 +576,7 @@
    ],
    "n_90d": 1700,
    "n_local_90d": 1107,
-   "latest": "2027-01-02T17:30:00Z",
+   "latest": "2027-01-02T17:52:00Z",
    "latest_title": "VILK 机场实况：霾（METAR VILK 021200Z 26004KT 3000 HZ FEW020 SCT100 18/12 Q1019 NOSIG）",
    "latest_url": "https://aviationweather.gov/data/metar/?ids=VILK",
    "observed": "Sentinel-5P __AER_AI 覆盖喜马拉雅（有观测，未计算数值）",
@@ -599,7 +602,7 @@
    "n_90d": 482,
    "n_local_90d": 0,
    "latest": "2027-01-02T17:00:00Z",
-   "latest_title": "全球 3 个机场此刻报告“扬沙/浮尘”（例：DRRN、DAUL、DAAY）",
+   "latest_title": "全球 3 个机场此刻报告“扬沙/浮尘”（例：DAUL、DAAY、DRRN）",
    "latest_url": "https://aviationweather.gov/data/metar/",
    "observed": null,
    "state": "global",
@@ -702,7 +705,7 @@
    "n_90d": 593,
    "n_local_90d": 0,
    "latest": "2027-01-02T17:25:00Z",
-   "latest_title": "全球 6 个机场此刻报告“持续风 ≥34 节（烈风）”（例：EHJA、ENLE、KSRR）",
+   "latest_title": "全球 5 个机场此刻报告“持续风 ≥34 节（烈风）”（例：EHJA、ENLE、SCCI）",
    "latest_url": "https://aviationweather.gov/data/metar/",
    "observed": null,
    "state": "global",
@@ -751,11 +754,11 @@
     "美国气象局已观测警报 NWS",
     "美国风暴实况报告 SPC"
    ],
-   "n_90d": 157,
+   "n_90d": 158,
    "n_local_90d": 0,
-   "latest": "2027-01-02T14:18:00Z",
-   "latest_title": "SPC 实况：龙卷 · 2 W Oxnard, CA（UNK）",
-   "latest_url": "https://www.spc.noaa.gov/climo/reports/today.html",
+   "latest": "2027-01-02T17:32:00Z",
+   "latest_title": "全球 1 个机场此刻报告“漏斗云/龙卷”（例：TQPF）",
+   "latest_url": "https://aviationweather.gov/data/metar/",
    "observed": null,
    "state": "global",
    "rt_tier": "实时"
@@ -913,7 +916,7 @@
    ],
    "n_90d": 618,
    "n_local_90d": 25,
-   "latest": "2027-01-02T17:30:00Z",
+   "latest": "2027-01-02T17:53:00Z",
    "latest_title": "Google News（尼泊尔灾害）：Nepal sees heavy rain in parts, flash flood risk rises in west - DD News",
    "latest_url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPdDNKa0lrTFRWekdqUkFVc3hlNDFWQXFUUElVaFhDZFJhRFNjUGFMVGtqODlON2tZUFh2THhrT0kwMk1LUEhhRWhSNHg4Mm5hN2xxNm9CTzMxbU04WkcxWGMwU0ZnWTFIc2psdktMc2tpZUlJbVR3dWtoQ1V1bXYtY2tNT0ZYcGNSNEtiVTJmVFQ?oc=5",
    "observed": null,
@@ -992,7 +995,7 @@
    ],
    "n_90d": 609,
    "n_local_90d": 44,
-   "latest": "2027-01-02T17:15:00Z",
+   "latest": "2027-01-02T17:46:00Z",
    "latest_title": "Rising Nepal：Snowfall in Muktinath brings cheer to tourism entrepreneurs",
    "latest_url": "https://risingnepaldaily.com/news/90497",
    "observed": null,
@@ -1165,8 +1168,8 @@
    ],
    "n_90d": 586,
    "n_local_90d": 0,
-   "latest": "2027-01-02T17:29:00Z",
-   "latest_title": "全球 11 个机场此刻报告“冻雨/冻毛毛雨”（例：KPUW、PASO、CYHI）",
+   "latest": "2027-01-02T17:53:00Z",
+   "latest_title": "全球 6 个机场此刻报告“冻雨/冻毛毛雨”（例：UUOO、K1GN、CYMU）",
    "latest_url": "https://aviationweather.gov/data/metar/",
    "observed": null,
    "state": "global",
@@ -1301,7 +1304,7 @@
    ],
    "n_90d": 594,
    "n_local_90d": 0,
-   "latest": "2027-01-02T17:31:16Z",
+   "latest": "2027-01-02T17:55:38Z",
    "latest_title": "全球 2369 个潮位站，最近 6 小时在报 1720 个",
    "latest_url": "https://www.ioc-sealevelmonitoring.org/",
    "observed": null,
@@ -1324,7 +1327,7 @@
    ],
    "n_90d": 594,
    "n_local_90d": 0,
-   "latest": "2027-01-02T17:31:16Z",
+   "latest": "2027-01-02T17:55:38Z",
    "latest_title": "全球 2369 个潮位站，最近 6 小时在报 1720 个",
    "latest_url": "https://www.ioc-sealevelmonitoring.org/",
    "observed": null,
@@ -1527,7 +1530,7 @@
    ],
    "n_90d": 594,
    "n_local_90d": 0,
-   "latest": "2027-01-02T17:31:16Z",
+   "latest": "2027-01-02T17:55:38Z",
    "latest_title": "全球 2369 个潮位站，最近 6 小时在报 1720 个",
    "latest_url": "https://www.ioc-sealevelmonitoring.org/",
    "observed": null,
@@ -1550,7 +1553,7 @@
    ],
    "n_90d": 594,
    "n_local_90d": 0,
-   "latest": "2027-01-02T17:31:16Z",
+   "latest": "2027-01-02T17:55:38Z",
    "latest_title": "全球 2369 个潮位站，最近 6 小时在报 1720 个",
    "latest_url": "https://www.ioc-sealevelmonitoring.org/",
    "observed": null,
@@ -1575,7 +1578,7 @@
    ],
    "n_90d": 594,
    "n_local_90d": 0,
-   "latest": "2027-01-02T17:31:16Z",
+   "latest": "2027-01-02T17:55:38Z",
    "latest_title": "全球 2369 个潮位站，最近 6 小时在报 1720 个",
    "latest_url": "https://www.ioc-sealevelmonitoring.org/",
    "observed": null,
@@ -1598,7 +1601,7 @@
    ],
    "n_90d": 594,
    "n_local_90d": 0,
-   "latest": "2027-01-02T17:31:16Z",
+   "latest": "2027-01-02T17:55:38Z",
    "latest_title": "全球 2369 个潮位站，最近 6 小时在报 1720 个",
    "latest_url": "https://www.ioc-sealevelmonitoring.org/",
    "observed": null,
@@ -1904,6 +1907,7 @@
     "新闻 RSS"
    ],
    "tested_ok": [
+    "CelesTrak 在轨目标",
     "新闻 RSS"
    ],
    "n_90d": 331,
@@ -1913,7 +1917,7 @@
    "latest_url": null,
    "observed": null,
    "state": "global",
-   "rt_tier": "只有新闻"
+   "rt_tier": "实时"
   },
   {
    "code": "ET0205",
@@ -1949,16 +1953,17 @@
     "新闻 RSS"
    ],
    "tested_ok": [
+    "CelesTrak 在轨目标",
     "新闻 RSS"
    ],
    "n_90d": 592,
    "n_local_90d": 0,
-   "latest": "2027-01-02T17:11:31Z",
+   "latest": "2027-01-02T17:55:38Z",
    "latest_title": "跟踪中的碎片（四次大型解体事件）2685 个",
    "latest_url": null,
    "observed": null,
    "state": "global",
-   "rt_tier": "只有新闻"
+   "rt_tier": "实时"
   },
   {
    "code": "GH0101",
@@ -2017,7 +2022,7 @@
    ],
    "n_90d": 27,
    "n_local_90d": 0,
-   "latest": "2027-01-02T17:31:16Z",
+   "latest": "2027-01-02T17:55:38Z",
    "latest_title": "Aira (Japan) - Report for 24 December-30 December 2026 - Continuing Eruptive Activity",
    "latest_url": "https://volcano.si.edu/reports_weekly.cfm",
    "observed": null,
@@ -2052,9 +2057,9 @@
     "美国气象局已观测警报 NWS",
     "航空危险天气通报 SIGMET"
    ],
-   "n_90d": 1267,
+   "n_90d": 1268,
    "n_local_90d": 0,
-   "latest": "2027-01-02T17:31:16Z",
+   "latest": "2027-01-02T17:55:38Z",
    "latest_title": "Aira (Japan) - Report for 24 December-30 December 2026 - Continuing Eruptive Activity",
    "latest_url": "https://volcano.si.edu/reports_weekly.cfm",
    "observed": null,
@@ -2137,7 +2142,7 @@
    ],
    "n_90d": 26,
    "n_local_90d": 0,
-   "latest": "2027-01-02T17:31:16Z",
+   "latest": "2027-01-02T17:55:38Z",
    "latest_title": "Aira (Japan) - Report for 24 December-30 December 2026 - Continuing Eruptive Activity",
    "latest_url": "https://volcano.si.edu/reports_weekly.cfm",
    "observed": "Sentinel-5P __SO2 覆盖喜马拉雅（有观测，未计算数值）",
@@ -2821,7 +2826,7 @@
    ],
    "n_90d": 1289,
    "n_local_90d": 11,
-   "latest": "2027-01-02T17:31:16Z",
+   "latest": "2027-01-02T17:55:38Z",
    "latest_title": "Forest Fire at Siddhicharan Municipality-11",
    "latest_url": "https://bipadportal.gov.np/incidents/97370",
    "observed": null,
@@ -3012,7 +3017,7 @@
    ],
    "n_90d": 594,
    "n_local_90d": 0,
-   "latest": "2027-01-02T17:31:16Z",
+   "latest": "2027-01-02T17:55:38Z",
    "latest_title": "全球 2369 个潮位站，最近 6 小时在报 1720 个",
    "latest_url": "https://www.ioc-sealevelmonitoring.org/",
    "observed": null,
@@ -5711,7 +5716,7 @@
    ],
    "n_90d": 601,
    "n_local_90d": 7,
-   "latest": "2027-01-02T17:31:16Z",
+   "latest": "2027-01-02T17:55:38Z",
    "latest_title": "The Himalayan Times：Over 130 foreign nationals detained in a month",
    "latest_url": "https://thehimalayantimes.com/nepal/over-130-foreign-nationals-detained-in-a-month",
    "observed": null,
